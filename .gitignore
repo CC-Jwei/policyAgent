@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# 编排入口的本地工作区，以及写入中断时留下的临时文件
+workspaces/
+*.tmp
+
+# 密钥
+.env
+.env.*
