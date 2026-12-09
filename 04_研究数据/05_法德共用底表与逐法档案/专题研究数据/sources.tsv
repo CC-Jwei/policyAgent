@@ -1,0 +1,34 @@
+N01	FR	ANSES 产品申报开放数据	2026-12-01	https://www.data.gouv.fr/datasets/produits-du-tabac-et-produits-connexes-declares-sur-le-marche-francais	描述、更新时间与资源列表	官方目录正文	申报原始数据不保证准确；另公开偏差记录并通知责任企业整改；目录约8MB压缩，偏差约2.9MB。下载实际失败。
+N02	FR	ANSES 2020申报分析	2020-10	https://www.anses.fr/system/files/PRES2020DPA01.pdf#page=16	第3、16页	PDF图表已核	2016—2020年申报上市产品销售资料传输39%，未传输61%。2019—2020年962项（3.5%）申报含至少一种CMR成分；17项（0.06%）含报告列示的禁用类别成分。仅为申报历史统计。
+N03	FR	ANSES 雾化产品概况	2026-02-04	https://www.anses.fr/fr/article/produits-du-vapotage	2025数据及2023调查	官方正文	2016以来近20万申报产品、约2000申报企业、超过2200种成分；非有效在售SKU数量。
+N04	FR	法国ANSES健康风险评估	2026-02-04	https://www.anses.fr/fr/actualite/vapoter-quels-risques-sante	风险评估结论	官方正文	识别可能的心血管、呼吸与癌症风险，包括无尼古丁产品；建议避免诱导使用，尤其未成年人和非吸烟者；吸烟者可考虑作为戒烟的过渡方式。并非新法规。
+N05	FR	法国参议院 I-1485	2026-11-18	https://www.senat.fr/enseance/2026-2027/155/Amdt_I-1485.html	条文、Objet、Irrecevable LOLF	官方原文	提出组合套装销售限制，理由为公共卫生及医保支出；财政程序不受理，非生效禁令。
+N06	FR	法国参议院 I-2311	2026-11-20	https://www.senat.fr/enseance/2026-2027/155/Amdt_I-2311.html	条文与程序状态	官方检索原文	类似组合销售限制提案；财政程序不受理。独立提案，不等于两次立法通过。
+N07	FR	法国预算2027立法档案	2026-12-09检索	https://www.senat.fr/dossier-legislatif/pjlf2027.html	程序进展	官方档案	国民议会一读2026-11-04被否决；参议院自11-19审议，官网仍列12-08、09讨论。
+N08	FR	法国参议院 I-883	2026-11-20	https://www.senat.fr/enseance/2026-2027/155/Amdt_I-883.html	文本及审议状态	官方原文	零税率及销售许可相关修正案被否决；财政委员会和政府均反对。不是否定一切后续税法或许可制度。
+N09	FR	DGCCRF雾化产品检查	2019-10-01	https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/les-enquetes-et-les-controles/produits-de-vapotage	检查统计、结果与注1	官方原文	344家、1000项参考商品、74个定向抽样；45%样本不符合，135次警告、54项行政措施、7份笔录；不能代表全市场。
+N10	FR	法国一次性禁令执行通报	2026-10-05	https://sante.gouv.fr/actualites-presse/presse/communiques-de-presse/article/interdiction-des-puffs	执行及后续控制	官方索引摘录	既有491家检查、70家仍提供禁售品的证据；官网明确继续检查，特别是线上及广告。历史研究已记录；重新核读，非独立新增样本。
+N11	FR	PNLT 2023—2027	2025-02-25页面更新	https://sante.gouv.fr/actualites-presse/actualites-du-ministere/article/un-nouveau-programme-national-de-lutte-contre-le-tabac-2023-2027	青年保护与重点措施	官方正文	列加强未成年人销售检查、一次性禁售和中立包装目标；计划不是现行法律。
+N12	FR	CSP雾化产品章节	2026-12-09检索	https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208/	L3513-4、5-1、6、12、13	现行法律	共通广告禁制、一次性整机禁售及雾化场所限制；含尼古丁年度销售报告及上市后监测纠正义务。
+N13	FR	法国2025-582号法令	2025-06-27	https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051806161	第1、2条	现行法令	禁烟场所扩大与未成年人销售处罚修改属于不同法条，不能一并推为雾化户外场所禁令。
+N14	FR	法国R3513-2	2017-10-01生效	https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034500939/2026-07-16	工作场所定义	现行条款	共用封闭工作场所范围与面向公众场所的例外表述需单独核对其他规则。
+N15	FR	一次性禁令议会档案	2025-02-24颁布	https://questions.assemblee-nationale.fr/dyn/17/dossiers/interdire_vapotage_unique	立法程序	官方原文	2022-11-15提出；2023-11-16加速程序；2024-03-13联合委员会协议；2025-02-24颁布。
+N16	FR	法国线上广告相关商业法院案 RG2025048533	2026年10月索引	https://www.courdecassation.fr/decision/6ac01d15c27382d099d62597	检索可见理由片段	仅索引片段，原页JS阻断	片段涉及推广文章与既有刑事判决，未获得完整主文和裁判理由，不据此确定本案最终裁判结果。
+N17	DE	德国2022多州官方抽检研究	2024-06-09发表（后有勘误）	https://link.springer.com/article/10.1007/s00003-024-01510-y	摘要及2.1、2.2、2.4、2.7	论文正文	250份定向与常规抽样；139份核查通知，15正确、21错误不完整、103缺失；229份测尼古丁中122份与标示不符；165份测量容量中58份超出；不推全市场。
+N18	DE	巴登-符腾堡2024年度监督报告	2025-07	https://beteiligungsportal.baden-wuerttemberg.de/fileadmin/redaktion/m-mlr/intern/dateien/publikationen/2025_07_21_MLR_Jahresbericht_LM%C3%9C_2024.pdf	第42—43页	PDF两页截图核验	226份雾化样本85.4%被指出问题；另展会专项46份，36份烟草法规违规、34份标签问题、2份有禁用添加剂；无样本超尼古丁上限；抽检样本，两个样本集可能重叠。
+N19	DE	黑森州实验室2024报告	2025-07	https://lhl.hessen.de/sites/lhl.hessen.de/files/2025-08/jahresbericht_hessisches_landeslabor_2024.pdf	雾化安全及EU-CEG段落	PDF文本，截图失败	48份样本39份缺儿童防护；10份EU-CEG部分字段缺失或错误。定向调查，非全国抽样。
+N20	DE	BfR意见054/2026	2026-10-02	https://www.bfr.bund.de/stellungnahme/hoechstmengenvorschlaege-fuer-den-einsatz-von-kuehlstoffen-in-e-zigaretten/	对象、表4、总体暴露、风险不确定性	官方风险评估全文段落	2026年5月EU-CEG数据中176283条含至少一种评估对象的申报记录，63581条含多种；局部吸入、热分解等存在缺证；参考建议不等于法定限值。
+N21	DE	TabakerzG §16	2026-12-09检索	https://www.gesetze-im-internet.de/tabakerzg/__16.html	第1—5款	现行条文	制造、进口、经销主体按风险采取抽查、投诉管理、必要警告撤回召回，向主管机构报告并涉及相关成员国。
+N22	DE	OLG Bamberg 3 UKl 30/25 e	2026-01-21	https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-1588?hl=true	主文、理由1—12	判决原文	法院部分支持临时禁令，限制网店中的促销性描述；具体案件存在部分驳回和过渡时间，非全面网售禁令。
+N23	DE	TabakerzG §47	2026-12-09检索	https://www.gesetze-im-internet.de/tabakerzg/__47.html	第8、9款	现行条文	电子烟及补充液户外广告禁制自2024-01-01适用；历史零尼古丁过渡条款。
+N24	DE	TabakerzG §22	2026-12-09检索	https://www.gesetze-im-internet.de/tabakerzg/__22.html	第1—6款	现行条文	跨境远程销售涉及年龄核验、登记及个人信息用途限制；不等于产品通知或市场准入许可。
+N25	DE	JuSchG §10	2026-12-09检索	https://www.gesetze-im-internet.de/juschg/__10.html	第1—4款	现行条文	未成年人销售、自动售卖及远程交易限制，明文覆盖零尼古丁产品。
+N26	DE	BIÖG 2025调查	2026年5月发布	https://www.bioeg.de/forschung/studien/abgeschlossene-studien/studien-ab-1997/suchtpraevention/drogenaffinitaetsstudie-2025/	样本与30天使用率	官方调查	7001名12—25岁受访者；12—17岁可复用7.3%、一次性5.5%，18—25岁分别12.7%和8.1%。类别可重叠；不能相加。
+N27	DE	BIÖG 2025调查信息表	2026-05	https://www.bioeg.de/fileadmin/user_upload/Studien/PDF/Infoblatt_DAS_2025_Rauchen_20260521.pdf#page=6	第6页	PDF截图核验	12—17岁可复用使用者中93.2%使用含尼古丁烟液，18—25岁相应91.8%；不是全部该年龄组比例。
+N28	EU	欧委会电池拆换指南C/2025/214	2025-01-10	https://eur-lex.europa.eu/eli/C/2025/214/oj/eng	引言及一般考虑	官方文件文本；PDF截图遇验证	明确点名电子烟小型锂电池混合废弃物火灾风险；说明第11条自2027-02-18适用；指南非独立成法。
+N29	EU	欧盟电池法规2023/1542	现行合并文本	https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng	第11、96条	法规原文	产品内便携电池的一般拆换责任、使用安全信息及法定例外；与产品专项安全责任并行。
+N30	EU	欧盟税改协调程序16837/26	2026-12-04	https://data.consilium.europa.eu/doc/document/ST-16837-2026-INIT/en/pdf	文件首页、一般立场建议	官方索引	建议一般立场及后续程序；12月7日议程记录不代表已完成最终表决。
+N31	DE	德国联邦卫生部DEBRA-IV	2026—2028	https://www.bundesgesundheitsministerium.de/ministerium/ressortforschung/suche-projektsteckbriefe/handlungsfelder/gesundheitsfoerderung-und-praevention/debra-iv	研究目标与方法	官方项目	计划至少15波、每波1500名14—64岁人群；可用于未来评估，不能代替未来尚未获得的结果。
+N32	FR	法国卫生部无烟场所说明	2026-01-16更新	https://sante.gouv.fr/prevention-en-sante/addictions/article/espaces-sans-tabac	国家计划与新规则	官方说明	无烟场所扩大旨在保护被动暴露及青少年；具体雾化规则须核L3513而不是套用所有禁烟场所。
+N33	DE	巴伐利亚州青年保护执行说明	2026-12-09检索	https://www.gesetze-bayern.de/Content/Document/BayVV_2161_A_560-27	10.2—10.5	官方说明	解释青年保护法含尼古丁和无尼古丁设备、自动售卖与远程交易；仅为州实施说明。
+N34	DE	TabakerzG §20a	2026-12-09检索	https://www.gesetze-im-internet.de/tabakerzg/__20a.html	户外广告	现行条文	电子烟及补充液户外广告禁令具有特定法定例外；不能据此推论其他渠道可促销。

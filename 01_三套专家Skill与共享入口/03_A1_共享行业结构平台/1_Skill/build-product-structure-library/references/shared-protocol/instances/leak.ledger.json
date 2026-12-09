@@ -1,0 +1,528 @@
+{
+ "schema": "driver-ledger/1.0",
+ "p0_kPa": 101.325,
+ "params": {
+  "thermal": {
+   "T0": 20,
+   "T1": 40,
+   "VL": 10,
+   "beta": 0.0006,
+   "Vg_list": [
+    0.5,
+    1,
+    3
+   ]
+  },
+  "cabin_kPa": 75.2,
+  "pmi_kPa": 80,
+  "alt_m": 5791,
+  "capping": {
+   "dV": 0.1,
+   "Vg": 1
+  },
+  "hydro": {
+   "rho": 1100,
+   "h_m": 0.05
+  },
+  "inertia": {
+   "rho": 1100,
+   "h_m": 0.03,
+   "g": 100
+  },
+  "wick": {
+   "gamma_mN": [
+    35,
+    64
+   ],
+   "theta": 30,
+   "r_um": [
+    10,
+    50
+   ]
+  },
+  "vent": {
+   "gamma_mN": 35,
+   "r_max_um": 0.5,
+   "theta_list": [
+    70,
+    110,
+    130
+   ],
+   "B_list": [
+    0.3,
+    1.0
+   ]
+  }
+ },
+ "terms": [
+  {
+   "term_id": "D-THERM-RIGID",
+   "slot": "D",
+   "name": "顶空热膨胀（刚性、忽略液体膨胀）",
+   "formula": "Δp=p0·ΔT/T0",
+   "inputs": {
+    "T0": 20,
+    "T1": 40,
+    "VL": 10,
+    "beta": 0.0006,
+    "Vg_list": [
+     0.5,
+     1,
+     3
+    ]
+   },
+   "value": 6.913,
+   "unit": "kPa",
+   "range_type": "theory",
+   "source_ids": [
+    "T-IDEALGAS"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "D-THERM-LIQ-Vg0.5",
+   "slot": "D",
+   "name": "顶空热膨胀（含液体膨胀，Vg=0.5 mL）",
+   "formula": "p2=p0·(T2/T0)·Vg/(Vg−βV_LΔT)−p0",
+   "inputs": {
+    "T0": 20,
+    "T1": 40,
+    "VL": 10,
+    "beta": 0.0006,
+    "Vg": 0.5
+   },
+   "value": 41.093,
+   "unit": "kPa",
+   "range_type": "example",
+   "source_ids": [
+    "T-IDEALGAS"
+   ],
+   "note": "β为PG/VG典型量级（未取得原始数据，标example）；壁面柔顺会降低该值"
+  },
+  {
+   "term_id": "C-DISP-THERM-Vg0.5",
+   "slot": "C",
+   "name": "热致可置换液量（Vg=0.5 mL）",
+   "formula": "ΔV=βV_LΔT+Vg·(T1/T0−1)",
+   "inputs": {
+    "Vg": 0.5
+   },
+   "value": 0.154,
+   "unit": "mL",
+   "range_type": "example",
+   "source_ids": [
+    "T-IDEALGAS"
+   ],
+   "note": "液体膨胀项与Vg无关；无均压时外排上限"
+  },
+  {
+   "term_id": "D-THERM-LIQ-Vg1",
+   "slot": "D",
+   "name": "顶空热膨胀（含液体膨胀，Vg=1 mL）",
+   "formula": "p2=p0·(T2/T0)·Vg/(Vg−βV_LΔT)−p0",
+   "inputs": {
+    "T0": 20,
+    "T1": 40,
+    "VL": 10,
+    "beta": 0.0006,
+    "Vg": 1
+   },
+   "value": 21.673,
+   "unit": "kPa",
+   "range_type": "example",
+   "source_ids": [
+    "T-IDEALGAS"
+   ],
+   "note": "β为PG/VG典型量级（未取得原始数据，标example）；壁面柔顺会降低该值"
+  },
+  {
+   "term_id": "C-DISP-THERM-Vg1",
+   "slot": "C",
+   "name": "热致可置换液量（Vg=1 mL）",
+   "formula": "ΔV=βV_LΔT+Vg·(T1/T0−1)",
+   "inputs": {
+    "Vg": 1
+   },
+   "value": 0.188,
+   "unit": "mL",
+   "range_type": "example",
+   "source_ids": [
+    "T-IDEALGAS"
+   ],
+   "note": "液体膨胀项与Vg无关；无均压时外排上限"
+  },
+  {
+   "term_id": "D-THERM-LIQ-Vg3",
+   "slot": "D",
+   "name": "顶空热膨胀（含液体膨胀，Vg=3 mL）",
+   "formula": "p2=p0·(T2/T0)·Vg/(Vg−βV_LΔT)−p0",
+   "inputs": {
+    "T0": 20,
+    "T1": 40,
+    "VL": 10,
+    "beta": 0.0006,
+    "Vg": 3
+   },
+   "value": 11.423,
+   "unit": "kPa",
+   "range_type": "example",
+   "source_ids": [
+    "T-IDEALGAS"
+   ],
+   "note": "β为PG/VG典型量级（未取得原始数据，标example）；壁面柔顺会降低该值"
+  },
+  {
+   "term_id": "C-DISP-THERM-Vg3",
+   "slot": "C",
+   "name": "热致可置换液量（Vg=3 mL）",
+   "formula": "ΔV=βV_LΔT+Vg·(T1/T0−1)",
+   "inputs": {
+    "Vg": 3
+   },
+   "value": 0.325,
+   "unit": "mL",
+   "range_type": "example",
+   "source_ids": [
+    "T-IDEALGAS"
+   ],
+   "note": "液体膨胀项与Vg无关；无均压时外排上限"
+  },
+  {
+   "term_id": "D-PAMB-75",
+   "slot": "D",
+   "name": "外压下降：客舱最低压力",
+   "formula": "Δp=p0−p1",
+   "inputs": {
+    "p1_kPa": 75.2
+   },
+   "value": 26.125,
+   "unit": "kPa",
+   "range_type": "theory",
+   "source_ids": [
+    "P-CABIN"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "C-DISP-75-Vg0.5",
+   "slot": "C",
+   "name": "可置换液量：客舱最低压力，Vg=0.5 mL",
+   "formula": "ΔV=Vg·(p0/p1−1)",
+   "inputs": {
+    "p1_kPa": 75.2,
+    "Vg": 0.5
+   },
+   "value": 0.174,
+   "unit": "mL",
+   "range_type": "theory",
+   "source_ids": [
+    "P-CABIN"
+   ],
+   "note": "无均压、无保持时的上限；有保持阈值时更小"
+  },
+  {
+   "term_id": "C-DISP-75-Vg1",
+   "slot": "C",
+   "name": "可置换液量：客舱最低压力，Vg=1 mL",
+   "formula": "ΔV=Vg·(p0/p1−1)",
+   "inputs": {
+    "p1_kPa": 75.2,
+    "Vg": 1
+   },
+   "value": 0.347,
+   "unit": "mL",
+   "range_type": "theory",
+   "source_ids": [
+    "P-CABIN"
+   ],
+   "note": "无均压、无保持时的上限；有保持阈值时更小"
+  },
+  {
+   "term_id": "C-DISP-75-Vg3",
+   "slot": "C",
+   "name": "可置换液量：客舱最低压力，Vg=3 mL",
+   "formula": "ΔV=Vg·(p0/p1−1)",
+   "inputs": {
+    "p1_kPa": 75.2,
+    "Vg": 3
+   },
+   "value": 1.042,
+   "unit": "mL",
+   "range_type": "theory",
+   "source_ids": [
+    "P-CABIN"
+   ],
+   "note": "无均压、无保持时的上限；有保持阈值时更小"
+  },
+  {
+   "term_id": "D-PAMB-80",
+   "slot": "D",
+   "name": "外压下降：PMI方法降压",
+   "formula": "Δp=p0−p1",
+   "inputs": {
+    "p1_kPa": 80
+   },
+   "value": 21.325,
+   "unit": "kPa",
+   "range_type": "theory",
+   "source_ids": [
+    "P-PMI2016"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "C-DISP-80-Vg0.5",
+   "slot": "C",
+   "name": "可置换液量：PMI方法降压，Vg=0.5 mL",
+   "formula": "ΔV=Vg·(p0/p1−1)",
+   "inputs": {
+    "p1_kPa": 80,
+    "Vg": 0.5
+   },
+   "value": 0.133,
+   "unit": "mL",
+   "range_type": "theory",
+   "source_ids": [
+    "P-PMI2016"
+   ],
+   "note": "无均压、无保持时的上限；有保持阈值时更小"
+  },
+  {
+   "term_id": "C-DISP-80-Vg1",
+   "slot": "C",
+   "name": "可置换液量：PMI方法降压，Vg=1 mL",
+   "formula": "ΔV=Vg·(p0/p1−1)",
+   "inputs": {
+    "p1_kPa": 80,
+    "Vg": 1
+   },
+   "value": 0.267,
+   "unit": "mL",
+   "range_type": "theory",
+   "source_ids": [
+    "P-PMI2016"
+   ],
+   "note": "无均压、无保持时的上限；有保持阈值时更小"
+  },
+  {
+   "term_id": "C-DISP-80-Vg3",
+   "slot": "C",
+   "name": "可置换液量：PMI方法降压，Vg=3 mL",
+   "formula": "ΔV=Vg·(p0/p1−1)",
+   "inputs": {
+    "p1_kPa": 80,
+    "Vg": 3
+   },
+   "value": 0.8,
+   "unit": "mL",
+   "range_type": "theory",
+   "source_ids": [
+    "P-PMI2016"
+   ],
+   "note": "无均压、无保持时的上限；有保持阈值时更小"
+  },
+  {
+   "term_id": "D-PAMB-49",
+   "slot": "D",
+   "name": "外压下降：海拔5791 m",
+   "formula": "Δp=p0−p1",
+   "inputs": {
+    "p1_kPa": 48.5
+   },
+   "value": 52.776,
+   "unit": "kPa",
+   "range_type": "theory",
+   "source_ids": [
+    "P-ASTM6653",
+    "T-IDEALGAS"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "C-DISP-49-Vg0.5",
+   "slot": "C",
+   "name": "可置换液量：海拔5791 m，Vg=0.5 mL",
+   "formula": "ΔV=Vg·(p0/p1−1)",
+   "inputs": {
+    "p1_kPa": 48.5,
+    "Vg": 0.5
+   },
+   "value": 0.544,
+   "unit": "mL",
+   "range_type": "theory",
+   "source_ids": [
+    "P-ASTM6653",
+    "T-IDEALGAS"
+   ],
+   "note": "无均压、无保持时的上限；有保持阈值时更小"
+  },
+  {
+   "term_id": "C-DISP-49-Vg1",
+   "slot": "C",
+   "name": "可置换液量：海拔5791 m，Vg=1 mL",
+   "formula": "ΔV=Vg·(p0/p1−1)",
+   "inputs": {
+    "p1_kPa": 48.5,
+    "Vg": 1
+   },
+   "value": 1.087,
+   "unit": "mL",
+   "range_type": "theory",
+   "source_ids": [
+    "P-ASTM6653",
+    "T-IDEALGAS"
+   ],
+   "note": "无均压、无保持时的上限；有保持阈值时更小"
+  },
+  {
+   "term_id": "C-DISP-49-Vg3",
+   "slot": "C",
+   "name": "可置换液量：海拔5791 m，Vg=3 mL",
+   "formula": "ΔV=Vg·(p0/p1−1)",
+   "inputs": {
+    "p1_kPa": 48.5,
+    "Vg": 3
+   },
+   "value": 3.261,
+   "unit": "mL",
+   "range_type": "theory",
+   "source_ids": [
+    "P-ASTM6653",
+    "T-IDEALGAS"
+   ],
+   "note": "无均压、无保持时的上限；有保持阈值时更小"
+  },
+  {
+   "term_id": "D-CAP",
+   "slot": "D",
+   "name": "压装/封口压缩",
+   "formula": "Δp≈p0·ΔV/(Vg−ΔV)",
+   "inputs": {
+    "dV": 0.1,
+    "Vg": 1
+   },
+   "value": 11.258,
+   "unit": "kPa",
+   "range_type": "example",
+   "source_ids": [
+    "T-IDEALGAS"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "D-HYDRO",
+   "slot": "D",
+   "name": "液柱静压 h=5 cm",
+   "formula": "ρgh",
+   "inputs": {
+    "rho": 1100,
+    "h_m": 0.05
+   },
+   "value": 0.54,
+   "unit": "kPa",
+   "range_type": "theory",
+   "source_ids": [
+    "T-HYDRO"
+   ],
+   "note": ""
+  },
+  {
+   "term_id": "D-INERTIA",
+   "slot": "D",
+   "name": "跌落惯性压 100 g，h=3 cm",
+   "formula": "ρ·a·h",
+   "inputs": {
+    "rho": 1100,
+    "h_m": 0.03,
+    "g": 100
+   },
+   "value": 32.373,
+   "unit": "kPa",
+   "range_type": "example",
+   "source_ids": [
+    "T-HYDRO"
+   ],
+   "note": "持续时间≈冲击脉宽（毫秒）"
+  },
+  {
+   "term_id": "H-WICK",
+   "slot": "H",
+   "name": "棉芯毛细保持压",
+   "formula": "Pc=2γcosθ/r_eff",
+   "inputs": {
+    "gamma_mN": [
+     35,
+     64
+    ],
+    "theta": 30,
+    "r_um": [
+     10,
+     50
+    ]
+   },
+   "value": [
+    1.21,
+    11.09
+   ],
+   "unit": "kPa",
+   "range_type": "example",
+   "source_ids": [
+    "T-LAPLACE",
+    "P-ST-DE",
+    "P-PG-CB"
+   ],
+   "note": "r_eff与θ未实测，区间只用于量级比较"
+  },
+  {
+   "term_id": "H-VENT",
+   "slot": "H",
+   "name": "通气膜液体进入压（PG）",
+   "formula": "LEP=−2Bγcosθ/r_max",
+   "inputs": {
+    "gamma_mN": 35,
+    "r_max_um": 0.5,
+    "theta_list": [
+     70,
+     110,
+     130
+    ],
+    "B_list": [
+     0.3,
+     1.0
+    ]
+   },
+   "value": {
+    "θ=70°,B=0.3": -14.36,
+    "θ=70°,B=1.0": -47.88,
+    "θ=110°,B=0.3": 14.36,
+    "θ=110°,B=1.0": 47.88,
+    "θ=130°,B=0.3": 27.0,
+    "θ=130°,B=1.0": 89.99
+   },
+   "unit": "kPa",
+   "range_type": "example",
+   "source_ids": [
+    "P-LEP",
+    "P-GORE",
+    "P-PG-CB"
+   ],
+   "note": "θ<90°时LEP≤0，即被润湿后不再阻液"
+  }
+ ],
+ "comparison": {
+  "drivers_exceeding_wick_max": [
+   "D-CAP",
+   "D-INERTIA",
+   "D-PAMB-49",
+   "D-PAMB-75",
+   "D-PAMB-80",
+   "D-THERM-LIQ-Vg0.5",
+   "D-THERM-LIQ-Vg1",
+   "D-THERM-LIQ-Vg3"
+  ],
+  "drivers_below_wick_min": [
+   "D-HYDRO"
+  ]
+ },
+ "disclaimer": "量级台账，用于机理排序与试验设计；不是设计值或验证结论"
+}

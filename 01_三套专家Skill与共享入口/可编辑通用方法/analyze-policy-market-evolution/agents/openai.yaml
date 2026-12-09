@@ -1,0 +1,13 @@
+interface:
+  display_name: MI08 政策驱动产品需求
+  short_description: 从现行及未来政策提炼多方产品需求，核现有满足与缺口，默认到需求截止
+  default_prompt: 使用 $analyze-policy-market-evolution，覆盖全部输入政策，提炼当前及未来情景下与产品有关的各方需求，到需求、剩余缺口和研究优先级截止。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

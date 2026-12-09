@@ -1,0 +1,12 @@
+[
+  [
+    "liste",
+    "https://www.data.gouv.fr/api/1/datasets/r/c745dc4f-4572-4a21-b4ab-ffb9871d5f84",
+    "HTTPSConnectionPool(host='www.data.gouv.fr', port=443): Max retries exceeded with url: /api/1/datasets/r/c745dc4f-4572-4a21-b4ab-ffb9871d5f84 (Caused by NameResolutionError(\"HTTPSConnection(host='www.data.gouv.fr', port=443): Failed to resolve 'www.data.gouv.fr' ([Errno -3] Temporary failure in name resolution)\"))"
+  ],
+  [
+    "ecarts",
+    "https://www.data.gouv.fr/api/1/datasets/r/bbeb3693-e8fc-4dbc-b309-47d79fd2edca",
+    "HTTPSConnectionPool(host='www.data.gouv.fr', port=443): Max retries exceeded with url: /api/1/datasets/r/bbeb3693-e8fc-4dbc-b309-47d79fd2edca (Caused by NameResolutionError(\"HTTPSConnection(host='www.data.gouv.fr', port=443): Failed to resolve 'www.data.gouv.fr' ([Errno -3] Temporary failure in name resolution)\"))"
+  ]
+]

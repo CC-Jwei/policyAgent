@@ -1,0 +1,13 @@
+interface:
+  display_name: MI08 国家政策版图
+  short_description: 梳理国家与地区重点法规、政策工具及覆盖缺口，确定单法规深研顺序
+  default_prompt: 使用 $discover-country-policy-landscape 建立目标国家电子烟政策版图，输出重点政策目录、覆盖矩阵和深研顺序。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

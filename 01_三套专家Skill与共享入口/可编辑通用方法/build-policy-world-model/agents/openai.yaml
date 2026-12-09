@@ -1,0 +1,13 @@
+interface:
+  display_name: MI08 政策世界模型
+  short_description: 逐法研究条款、事件与立场，输出Excel档案和未来研判，再综合政策世界模型
+  default_prompt: 使用 $build-policy-world-model 研究美国电子烟政策，逐法规与关键条款研判未来1—2年及3—5年，再综合输出08.1—08.3完整报告。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

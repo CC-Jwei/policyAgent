@@ -1,0 +1,87 @@
+{
+  "version": "1.0-proposed",
+  "status": "not_deployed",
+  "shared_expert": {
+    "id": "A1",
+    "skill": "build-product-structure-library",
+    "skill_version": "2.2.0-candidate",
+    "single_owner": true,
+    "groups": [
+      "product_innovation",
+      "technology_innovation"
+    ],
+    "default_market_mode": "ensure_snapshot",
+    "full_rebuild_trigger": "no suitable published snapshot; approved rebuild",
+    "legacy_technical_order": 3
+  },
+  "market_schedule_order": [
+    "A1",
+    "MI04",
+    "MI06",
+    "MI01",
+    "MI08",
+    "MI07",
+    "MI11",
+    "MI02",
+    "MI03",
+    "MI05",
+    "MI09",
+    "MI10",
+    "LN",
+    "MV",
+    "SX"
+  ],
+  "new_dependencies": [
+    {
+      "producer": "A1",
+      "consumer": "MI04",
+      "freshness": "published snapshot available before run",
+      "artifact": "platform_contract+vocab+evidence_refs"
+    },
+    {
+      "producer": "MI04",
+      "consumer": "MI06",
+      "freshness": "same round if published; else compatible frozen snapshot",
+      "artifact": "reviewed configuration/platform mapping"
+    },
+    {
+      "producer": "A1",
+      "consumer": "MI06",
+      "freshness": "same pinned contract version as MI04",
+      "artifact": "platform version and classification axes"
+    }
+  ],
+  "next_refresh_feedback": [
+    {
+      "producer": "MI04",
+      "consumer": "A1",
+      "artifact": "new structure or evidence conflict proposals"
+    },
+    {
+      "producer": "MI06",
+      "consumer": "MI04",
+      "artifact": "unmapped SKU and category boundary requests"
+    },
+    {
+      "producer": "MI02",
+      "consumer": "MI04",
+      "artifact": "updated VOC snapshot"
+    },
+    {
+      "producer": "MI06",
+      "consumer": "MI04",
+      "artifact": "updated measurement contract"
+    }
+  ],
+  "release_guard": {
+    "no_snapshot": "run scoped candidate research; block formal platform mapping until approved",
+    "expired_or_incompatible": "refresh affected scope; preserve last approved version and disclose limitations",
+    "new_platform": "propose, audit, publish next refresh; never auto-confirm",
+    "downstream_mismatch": "block affected cross-version claims; unaffected analysis can proceed"
+  },
+  "notes": [
+    "仅新增A1及桥接边，现有全群顺序沿用截图；不是对其他专家全部依赖的拓扑验证。",
+    "不覆盖原industry/dependencies.yaml。部署时需将新边注册到实际平台并验证所有同轮/上一轮依赖。",
+    "A1工程运行与市场调度使用同一共享发布库，不复制专家或重复入库。"
+  ]
+}

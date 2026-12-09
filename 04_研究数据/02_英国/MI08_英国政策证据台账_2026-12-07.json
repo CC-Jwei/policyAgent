@@ -1,0 +1,1272 @@
+{
+  "artifact_type": "bounded_mi08_research_evidence",
+  "as_of": "2026-12-07",
+  "scope": "UK four nations, vaping priority, HNB and nicotine pouches secondary",
+  "skill_basis": [
+    "MI08 v15.0",
+    "discover-country-policy-landscape",
+    "build-policy-world-model",
+    "analyze-policy-market-evolution"
+  ],
+  "source_catalog": [
+    {
+      "id": "S01",
+      "title": "Tobacco and Vapes Act 2026 (c.18)，最新法典目录（截至12月5日已知变动）",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/18/contents",
+      "date": "2026-04-29",
+      "kind": "原始法律",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S02",
+      "title": "英国议会：法案全流程与御准",
+      "url": "https://bills.parliament.uk/bills/3879/stages",
+      "date": "2026-04-29",
+      "kind": "立法程序",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S03",
+      "title": "Tobacco and Vapes Act 2026，第175—176条（生效）及第165条（复审）",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/18/part/8/enacted?view=plain",
+      "date": "2026-04-29",
+      "kind": "原始法律",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S04",
+      "title": "DHSC：2026年10月29日销售与推广新规",
+      "url": "https://www.gov.uk/government/news/under-18-sales-ban-extended-to-nicotine-products-and-all-vapes",
+      "date": "2026-10-29",
+      "kind": "政府实施公告",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S05",
+      "title": "DHSC：新销售规则、例外与处罚解释",
+      "url": "https://healthmedia.blog.gov.uk/2026/10/29/new-vape-and-nicotine-rules-explained/",
+      "date": "2026-10-29",
+      "kind": "主管部门解释",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S06",
+      "title": "DHSC：烟草出生队列年龄规则（含HNB）",
+      "url": "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+      "date": "2026-08-11",
+      "kind": "官方指南",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S07",
+      "title": "DHSC：包装、外观及展示联合征询（完整原文）",
+      "url": "https://www.gov.uk/government/consultations/tobacco-and-vapes-packaging-appearance-and-display/tobacco-and-vapes-packaging-appearance-and-display",
+      "date": "2026-07-10",
+      "kind": "正式征询",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S08",
+      "title": "LGA：Tobacco and Vapes Act FAQs（12月前最新说明）",
+      "url": "https://www2.local.gov.uk/parliament/briefings-and-responses/tobacco-and-vapes-act-faqs",
+      "date": "2026-11/12",
+      "kind": "地方政府协会解释",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S09",
+      "title": "英国议会：广告及赞助政策实施计划，HL2730",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-23/hl2730",
+      "date": "2026-09-04",
+      "kind": "部长答复",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S10",
+      "title": "DHSC：广告与赞助禁令实施说明",
+      "url": "https://healthmedia.blog.gov.uk/2026/06/01/ending-the-advertising-and-sponsorship-of-vaping-and-nicotine-products-from-1-june-2027/",
+      "date": "2026-06-01",
+      "kind": "主管部门解释",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S11",
+      "title": "DHSC：未来立法证据征集，成分、尼古丁、技术、许可与注册",
+      "url": "https://www.gov.uk/government/calls-for-evidence/tobacco-and-vapes-evidence-to-support-legislation/tobacco-and-vapes-evidence-to-support-legislation",
+      "date": "2025-10-08",
+      "kind": "正式证据征集",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S12",
+      "title": "DHSC：英格兰禁烟、禁HNB、禁电子烟场所征询",
+      "url": "https://www.gov.uk/government/consultations/smoke-free-heated-tobacco-free-and-vape-free-places-in-england/smoke-free-heated-tobacco-free-and-vape-free-places-in-england",
+      "date": "2026-02-13",
+      "kind": "正式征询",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S13",
+      "title": "苏格兰政府：年龄与零售商登记新规",
+      "url": "https://www.gov.scot/news/sale-of-nicotine-products-to-under-18s-banned/",
+      "date": "2026-10-29",
+      "kind": "地区实施公告",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S14",
+      "title": "TRPR 2016，2026年10月29日版本（第31、36条等）",
+      "url": "https://www.legislation.gov.uk/uksi/2016/507/2026-10-29?view=plain",
+      "date": "2026-10-29",
+      "kind": "原始法规",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S15",
+      "title": "MHRA：消费电子烟监管及基础规格",
+      "url": "https://www.gov.uk/guidance/e-cigarettes-regulations-for-consumer-products",
+      "date": "持续更新",
+      "kind": "主管部门指南",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S16",
+      "title": "MHRA：零售商和生产商合规指导、扩容组件与通知",
+      "url": "https://www.gov.uk/government/publications/advice-for-retailers-and-producers",
+      "date": "持续更新",
+      "kind": "主管部门指南",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S17",
+      "title": "MHRA：产品通知路径，GB及NI",
+      "url": "https://www.gov.uk/government/publications/advice-for-producers-of-e-cigarette-and-vape-products/advice-for-producers-of-e-cigarette-and-vape-products",
+      "date": "2024-11-13",
+      "kind": "主管部门指南",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S18",
+      "title": "MHRA：批次质量与尽职调查",
+      "url": "https://www.gov.uk/government/publications/chapter-9-general-advice-on-due-diligence-great-britain/chapter-9-general-advice-on-due-diligence-electronic-cigarette-devices-and-refill-containers-vaping-products",
+      "date": "2024-08-16",
+      "kind": "主管部门指南",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S19",
+      "title": "英格兰单次使用电子烟条例 SI 2024/1216，第3条",
+      "url": "https://www.legislation.gov.uk/uksi/2024/1216/regulation/3",
+      "date": "2025-06-01",
+      "kind": "原始法规",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S20",
+      "title": "Defra：四地一次性禁售规则及差异化执法、回收",
+      "url": "https://www.gov.uk/guidance/single-use-vapes-ban",
+      "date": "2025-07-03",
+      "kind": "官方指南",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S21",
+      "title": "Finance Act 2026 Part 4，§115–141",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/11/part/4",
+      "date": "2026-03-18",
+      "kind": "原始法律",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S22",
+      "title": "HMRC：电子烟液税与税标正式实施",
+      "url": "https://www.gov.uk/government/news/new-vaping-products-duty-comes-into-effect",
+      "date": "2026-10-01",
+      "kind": "政府实施公告",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S23",
+      "title": "HMRC：税标操作、尺寸、数字追溯及过渡",
+      "url": "https://www.gov.uk/guidance/how-vaping-duty-stamps-work",
+      "date": "2026-11-30",
+      "kind": "主管部门指南",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S24",
+      "title": "HMRC：税标具有法律效力的公告（Force of Law Notice）",
+      "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice",
+      "date": "2026-11-30",
+      "kind": "有法律效力公告",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S25",
+      "title": "HMRC：批发与零售电子烟液税标处理",
+      "url": "https://www.gov.uk/guidance/handling-wholesale-or-retail-vaping-products-in-the-uk",
+      "date": "2026",
+      "kind": "官方指南",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S26",
+      "title": "HMRC：税额计算、纳税与税款暂停",
+      "url": "https://www.gov.uk/government/publications/preparing-for-vaping-products-duty-and-the-vaping-duty-stamps-scheme/prepare-for-vaping-products-duty-and-the-vaping-duty-stamps-scheme",
+      "date": "2026",
+      "kind": "官方指南",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S27",
+      "title": "ASH：2026年GB成年电子烟与其他新型尼古丁产品调查",
+      "url": "https://ash.org.uk/resources/view/use-of-e-cigarettes-among-adults-in-great-britain",
+      "date": "2026-07",
+      "kind": "抽样调查",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S28",
+      "title": "ASH：一次性禁售第一年使用变化",
+      "url": "https://ash.org.uk/media-centre/news/press-releases/disposable-vape-use-falls-sharply-during-the-first-year-of-the-ban",
+      "date": "2026-05-29",
+      "kind": "抽样调查",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S29",
+      "title": "英国议会：一次性禁售后变化及尚未评估问题，9285",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-11/9285",
+      "date": "2026-06",
+      "kind": "部长答复",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S30",
+      "title": "剑桥郡：截至2026年9月30日查处记录",
+      "url": "https://www.cambridgeshire.gov.uk/business/trading-standards/trading-standards-for-consumers/vapes",
+      "date": "2026-09-30",
+      "kind": "地方执法数据",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S31",
+      "title": "Staffordshire：一次性禁令一周年后执法情况",
+      "url": "https://www.staffordshire.gov.uk/newsroom/2026/ban-disposable-vapes-has-impact-fight-against-illegal-products-continues",
+      "date": "2026",
+      "kind": "地方执法通报",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S32",
+      "title": "Tobacco and Vapes Act 2026 解释说明：执法背景",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/18/notes/division/3/index.htm",
+      "date": "2026",
+      "kind": "官方解释说明",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S33",
+      "title": "MHRA：机构责任、WEEE与电池生产者责任",
+      "url": "https://www.gov.uk/government/publications/mhra-e-cigarette-and-vape-products-regulator-profile/mhra-e-cigarette-and-vape-products-regulator-profile",
+      "date": "持续更新",
+      "kind": "监管职责",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S34",
+      "title": "ASA/CAP：免费赠送和实质性折扣规则",
+      "url": "https://www.asa.org.uk/news/new-advertising-guidance-on-tobacco-vapes-and-related-products.html",
+      "date": "2026-10-29",
+      "kind": "行业监管指南",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S35",
+      "title": "Vaping Products (Production, Duty Stamps and Commencement) Regulations 2026，SI 2026/331",
+      "url": "https://www.legislation.gov.uk/uksi/2026/331/contents",
+      "date": "2026",
+      "kind": "实施法规",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S36",
+      "title": "Vaping Duty Stamps (Requirements, Reviews and Appeals) Regulations 2026，SI 2026/338",
+      "url": "https://www.legislation.gov.uk/uksi/2026/338/contents",
+      "date": "2026",
+      "kind": "实施法规",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "S37",
+      "title": "DHSC：年龄核验、销售及代购的实施指南",
+      "url": "https://www.gov.uk/guidance/selling-vaping-and-nicotine-products",
+      "date": "2026",
+      "kind": "官方指南",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "policy_issues": [
+    {
+      "id": "UK01",
+      "topic": "容量与浓度",
+      "instrument": "TRPR 2016 §36",
+      "jurisdiction": "UK；GB/NI通知分轨",
+      "affected": "含尼古丁电子烟、烟弹、补充液",
+      "legal_state": "现行法规",
+      "application": "已适用",
+      "implementation": "MHRA通知体系运行",
+      "transition": "既有规则持续",
+      "enforcement": "MHRA/Trading Standards；上架后仍可查处",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "雾化储液容器不超过2ml；单个含尼古丁补液容器不超过10ml；浓度不超过20mg/ml；补液防漏、儿童防护、防拆封与正常使用剂量一致。",
+      "next_trigger": "§94—106后续实施规则；MHRA针对新结构的正式解释",
+      "sources": [
+        "S14",
+        "S15",
+        "S16",
+        "S18"
+      ]
+    },
+    {
+      "id": "UK02",
+      "topic": "上市通知及质量",
+      "instrument": "TRPR 2016 Part 6",
+      "jurisdiction": "GB/NI",
+      "affected": "生产、进口、贴牌、零售",
+      "legal_state": "现行法规",
+      "application": "已适用",
+      "implementation": "MHRA GB门户与NI EU-CEG",
+      "transition": "产品改变须判断是否重新通知",
+      "enforcement": "技术档案、生产批次、市场合规及安全监测",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "产品通知并公布后才能销售；通知记录不是对所有实际结构的无条件批准。批次质量、材料、排放及安全证据仍须维护。",
+      "next_trigger": "新产品注册制度实施规则；GB/NI门户更新",
+      "sources": [
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ]
+    },
+    {
+      "id": "UK03",
+      "topic": "一次性禁售",
+      "instrument": "英格兰 SI 2024/1216；另三地对应法规",
+      "jurisdiction": "UK四地；各地法律独立",
+      "affected": "有/无尼古丁；线上/线下；供给/为供给持有",
+      "legal_state": "已制定",
+      "application": "2025-06-01起适用",
+      "implementation": "四地地方执法运行",
+      "transition": "无一般售罄宽限",
+      "enforcement": "英格兰可查扣、£200定额罚款及停止/整改通知；后续犯罪处罚另论",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "电池可充电、容器可补充或正常更换；如有线圈，应能由用户更换且备件单独可购。仅有充电口不等于合法复用。",
+      "next_trigger": "Defra禁令与民事制裁复审；实际可更换性调查",
+      "sources": [
+        "S19",
+        "S20",
+        "S29",
+        "S31"
+      ]
+    },
+    {
+      "id": "UK04",
+      "topic": "烟液消费税",
+      "instrument": "Finance Act 2026 Part 4 §§115–116,141",
+      "jurisdiction": "UK",
+      "affected": "生产/进口、保税仓、烟液（含/不含尼古丁）",
+      "legal_state": "已成法",
+      "application": "2026-10-01起适用",
+      "implementation": "HMRC批准与申报",
+      "transition": "税前合资格无标存货至2027-03-31",
+      "enforcement": "HMRC负责；税款、罚款、查扣及刑事责任",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "每10ml £2.20；依应税烟液量计算，硬件本身不因装入税标而改变税率；药品和烟草产品按法定定义排除。VAT继续适用。",
+      "next_trigger": "HMRC税率公告、实收税与零售价格监测",
+      "sources": [
+        "S21",
+        "S22",
+        "S25",
+        "S26"
+      ]
+    },
+    {
+      "id": "UK05",
+      "topic": "物理及数字税标",
+      "instrument": "Finance Act 2026 §§120–131,141；SI 2026/331、338；Force of Law Notice",
+      "jurisdiction": "UK",
+      "affected": "零售包装、贴标人、进口商、批发零售",
+      "legal_state": "已成法及实施制度",
+      "application": "新应税货已需税标；全存货2027-04-01起",
+      "implementation": "物理防伪与数字激活系统运行中",
+      "transition": "有法律效力公告称2027-01-01起不得贴过渡标；一般指南称2027-04-01起仅可贴数字标，存在口径差异",
+      "enforcement": "HMRC；2027-04-01后无标销售禁令；§125罚款依件数与复犯递增",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "税标置于最外层零售包装，打开必须破坏包装或标；18×42mm。数字标需绑定SKU、容量、浓度等信息，并在指定节点扫描。",
+      "next_trigger": "以正式法律通知/书面HMRC澄清复核2027-01-01与04-01差异",
+      "sources": [
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S35",
+        "S36"
+      ]
+    },
+    {
+      "id": "UK06",
+      "topic": "未成年人销售与代购",
+      "instrument": "Tobacco and Vapes Act 2026 Parts 1–3",
+      "jurisdiction": "UK；苏格兰原规则有差异",
+      "affected": "电子烟及其部件、烟液、非药品尼古丁产品",
+      "legal_state": "已成法",
+      "application": "2026-10-29起新增约束",
+      "implementation": "年龄核验与地方执法",
+      "transition": "已实施；具体例外按地区",
+      "enforcement": "英格兰等指定违法可£200 FPN；NI细节需当地确认",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "未满18岁不得销售；成年人代购亦受限；无尼古丁电子烟及口含尼古丁等不再因无烟草/无尼古丁而脱离相应销售规则。",
+      "next_trigger": "各地年龄核验规则、FPN实施和复犯案件",
+      "sources": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S13",
+        "S37"
+      ]
+    },
+    {
+      "id": "UK07",
+      "topic": "免费赠送与实质折扣、售货机",
+      "instrument": "Tobacco and Vapes Act 2026 Parts 1–3",
+      "jurisdiction": "UK；特殊医疗场景例外因地区而异",
+      "affected": "烟草、电子烟及尼古丁产品；线下与线上",
+      "legal_state": "已成法",
+      "application": "2026-10-29起适用",
+      "implementation": "ASA/CAP及地方机关指导",
+      "transition": "公共卫生安排等法定例外",
+      "enforcement": "地方监管与广告自律联动",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "具有推广目的或效果的免费赠送、实质性折扣或相关优惠券受禁；并非所有降价均一律违法。自动售卖/发放受禁，英格兰和威尔士特定成年精神科住院场景有限例外。",
+      "next_trigger": "主管部门、ASA正式解释及案例",
+      "sources": [
+        "S04",
+        "S05",
+        "S34"
+      ]
+    },
+    {
+      "id": "UK08",
+      "topic": "广告与赞助",
+      "instrument": "Tobacco and Vapes Act 2026 Part 6；§176",
+      "jurisdiction": "UK",
+      "affected": "烟草、雾化、其他尼古丁产品；广告发布、设计、网络、赞助",
+      "legal_state": "已成法；广泛广告禁令实施需细则",
+      "application": "政府目标2027-06-01；非全部条款同日",
+      "implementation": "DHSC准备二级法规、Ofcom/CAP配套",
+      "transition": "不得把政府目标当法定全面生效日；已有限制仍适用",
+      "enforcement": "新规刑事责任依条款；实施日期/豁免待核",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "推广性内容与事实性信息区分；公共卫生安排可能有狭义例外。Part 6不同条款分别核对生效及操作规则，不能据日期一概而论。",
+      "next_trigger": "生效令、广告定义与指南正式公布",
+      "sources": [
+        "S01",
+        "S03",
+        "S09",
+        "S10",
+        "S34"
+      ]
+    },
+    {
+      "id": "UK09",
+      "topic": "包装、口味名称及门店展示",
+      "instrument": "Tobacco and Vapes Act 2026 §§94–98；Parts 1–3；2026-07-10征询",
+      "jurisdiction": "UK四地联合",
+      "affected": "电子烟、口含尼古丁、HNB及其他烟草类别",
+      "legal_state": "授权已生效；具体措施征询结束",
+      "application": "未将征询提案认定为现行法律",
+      "implementation": "2026-10-02截止；审阅回应",
+      "transition": "最终生效日期未知",
+      "enforcement": "须待细则；原有包装与安全规则仍执行",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "征询拟限制包装色彩、名称和陈列；单一可识别口味名称及特定描述词限制是提案；不等于全部非烟草口味被禁。",
+      "next_trigger": "政府回应、正式SI、技术图样、过渡期与豁免",
+      "sources": [
+        "S01",
+        "S07",
+        "S08",
+        "S11"
+      ]
+    },
+    {
+      "id": "UK10",
+      "topic": "设备外观与数字特征",
+      "instrument": "Tobacco and Vapes Act 2026 §95；2026-07-10征询",
+      "jurisdiction": "UK四地联合",
+      "affected": "雾化设备、HNB设备",
+      "legal_state": "授权已生效；具体措施征询结束",
+      "application": "未实施征询方案",
+      "implementation": "审阅回应",
+      "transition": "待正式细则",
+      "enforcement": "未来以新法规为准",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "拟限制外观色彩、图案及吸引未成年人的特征；数字屏拟仅呈现安全/状态信息、灰阶显示；状态指示灯提案有区别。不是现行全面禁止屏幕或蓝牙。",
+      "next_trigger": "正式设备特征定义、软件与指示灯边界",
+      "sources": [
+        "S01",
+        "S07",
+        "S08",
+        "S11"
+      ]
+    },
+    {
+      "id": "UK11",
+      "topic": "成分、排放、尼古丁与设备规格",
+      "instrument": "Tobacco and Vapes Act 2026 §§95–97；2025证据征集",
+      "jurisdiction": "UK",
+      "affected": "雾化、口含尼古丁、相关烟草",
+      "legal_state": "已授权；征集证据",
+      "application": "现行TRPR继续；新限制未定",
+      "implementation": "征集2025-12-03截止；后续政策开发",
+      "transition": "无可核日期",
+      "enforcement": "具体标准待立法",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "政府调查香料/成分、重金属迁移、排放、尼古丁水平、设备尺寸形状与技术；没有核到新的全国全面风味禁令或新数值上限。",
+      "next_trigger": "专项征询、毒理与排放测试要求及法定限值",
+      "sources": [
+        "S01",
+        "S11",
+        "S12",
+        "S14"
+      ]
+    },
+    {
+      "id": "UK12",
+      "topic": "新产品注册",
+      "instrument": "Tobacco and Vapes Act 2026 §§99–106",
+      "jurisdiction": "UK，需结合GB/NI",
+      "affected": "烟草、雾化、尼古丁产品及责任主体",
+      "legal_state": "已授权",
+      "application": "具体注册细则未核到生效",
+      "implementation": "政府曾征集证据",
+      "transition": "待规则",
+      "enforcement": "现行MHRA等规则继续",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "授权设注册、信息、研究、责任人、测试与安全要求；不能将其等同美国PMTA或宣布现有MHRA流程已经废除。",
+      "next_trigger": "注册范围、文件、费用、实施日期、现有通知迁移",
+      "sources": [
+        "S01",
+        "S11",
+        "S14",
+        "S17"
+      ]
+    },
+    {
+      "id": "UK13",
+      "topic": "零售许可与登记",
+      "instrument": "Tobacco and Vapes Act 2026 Parts 1–3；§175",
+      "jurisdiction": "英格兰/威尔士/NI许可；苏格兰登记",
+      "affected": "各类零售商、线上主体（具体制度待定）",
+      "legal_state": "授权；苏格兰登记扩展已启动",
+      "application": "苏格兰新增对象2027-04-29登记期限；其他地区依细则",
+      "implementation": "许可实施尚待配套；NI有登记/许可安排",
+      "transition": "苏格兰新范围登记期至2027-04-29",
+      "enforcement": "地方机关；许可罪行法定框架不等于现行普遍许可义务",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "区别苏格兰扩展登记与其他地区未来许可。不要将未来日期或地方协会报道视为已确定全国统一生效日。",
+      "next_trigger": "许可征询及条例、NI当地命令、苏格兰登记合规",
+      "sources": [
+        "S01",
+        "S03",
+        "S08",
+        "S13",
+        "S11"
+      ]
+    },
+    {
+      "id": "UK14",
+      "topic": "使用场所",
+      "instrument": "Tobacco and Vapes Act 2026 Part 7；英格兰2026-02征询",
+      "jurisdiction": "英格兰征询；各地分权",
+      "affected": "烟草、HNB、电子烟的使用",
+      "legal_state": "授权及征询；待分地实施",
+      "application": "新增具体场所未核定",
+      "implementation": "英格兰征询关闭",
+      "transition": "等待政府回应、指定及标识规则",
+      "enforcement": "既有场所与私有场所规则仍适用",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "拟在部分公共空间扩展禁烟并指定禁雾化、禁HNB场所；具体位置与例外不能提前认定。",
+      "next_trigger": "各地生效命令、场所清单及例外",
+      "sources": [
+        "S01",
+        "S03",
+        "S12"
+      ]
+    },
+    {
+      "id": "UK15",
+      "topic": "烟草出生队列",
+      "instrument": "Tobacco and Vapes Act 2026 §1、§52、§72、§175等",
+      "jurisdiction": "UK",
+      "affected": "烟草（含HNB烟草耗材）、草本吸烟产品、卷烟纸",
+      "legal_state": "已成法",
+      "application": "2027-01-01起年龄新规",
+      "implementation": "政府发布销售及标识指南",
+      "transition": "截至2026-12-07仍未到新年龄节点",
+      "enforcement": "地方机关按新规则执法",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "禁止向2009-01-01及之后出生者销售法定烟草等；与电子烟/无烟草尼古丁产品的18岁规则不同。不是普遍禁烟或全面停售HNB。",
+      "next_trigger": "2027-01-01生效、销售与标识执行",
+      "sources": [
+        "S01",
+        "S03",
+        "S06"
+      ]
+    },
+    {
+      "id": "UK16",
+      "topic": "HNB风味和口含烟分类",
+      "instrument": "TRPR及NI 2023修订；Tobacco and Vapes Act 2026 Parts 1–4",
+      "jurisdiction": "GB/NI差异",
+      "affected": "HNB烟草、含烟草口含产品、无烟草尼古丁袋",
+      "legal_state": "现行规则与新法",
+      "application": "NI HNB特征风味限制已适用；英国口含烟禁售继续",
+      "implementation": "分类与地方执法",
+      "transition": "无本轮发现的新通用风味禁期",
+      "enforcement": "主管部门依品类查处",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "NI与GB的HNB风味规则不同；snus等受禁的口含烟草不是无烟草尼古丁袋。后者纳入2026年新销售及推广规则。",
+      "next_trigger": "HNB新成分/包装细则、NI具体法条及产品分类核验",
+      "sources": [
+        "S06",
+        "S11",
+        "S14",
+        "S04"
+      ]
+    },
+    {
+      "id": "UK17",
+      "topic": "废弃回收与生产者责任",
+      "instrument": "WEEE Regulations 2013；Waste Batteries and Accumulators Regulations 2009",
+      "jurisdiction": "UK；生产者地域义务",
+      "affected": "电池、设备、使用后烟弹等",
+      "legal_state": "现行法规",
+      "application": "已适用",
+      "implementation": "生产者登记、回收及资金责任",
+      "transition": "禁一次性后仍须回收旧设备",
+      "enforcement": "OPSS、环境监管部门；地方职责有别",
+      "judicial": "未进行系统判例检索；不据此判断无争议",
+      "requirement": "零售商提供回收服务；相关生产者承担登记和废弃处理责任。复用不自动免除回收义务。",
+      "next_trigger": "回收规则更新、回收量和产品生命周期证据",
+      "sources": [
+        "S20",
+        "S33"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-06-01",
+      "event": "一次性禁售",
+      "status": "已生效",
+      "sources": [
+        "S19",
+        "S20"
+      ]
+    },
+    {
+      "date": "2026-04-29",
+      "event": "新法获御准",
+      "status": "已成法",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "date": "2026-07-10",
+      "event": "联合征询启动",
+      "status": "征询",
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "event": "VPD税与税标制度启动",
+      "status": "已生效",
+      "sources": [
+        "S21",
+        "S22"
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "event": "包装、外观、展示征询结束",
+      "status": "征询结束",
+      "sources": [
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "event": "年龄、代购、免费推广、自动售卖规则",
+      "status": "已生效",
+      "sources": [
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "event": "烟草出生队列；税标按法律公告核对",
+      "status": "法定节点/税标冲突",
+      "sources": [
+        "S03",
+        "S06",
+        "S24"
+      ]
+    },
+    {
+      "date": "2027-04-01",
+      "event": "全存货有效税标要求",
+      "status": "法定节点",
+      "sources": [
+        "S21",
+        "S25"
+      ]
+    },
+    {
+      "date": "2027-04-29",
+      "event": "苏格兰新增零售登记范围的期限",
+      "status": "官方节点",
+      "sources": [
+        "S13"
+      ]
+    },
+    {
+      "date": "2027-06-01",
+      "event": "广泛广告与赞助禁令实施目标",
+      "status": "政府计划；待细则",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    }
+  ],
+  "observed_data": [
+    {
+      "id": "E01",
+      "metric": "GB成年主要使用一次性比例",
+      "year": 2023,
+      "value": 31,
+      "unit": "%",
+      "scope": "ASH调查：成年当前电子烟使用者中主要使用一次性",
+      "sources": [
+        "S27",
+        "S28"
+      ]
+    },
+    {
+      "id": "E02",
+      "metric": "GB成年主要使用一次性比例",
+      "year": 2025,
+      "value": 24,
+      "unit": "%",
+      "scope": "禁令前调查；同口径",
+      "sources": [
+        "S28"
+      ]
+    },
+    {
+      "id": "E03",
+      "metric": "GB成年主要使用一次性比例",
+      "year": 2026,
+      "value": 8,
+      "unit": "%",
+      "scope": "自报主要使用；非销售份额或违法率",
+      "sources": [
+        "S27",
+        "S28"
+      ]
+    },
+    {
+      "id": "E04",
+      "metric": "GB 11–17岁当前电子烟使用者主要使用一次性比例",
+      "year": 2023,
+      "value": 69,
+      "unit": "%",
+      "scope": "ASH/YouGov调查；监管监测",
+      "sources": [
+        "S28"
+      ]
+    },
+    {
+      "id": "E05",
+      "metric": "GB 11–17岁当前电子烟使用者主要使用一次性比例",
+      "year": 2025,
+      "value": 42,
+      "unit": "%",
+      "scope": "禁令前调查",
+      "sources": [
+        "S28"
+      ]
+    },
+    {
+      "id": "E06",
+      "metric": "GB 11–17岁当前电子烟使用者主要使用一次性比例",
+      "year": 2026,
+      "value": 13,
+      "unit": "%",
+      "scope": "非全体青少年使用率",
+      "sources": [
+        "S28"
+      ]
+    },
+    {
+      "id": "E07",
+      "metric": "GB成年当前电子烟使用者估计",
+      "year": 2026,
+      "value": 5.5,
+      "unit": "百万人",
+      "scope": "ASH样本13,259；非销量",
+      "sources": [
+        "S27"
+      ]
+    },
+    {
+      "id": "E08",
+      "metric": "GB成年当前电子烟使用者比例",
+      "year": 2026,
+      "value": 10,
+      "unit": "%",
+      "scope": "ASH四舍五入约10%；与去年持平",
+      "sources": [
+        "S27"
+      ]
+    },
+    {
+      "id": "E09",
+      "metric": "GB成年电子烟使用者中曾吸烟而已戒烟比例",
+      "year": 2026,
+      "value": 60,
+      "unit": "%",
+      "scope": "自报曾吸烟；不能推导政策因果",
+      "sources": [
+        "S27"
+      ]
+    },
+    {
+      "id": "E10",
+      "metric": "一次性电子烟每周购买量估计",
+      "year": 2024,
+      "value": 7.3,
+      "unit": "百万支/周",
+      "scope": "议会答复引用Material Focus；研究估计",
+      "sources": [
+        "S29"
+      ]
+    },
+    {
+      "id": "E11",
+      "metric": "一次性电子烟每周购买量估计",
+      "year": 2025,
+      "value": 2.2,
+      "unit": "百万支/周",
+      "scope": "调查估计非行政记录；议会答复转述",
+      "sources": [
+        "S29"
+      ]
+    },
+    {
+      "id": "E12",
+      "metric": "剑桥郡被查扣不合法电子烟",
+      "year": 2026,
+      "value": 198,
+      "unit": "支",
+      "scope": "1–9月；6家企业被检查；非仅一次性",
+      "sources": [
+        "S30"
+      ]
+    },
+    {
+      "id": "E13",
+      "metric": "英格兰未成年人测试购买电子烟失败率",
+      "year": 2025,
+      "value": 23,
+      "unit": "%",
+      "scope": "2024/25，测试超过3100处；抽查非全国零售失败率",
+      "sources": [
+        "S32"
+      ]
+    },
+    {
+      "id": "E14",
+      "metric": "Staffordshire前一年查扣不合法电子烟",
+      "year": 2026,
+      "value": 18000,
+      "unit": "支以上",
+      "scope": "地方通报；各类非法电子烟，非仅一次性；不推全国",
+      "sources": [
+        "S31"
+      ]
+    }
+  ],
+  "outlooks": [
+    {
+      "policy_ids": [
+        "UK01",
+        "UK02"
+      ],
+      "short_term": "TRPR基础安全与通知继续有效；若新注册/产品标准正式落地才产生替换或叠加。",
+      "long_term": "可能形成与新注册、材料安全和排放要求更紧密的制度连接；保持GB/NI分轨核验。",
+      "revision_trigger": "现行§36与新法§99–106；新SI改变或废止既有要求时改判。",
+      "confidence": "较高：现行；条件：细则",
+      "sources": [
+        "S01",
+        "S14",
+        "S17"
+      ]
+    },
+    {
+      "policy_ids": [
+        "UK03"
+      ],
+      "short_term": "复用规则持续；监管重点包括备件是否实际可购、实质复用及容量合规。",
+      "long_term": "Defra复审可能修订定义、执法工具或环境要求，也可能保持原规则。",
+      "revision_trigger": "2026议会答复明确继续监测及三年内审查；若无修改即维持。",
+      "confidence": "较高：制度连续；复审结果未定",
+      "sources": [
+        "S19",
+        "S20",
+        "S29"
+      ]
+    },
+    {
+      "policy_ids": [
+        "UK04",
+        "UK05"
+      ],
+      "short_term": "2027-04-01零售无标禁令是明确法定节点；税额及数字系统依实施安排运行。",
+      "long_term": "税率与追溯制度可能随财政及执行评估变化；不能据此假定必然涨税。",
+      "revision_trigger": "Finance Act §141；HMRC公告与指南冲突先按较严格正式公告核验。税率修法或延期令是反证。",
+      "confidence": "较高：法定节点；过渡细节需澄清",
+      "sources": [
+        "S21",
+        "S22",
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "policy_ids": [
+        "UK06",
+        "UK07"
+      ],
+      "short_term": "新销售/代购及推广规则继续执行；查处和合规解释积累。",
+      "long_term": "规则可随法定复审调整；处罚力度取决于人员及证据。",
+      "revision_trigger": "2026-10-29已经实施；配套指南、案例或豁免修订触发更新。",
+      "confidence": "较高：已实施；效果待证",
+      "sources": [
+        "S04",
+        "S05",
+        "S32",
+        "S34"
+      ]
+    },
+    {
+      "policy_ids": [
+        "UK08"
+      ],
+      "short_term": "政府计划2027-06-01启用广泛广告禁令；须等待生效及细则核实。",
+      "long_term": "推广性传播与事实信息边界可能随案例和指南细化。",
+      "revision_trigger": "2026-09-04部长答复；若生效令日期不同、范围或豁免变化则更新。",
+      "confidence": "官方计划明确，法律节点待核",
+      "sources": [
+        "S09",
+        "S10",
+        "S03"
+      ]
+    },
+    {
+      "policy_ids": [
+        "UK09",
+        "UK10"
+      ],
+      "short_term": "2026年征询后可进入政府回应和正式细则阶段；具体颜色、显示内容、命名、陈列可能改变。",
+      "long_term": "若实施，评估实际青年吸引力与成年知情、产品安全信息之间的平衡；细则可再修订。",
+      "revision_trigger": "征询明确目标、选项；政府回应取消、缩窄或延期则重新分类。",
+      "confidence": "条件：中等，方案尚未定",
+      "sources": [
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "policy_ids": [
+        "UK11",
+        "UK12"
+      ],
+      "short_term": "成分、尼古丁与排放以及注册可能进入后续征询/细则；没有已核实的数值新标准。",
+      "long_term": "可能建立更完整的安全证据、上市主体责任和监测制度；若仅保留现行TRPR则不改。",
+      "revision_trigger": "2025证据征集及授权；以正式征询、SI和技术标准为触发。",
+      "confidence": "条件：方向有证据，内容不确定",
+      "sources": [
+        "S01",
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "policy_ids": [
+        "UK13"
+      ],
+      "short_term": "苏格兰2027-04-29节点明确；英格兰、威尔士、NI依不同实施程序。",
+      "long_term": "许可/登记有望成为可核对的渠道身份制度，具体覆盖和行政能力不确定。",
+      "revision_trigger": "苏格兰公告与§175；当地生效令、许可征询和收费规则触发修订。",
+      "confidence": "较高：苏格兰节点；其他条件",
+      "sources": [
+        "S01",
+        "S03",
+        "S08",
+        "S13"
+      ]
+    },
+    {
+      "policy_ids": [
+        "UK14"
+      ],
+      "short_term": "英格兰先前征询等待政府回应；其他地区自行安排，未出现统一场所清单。",
+      "long_term": "场所限制可能逐步细化，或因征询反馈缩窄；需分地跟踪。",
+      "revision_trigger": "2026-02征询及Part 7，公布正式指定场所/例外为触发。",
+      "confidence": "条件：中等",
+      "sources": [
+        "S03",
+        "S12"
+      ]
+    },
+    {
+      "policy_ids": [
+        "UK15",
+        "UK16"
+      ],
+      "short_term": "烟草出生队列年龄新规2027-01-01实施；现有HNB与口含烟分类维持直到修改。",
+      "long_term": "队列限制逐年覆盖新的成年年龄；GB/NI风味差异仍须核对；不能外推HNB禁售。",
+      "revision_trigger": "§175明确日期；HNB与snus分类依现行法规；后续分类/豁免修订触发。",
+      "confidence": "较高：年龄节点；其他规则依修订",
+      "sources": [
+        "S03",
+        "S06",
+        "S11"
+      ]
+    },
+    {
+      "policy_ids": [
+        "UK17"
+      ],
+      "short_term": "现有WEEE与电池责任持续，禁一次性不取消旧设备回收。",
+      "long_term": "若环境复审产生更严格的生命周期要求，再调整；不能提前认定强制电池易拆等新要求。",
+      "revision_trigger": "现行规则与Defra指南；回收标准或修法为触发。",
+      "confidence": "较高：当前责任；未来条件",
+      "sources": [
+        "S20",
+        "S29",
+        "S33"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "title": "一次性禁售×TRPR",
+      "policy_ids": "UK03 × UK01/02",
+      "relationship": "双重门槛：可复用不能放宽2ml/10ml/20mg/ml。通知公布也不能替代对真实结构合规的审查。",
+      "sources": [
+        "S14",
+        "S16",
+        "S19"
+      ]
+    },
+    {
+      "title": "税收×复用",
+      "policy_ids": "UK04/05 × UK03",
+      "relationship": "前者按液体体积纳税并识别零售包装，后者限制硬件生命周期；两者分别适用。不能用税标证明结构合规，也不能用复用免税。",
+      "sources": [
+        "S19",
+        "S21",
+        "S23"
+      ]
+    },
+    {
+      "title": "税标×素面包装",
+      "policy_ids": "UK05 × UK09",
+      "relationship": "现行防拆税标与可能出现的新包装限制需要同时满足；正式规则发布前不应认定存在法条冲突。",
+      "sources": [
+        "S07",
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "title": "新注册×税标×零售身份",
+      "policy_ids": "UK12 × UK05 × UK13",
+      "relationship": "产品身份、零售单元的税标和销售主体资质是不同层级；制度叠加可增强核查能力，但并非一个数据库或一张证书。",
+      "sources": [
+        "S01",
+        "S11",
+        "S13",
+        "S23"
+      ]
+    },
+    {
+      "title": "年龄/广告×公共卫生",
+      "policy_ids": "UK06/07/08 × UK15",
+      "relationship": "防止青少年接触和促销与支持成年吸烟者戒烟并存；法定公共卫生例外范围有限。烟草出生队列并不延伸至一般无烟草电子烟。",
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S10"
+      ]
+    },
+    {
+      "title": "场所×分权",
+      "policy_ids": "UK14 × UK16",
+      "relationship": "禁用场所、HNB风味与零售登记存在地区差异；跨英格兰、苏格兰、威尔士、NI需分开核对。",
+      "sources": [
+        "S01",
+        "S12",
+        "S13",
+        "S11"
+      ]
+    }
+  ],
+  "needs": [
+    {
+      "id": "N01",
+      "title": "真实可复用且安全更换",
+      "policy_ids": [
+        "UK03",
+        "UK17"
+      ],
+      "attribution_chain": "原一次性整机用完即弃 → 复用、备件、回收成为明确条件",
+      "need": "既有成年使用者在更换耗材时需要安全、易理解的正确装配，并避免泄漏、误装和电池弃置。",
+      "existing_satisfaction": "可更换烟弹及开放式设备是已知满足类型；未逐型号核验耐久、可得性或真实失效率。",
+      "state": "法规直接要求；真实使用差距为待验证假设",
+      "minimal_validation": "取合规样本核查说明书、备件可购、装配安全与寿命；区分设计和实际可得。",
+      "sources": [
+        "S19",
+        "S20",
+        "S28"
+      ]
+    },
+    {
+      "id": "N02",
+      "title": "包装完整性与可验证信息",
+      "policy_ids": [
+        "UK05"
+      ],
+      "attribution_chain": "原零售包装无需VPD标 → 最外层防拆税标及数字查验",
+      "need": "合规产品的零售包装需保持防拆完整且可读取税标，不牺牲现有儿童防护、危险警示与说明信息。",
+      "existing_satisfaction": "HMRC已给出明确外贴要求及数字流程；现有SKU包装的空间/材料/耐磨冲突未查证。",
+      "state": "基本合规要求，具体工程缺口待样本核实",
+      "minimal_validation": "在样品上核对18×42mm税标及警示空间、打开破坏、扫码一致性；不替代正式规则。",
+      "sources": [
+        "S14",
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "id": "N03",
+      "title": "简化界面下的安全信息可理解",
+      "policy_ids": [
+        "UK09",
+        "UK10"
+      ],
+      "attribution_chain": "现行外观规则 → 若灰阶及状态显示限制落地",
+      "need": "成年使用者应仍能准确理解电量、故障、充电等必要安全信息，且不依赖受限的娱乐性呈现。",
+      "existing_satisfaction": "征询文本已明确状态信息与灯光例外方向；没有实际用户可理解性证据。",
+      "state": "条件储备；不是已发生痛点",
+      "minimal_validation": "正式法规确定后，开展安全告警可理解性/误操作测试，关注易读性及色觉差异。",
+      "sources": [
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "id": "N04",
+      "title": "非促销性、清楚的风险与产品信息",
+      "policy_ids": [
+        "UK06",
+        "UK07",
+        "UK08",
+        "UK09",
+        "UK13"
+      ],
+      "attribution_chain": "推广及年龄规则收紧，未来可能隐藏陈列 → 产品比较和使用信息须与推广区分",
+      "need": "成年使用者需从允许的事实性信息识别产品类别、成分、风险、使用与回收方式；未成年人不得获得促销诱导。",
+      "existing_satisfaction": "网站可提供非促销性事实信息的政策方向已明确；未来展示细则与实际信息缺口未验证。",
+      "state": "条件储备；信息安全与消费者保护需求",
+      "minimal_validation": "检查正式指南、包装警示及成年消费者对安全信息理解；不设计促进购买的内容。",
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S10"
+      ]
+    },
+    {
+      "id": "N05",
+      "title": "成分、材料与排放可验证的安全性",
+      "policy_ids": [
+        "UK01",
+        "UK02",
+        "UK11",
+        "UK12",
+        "UK16"
+      ],
+      "attribution_chain": "现有质量和通知要求 → 未来可能扩展注册、测试及排放标准",
+      "need": "监管者及成年用户需要可验证的产品安全与成分一致性；批次变动不得破坏现行法定质量与警示。",
+      "existing_satisfaction": "当前TRPR已有质量/成分、批次责任；新限值尚不明确；不推定现有产品达标或不达标。",
+      "state": "基本要求 + 条件储备；非新体验需求",
+      "minimal_validation": "跟踪具体限值；核对测试方法、迁移与排放数据的工况及可重复性。",
+      "sources": [
+        "S11",
+        "S14",
+        "S18"
+      ]
+    }
+  ],
+  "need_disposition": {
+    "UK01": "N05；基础安全约束",
+    "UK02": "N05；通知操作不计产品需求",
+    "UK03": "N01",
+    "UK04": "基本税收约束；价格实证未获得，不构造消费者缺口",
+    "UK05": "N02；纯申报操作排除",
+    "UK06": "N04；年龄核验主要属零售义务",
+    "UK07": "N04；禁止推广属于基本要求",
+    "UK08": "N04（条件）",
+    "UK09": "N03/N04（条件）",
+    "UK10": "N03（条件）",
+    "UK11": "N05（条件）",
+    "UK12": "N05（条件）；纯注册流程排除",
+    "UK13": "N04关联；许可手续本身排除",
+    "UK14": "条件观察；未发现有证据的产品相关缺口，不提出绕开场所规定的设计",
+    "UK15": "烟草年龄约束；无独立产品需求",
+    "UK16": "N05；依法区分品类",
+    "UK17": "N01；回收基本要求"
+  },
+  "limitations": [
+    "No UK FMCG or adult VOC baseline; no validated unmet needs.",
+    "Not exhaustive legal inventory or full MI08 native schema validation; no per-instrument seven-tab workbook.",
+    "No comprehensive roll-call, stakeholder, or judicial review.",
+    "General HMRC guidance and Force of Law Notice conflict on transitional stamp affixing dates; follow formal notice and seek written clarification.",
+    "Four-nation single-use ban and enforcement based on Defra cross-UK guidance plus English statutory text; other local instruments not fully deep-read."
+  ],
+  "content_sha256": "c45fdeea1a815fb7cb05f22378fe094676adc3458caa0d64450fbe189e878e3f"
+}

@@ -1,0 +1,1243 @@
+{
+ "schema": "shared-variable-dictionary/1.0.0",
+ "ctq_id": "CTQ-LEAK-EXTERNAL",
+ "version": "1.1.0",
+ "as_of": "2026-10-31",
+ "variables": [
+  {
+   "variable_id": "V-D-HEADSPACE-DP",
+   "name": "顶空-外部压差",
+   "slot": "D",
+   "unit": "kPa",
+   "definition": "储液仓顶空绝压减外部环境绝压；正值推动液体外移",
+   "roles_allowed": "M",
+   "measurement": {
+    "method": "仓内微型压力传感/打孔压力计，同时记外部绝压",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": 0,
+    "high": 55,
+    "range_type": "theory",
+    "source_ids": [
+     "P-CABIN",
+     "P-ASTM6653",
+     "T-IDEALGAS"
+    ]
+   },
+   "used_by": {
+    "tree": "作用环节S2/S3",
+    "maturity": "X接口差异：顶空体积",
+    "mechanism": "XM01核心中间量",
+    "failure": "H01/H02/H03条件"
+   },
+   "aliases": [
+    "仓内压差",
+    "仓内正压"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-D-HYDRO",
+   "name": "液柱静压",
+   "slot": "D",
+   "unit": "kPa",
+   "definition": "液面至出液界面高度×ρg",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "几何计算",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": 0,
+    "high": 1,
+    "range_type": "theory",
+    "source_ids": [
+     "T-HYDRO"
+    ]
+   },
+   "used_by": {
+    "tree": "姿态相关分支",
+    "maturity": "",
+    "mechanism": "XM02/XM03",
+    "failure": "H04"
+   },
+   "aliases": [
+    "液位压力"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-D-INERTIA",
+   "name": "惯性压（跌落/冲击）",
+   "slot": "D",
+   "unit": "kPa",
+   "definition": "ρ·a·h，持续时间同冲击脉宽",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "加速度计+高速压力",
+    "status": "research"
+   },
+   "typical_range": {
+    "low": 5,
+    "high": 60,
+    "range_type": "example",
+    "source_ids": [
+     "T-HYDRO"
+    ]
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "可靠性证据门",
+    "mechanism": "XM10",
+    "failure": "H05"
+   },
+   "aliases": [
+    "冲击"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-D-SUCTION",
+   "name": "抽吸负压（口端）",
+   "slot": "D",
+   "unit": "kPa",
+   "definition": "抽吸时吸嘴相对外部负压",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "吸阻测试台",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "",
+    "mechanism": "XM07",
+    "failure": "H08/H12"
+   },
+   "aliases": [
+    "吸阻"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-D-CAPPING-DV",
+   "name": "封口压缩体积",
+   "slot": "D",
+   "unit": "mL",
+   "definition": "压装行程排挤的气体体积",
+   "roles_allowed": "X",
+   "measurement": {
+    "method": "位移×截面",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R7",
+    "maturity": "",
+    "mechanism": "XM01",
+    "failure": "H01"
+   },
+   "aliases": [
+    "压装排气"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-L-TEMP",
+   "name": "环境温度及变化幅度",
+   "slot": "L",
+   "unit": "°C",
+   "definition": "产品所处环境温度与ΔT、速率",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "温箱",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": -10,
+    "high": 60,
+    "range_type": "example",
+    "source_ids": [
+     "P-PMI2016"
+    ]
+   },
+   "used_by": {
+    "tree": "stage S2/S3",
+    "maturity": "目标画像工况",
+    "mechanism": "XM01/XM08",
+    "failure": "H02"
+   },
+   "aliases": [
+    "温度"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-L-PAMB",
+   "name": "外部绝压",
+   "slot": "L",
+   "unit": "kPa",
+   "definition": "外部环境绝压最低值与降压速率",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "低压箱",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": 48,
+    "high": 101.3,
+    "range_type": "theory",
+    "source_ids": [
+     "P-CABIN",
+     "P-ASTM6653",
+     "P-PMI2016"
+    ]
+   },
+   "used_by": {
+    "tree": "stage S3",
+    "maturity": "目标画像工况",
+    "mechanism": "XM01",
+    "failure": "H03"
+   },
+   "aliases": [
+    "低气压"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-L-ORIENT",
+   "name": "姿态",
+   "slot": "L",
+   "unit": "1",
+   "definition": "竖直/倒置/水平及持续时间",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "夹具",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": [
+     "P-PMI2016"
+    ]
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "",
+    "mechanism": "XM03",
+    "failure": "H04"
+   },
+   "aliases": [
+    "姿态"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-L-CYCLES",
+   "name": "温压循环次数",
+   "slot": "L",
+   "unit": "次",
+   "definition": "经历的温度或外压循环次数",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "循环箱",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "可靠性证据门",
+    "mechanism": "XM01/XM06",
+    "failure": "H17"
+   },
+   "aliases": [
+    "循环"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-L-AGE",
+   "name": "浸液老化历程",
+   "slot": "L",
+   "unit": "h@°C",
+   "definition": "接触烟油的时间与温度",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "浸泡老化",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "可靠性证据门",
+    "mechanism": "XM09",
+    "failure": "H06"
+   },
+   "aliases": [
+    "老化"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-H-WICK-PC",
+   "name": "芯毛细保持压",
+   "slot": "H",
+   "unit": "kPa",
+   "definition": "芯被液体饱和时阻止液体外排/气体进入的毛细压，2γcosθ/r_eff",
+   "roles_allowed": "M",
+   "measurement": {
+    "method": "突破压/排驱试验",
+    "status": "research"
+   },
+   "typical_range": {
+    "low": 1,
+    "high": 11,
+    "range_type": "theory",
+    "source_ids": [
+     "T-LAPLACE",
+     "P-ST-DE",
+     "P-PG-CB"
+    ]
+   },
+   "used_by": {
+    "tree": "R3分支参数",
+    "maturity": "T证据门",
+    "mechanism": "XM02核心",
+    "failure": "H01/H08基本事件"
+   },
+   "aliases": [
+    "毛细保持",
+    "锁油"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-H-VENT-LEP",
+   "name": "通气膜液体进入压（真实烟油）",
+   "slot": "H",
+   "unit": "kPa",
+   "definition": "膜被真实烟油突破所需压差，ΔP=−2Bγcosθ/r_max",
+   "roles_allowed": "M",
+   "measurement": {
+    "method": "液体进入压测试（烟油、20/40°C）",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": 0,
+    "high": 80,
+    "range_type": "theory",
+    "source_ids": [
+     "P-LEP",
+     "P-GORE"
+    ]
+   },
+   "used_by": {
+    "tree": "R4分支参数",
+    "maturity": "X接口差异：配方",
+    "mechanism": "XM03",
+    "failure": "H10"
+   },
+   "aliases": [
+    "阻液",
+    "突破压"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-H-SEAL-CP",
+   "name": "密封接触应力",
+   "slot": "H",
+   "unit": "kPa",
+   "definition": "密封界面平均接触压力",
+   "roles_allowed": "X",
+   "measurement": {
+    "method": "压敏膜/有限元",
+    "status": "research"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R6",
+    "maturity": "",
+    "mechanism": "XM04",
+    "failure": "H05/H06/H07"
+   },
+   "aliases": [
+    "压缩量"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-H-VALVE-CRACK",
+   "name": "阀开启压",
+   "slot": "H",
+   "unit": "kPa",
+   "definition": "单向阀/启闭阀开启压差",
+   "roles_allowed": "X",
+   "measurement": {
+    "method": "压差—流量",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R2/R4",
+    "maturity": "",
+    "mechanism": "XM05",
+    "failure": "H15"
+   },
+   "aliases": [
+    "开启压"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-MP-GAMMA",
+   "name": "烟油表面张力",
+   "slot": "MP",
+   "unit": "mN/m",
+   "definition": "目标配方在使用温度下的表面张力",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "悬滴/吊环",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": 35,
+    "high": 64,
+    "range_type": "claim_range",
+    "source_ids": [
+     "P-ST-DE",
+     "P-PG-CB",
+     "P-PG-ALFA"
+    ]
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "X接口差异：配方",
+    "mechanism": "XM02/XM03/XM08",
+    "failure": "H16"
+   },
+   "aliases": [
+    "表面张力"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-MP-THETA",
+   "name": "接触角（烟油/材料）",
+   "slot": "MP",
+   "unit": "°",
+   "definition": "烟油在芯、膜、壳材料上的静态/后退接触角",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "接触角仪",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "",
+    "mechanism": "XM02/XM03",
+    "failure": "H09/H10"
+   },
+   "aliases": [
+    "润湿"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-MP-MU",
+   "name": "烟油黏度",
+   "slot": "MP",
+   "unit": "mPa·s",
+   "definition": "目标配方在使用温度下黏度",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "旋转黏度计",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": [
+     "P-VISC-ACS"
+    ]
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "",
+    "mechanism": "XM08",
+    "failure": "H14/H16"
+   },
+   "aliases": [
+    "黏度"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-MP-BETA",
+   "name": "烟油体积膨胀系数",
+   "slot": "MP",
+   "unit": "1/K",
+   "definition": "液体体积热膨胀系数",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "比重瓶/密度—温度",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": 0.0005,
+    "high": 0.0007,
+    "range_type": "example",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "",
+    "mechanism": "XM01",
+    "failure": "H02"
+   },
+   "aliases": [
+    "热膨胀"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-MP-SWELL",
+   "name": "弹性体浸液体积变化",
+   "slot": "MP",
+   "unit": "%",
+   "definition": "密封材料在烟油中浸泡后体积/质量变化",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "浸泡称重(ASTM D471类)",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R6",
+    "maturity": "可靠性证据门",
+    "mechanism": "XM09",
+    "failure": "H06"
+   },
+   "aliases": [
+    "溶胀"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-MP-CSET",
+   "name": "压缩永久变形",
+   "slot": "MP",
+   "unit": "%",
+   "definition": "规定温度时间后的压缩永久变形",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "压缩永久变形试验",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R6",
+    "maturity": "可靠性证据门",
+    "mechanism": "XM09",
+    "failure": "H06"
+   },
+   "aliases": [
+    "压缩永久变形"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-P-WICK-R",
+   "name": "供液路流阻",
+   "slot": "P",
+   "unit": "kPa·s/mL",
+   "definition": "储液至雾化区的液体流阻（达西）",
+   "roles_allowed": "X",
+   "measurement": {
+    "method": "压差—流量",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R2/R3",
+    "maturity": "",
+    "mechanism": "XM02",
+    "failure": "H08/H14"
+   },
+   "aliases": [
+    "供液阻力"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-P-VENT-R",
+   "name": "均压通路气阻",
+   "slot": "P",
+   "unit": "kPa·s/mL",
+   "definition": "均压/补气通路的气体流阻（干/湿态）",
+   "roles_allowed": "X",
+   "measurement": {
+    "method": "气流—压差（干湿两态）",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": [
+     "P-GORE"
+    ]
+   },
+   "used_by": {
+    "tree": "R4",
+    "maturity": "",
+    "mechanism": "XM03",
+    "failure": "H03/H09"
+   },
+   "aliases": [
+    "通气阻力"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-P-BYPASS",
+   "name": "旁路连通状态",
+   "slot": "P",
+   "unit": "1",
+   "definition": "密封或接缝是否形成连通液路",
+   "roles_allowed": "S",
+   "measurement": {
+    "method": "染色示踪/拆解",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R6",
+    "maturity": "",
+    "mechanism": "XM04",
+    "failure": "H05/H07"
+   },
+   "aliases": [
+    "旁路"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-S-GATE",
+   "name": "通路门控状态",
+   "slot": "S",
+   "unit": "1",
+   "definition": "隔离/阀为闭、开、半开",
+   "roles_allowed": "S",
+   "measurement": {
+    "method": "拆解/压差",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R1/R2",
+    "maturity": "",
+    "mechanism": "XM05",
+    "failure": "H13/H15"
+   },
+   "aliases": [
+    "启闭状态"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-C-HEADSPACE-V",
+   "name": "顶空体积",
+   "slot": "C",
+   "unit": "mL",
+   "definition": "储液仓内气相体积（随耗液增大）",
+   "roles_allowed": "X",
+   "measurement": {
+    "method": "灌装量差值",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": 0.3,
+    "high": 5,
+    "range_type": "example",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R5/R7",
+    "maturity": "X接口差异：容量",
+    "mechanism": "XM01/XM06",
+    "failure": "H02/H03"
+   },
+   "aliases": [
+    "顶空"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-C-DISPLACE",
+   "name": "可置换液量",
+   "slot": "C",
+   "unit": "mL",
+   "definition": "压差平衡所需外排液体积≈Vg(p0/p1−1)",
+   "roles_allowed": "M",
+   "measurement": {
+    "method": "计算+集液",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": 0,
+    "high": 2,
+    "range_type": "theory",
+    "source_ids": [
+     "T-IDEALGAS"
+    ]
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "",
+    "mechanism": "XM01/XM06",
+    "failure": "H03/H11"
+   },
+   "aliases": [
+    "置换量"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-C-BUFFER",
+   "name": "缓冲/捕液剩余容量",
+   "slot": "C",
+   "unit": "mL",
+   "definition": "缓冲腔或捕液结构仍可接受液体的体积",
+   "roles_allowed": "X",
+   "measurement": {
+    "method": "称重",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R5/R8",
+    "maturity": "",
+    "mechanism": "XM06",
+    "failure": "H11"
+   },
+   "aliases": [
+    "缓冲容量"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-T-EQUAL-TAU",
+   "name": "均压时间常数",
+   "slot": "T",
+   "unit": "s",
+   "definition": "顶空与外部压差衰减到1/e所需时间≈Vg·R_vent/p",
+   "roles_allowed": "M",
+   "measurement": {
+    "method": "阶跃降压压力记录",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R4",
+    "maturity": "",
+    "mechanism": "XM03",
+    "failure": "H03"
+   },
+   "aliases": [
+    "平衡滞后"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-T-PULSE",
+   "name": "载荷脉宽",
+   "slot": "T",
+   "unit": "ms",
+   "definition": "冲击或抽吸载荷持续时间",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "高速采集",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "",
+    "mechanism": "XM10/XM07",
+    "failure": "H05"
+   },
+   "aliases": [
+    "脉宽"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-S-WICK-SAT",
+   "name": "芯饱和度/雾化腔积液量",
+   "slot": "S",
+   "unit": "mg",
+   "definition": "芯外或雾化腔内游离液体量",
+   "roles_allowed": "M",
+   "measurement": {
+    "method": "称重/拆解",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "",
+    "maturity": "",
+    "mechanism": "XM02/XM07",
+    "failure": "H08"
+   },
+   "aliases": [
+    "积液"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-S-AIRWAY-LIQ",
+   "name": "气道残液量",
+   "slot": "S",
+   "unit": "mg",
+   "definition": "气道/烟道内冷凝或携带残液",
+   "roles_allowed": "M",
+   "measurement": {
+    "method": "称重",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R8",
+    "maturity": "",
+    "mechanism": "XM07",
+    "failure": "H12"
+   },
+   "aliases": [
+    "冷凝液"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-Y-EXT-LEAK",
+   "name": "外漏液质量",
+   "slot": "Y",
+   "unit": "mg/件",
+   "definition": "规定状态与时段后越过外边界的游离液体",
+   "roles_allowed": "Y",
+   "measurement": {
+    "method": "分区集液称重",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": [
+     "P-PMI2016",
+     "P-GB41700"
+    ]
+   },
+   "used_by": {
+    "tree": "CTQ Y1",
+    "maturity": "CTQ",
+    "mechanism": "主结果",
+    "failure": "FM01"
+   },
+   "aliases": [
+    "外漏"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-Y-MOUTH-LIQ",
+   "name": "口端携液",
+   "slot": "Y",
+   "unit": "mg/序列",
+   "definition": "规定抽吸序列中口端游离液体",
+   "roles_allowed": "Y",
+   "measurement": {
+    "method": "吸嘴集液",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "CTQ Y2",
+    "maturity": "CTQ",
+    "mechanism": "伴随结果",
+    "failure": "FM02"
+   },
+   "aliases": [
+    "口端液"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-Y-INGRESS",
+   "name": "内部侵液",
+   "slot": "Y",
+   "unit": "mg/位置",
+   "definition": "进入电控/传感区的液体",
+   "roles_allowed": "Y",
+   "measurement": {
+    "method": "拆解称重",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "CTQ Y3",
+    "maturity": "CTQ",
+    "mechanism": "伴随结果",
+    "failure": "FM03"
+   },
+   "aliases": [
+    "侵液"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-G-SUPPLY",
+   "name": "供液充足性",
+   "slot": "G",
+   "unit": "1",
+   "definition": "连续抽吸下无干烧/糊味的能力",
+   "roles_allowed": "guardrail",
+   "measurement": {
+    "method": "连续抽吸+线圈温度/TPM衰减",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "护栏G",
+    "maturity": "护栏",
+    "mechanism": "护栏",
+    "failure": "FM07"
+   },
+   "aliases": [
+    "干烧",
+    "供液不足"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-G-RESIDUAL",
+   "name": "残液不可用量",
+   "slot": "G",
+   "unit": "mL",
+   "definition": "寿命末期仓内残留不可用液",
+   "roles_allowed": "guardrail",
+   "measurement": {
+    "method": "称重",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "护栏G",
+    "maturity": "护栏",
+    "mechanism": "护栏",
+    "failure": "—"
+   },
+   "aliases": [
+    "残液"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-MP-ESC",
+   "name": "壳体塑料环境应力开裂敏感性",
+   "slot": "MP",
+   "unit": "1",
+   "definition": "目标配方（含高风险香精）下壳体塑料是否出现应力开裂/银纹",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "ISO 22088类应力开裂试验（弯曲应变+浸液）",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": [
+     "P-MIST-ESC",
+     "P-VAPEDIRECT"
+    ]
+   },
+   "used_by": {
+    "tree": "R5/R7（壳体）",
+    "maturity": "X接口差异：材料—介质",
+    "mechanism": "XM04旁路（壳体裂纹）",
+    "failure": "H21候选",
+    "a4": "参数绑定"
+   },
+   "aliases": [
+    "应力开裂",
+    "油仓开裂"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-H-VENT-WEP",
+   "name": "通气膜水进入压（供应商数据）",
+   "slot": "H",
+   "unit": "kPa",
+   "definition": "供应商按水测得的进入压；只作LEP的代理，需按烟油换算或实测",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "供应商数据表/静水压试验",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": [
+     "P-POREX"
+    ]
+   },
+   "used_by": {
+    "tree": "R4",
+    "maturity": "供给证据",
+    "mechanism": "XM03代理量",
+    "failure": "BE-VENT-BREACH",
+    "a4": "参数绑定"
+   },
+   "aliases": [
+    "WEP"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-MP-OIL-GRADE",
+   "name": "膜疏油等级",
+   "slot": "MP",
+   "unit": "级",
+   "definition": "AATCC 118油等级；等级越高可抵抗表面张力越低的油",
+   "roles_allowed": "C",
+   "measurement": {
+    "method": "AATCC TM118",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": [
+     "P-POREX"
+    ]
+   },
+   "used_by": {
+    "tree": "R4",
+    "maturity": "供给证据",
+    "mechanism": "XM03",
+    "failure": "BE-VENT-WET",
+    "a4": "参数绑定"
+   },
+   "aliases": [
+    "oil rating"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-P-SEAL-SQUEEZE",
+   "name": "密封压缩率",
+   "slot": "P",
+   "unit": "%",
+   "definition": "密封件截面压缩量/自由截面",
+   "roles_allowed": "X",
+   "measurement": {
+    "method": "尺寸链计算+断面测量",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": [
+     "P-APPLE-SQZ"
+    ]
+   },
+   "used_by": {
+    "tree": "R6",
+    "maturity": "工艺窗口（供应商指引）",
+    "mechanism": "XM04",
+    "failure": "BE-FIT-DEV",
+    "a4": "参数绑定"
+   },
+   "aliases": [
+    "压缩率",
+    "过盈"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-P-GLAND-FILL",
+   "name": "沟槽填充率",
+   "slot": "P",
+   "unit": "%",
+   "definition": "密封件体积/最小沟槽空隙，最坏公差下",
+   "roles_allowed": "X",
+   "measurement": {
+    "method": "尺寸链计算",
+    "status": "standard"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": [
+     "P-APPLE-SQZ"
+    ]
+   },
+   "used_by": {
+    "tree": "R6",
+    "maturity": "工艺窗口（供应商指引）",
+    "mechanism": "XM04/XM09（溶胀余量）",
+    "failure": "BE-SEAL-AGE",
+    "a4": "参数绑定"
+   },
+   "aliases": [
+    "填充率"
+   ],
+   "status": "proposed"
+  },
+  {
+   "variable_id": "V-P-WICK-PACK",
+   "name": "芯填充密度/压实度",
+   "slot": "P",
+   "unit": "mg/mm³",
+   "definition": "芯或局部多孔层在装配态下的填充密度",
+   "roles_allowed": "X",
+   "measurement": {
+    "method": "截面与质量测量",
+    "status": "definable"
+   },
+   "typical_range": {
+    "low": null,
+    "high": null,
+    "range_type": "unknown",
+    "source_ids": []
+   },
+   "used_by": {
+    "tree": "R3",
+    "maturity": "工艺窗口",
+    "mechanism": "XM02",
+    "failure": "BE-WICK-LOW/BE-SUPPLY-LOW",
+    "a4": "参数绑定"
+   },
+   "aliases": [
+    "压实"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "source": "GPT技术创新专家群_S1深打v3.2_修订技能包.zip",
+  "old_skill_version": "2.1.1",
+  "new": "2.2.0-candidate",
+  "original_compute_matches_sha256": "6b1d072a6389e7a3f62cdc50e89795931c7e9895bcf3fb7d2a8a4ccc2a5458ae",
+  "integration_status": "candidate; no production registry modification"
+}

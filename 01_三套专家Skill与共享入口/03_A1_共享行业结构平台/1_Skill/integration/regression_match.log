@@ -1,0 +1,28 @@
+test_01_source_stated (__main__.TestEvidenceGate.test_01_source_stated) ... ok
+test_02_ai_inferred (__main__.TestEvidenceGate.test_02_ai_inferred) ... ok
+test_03_label_inferred (__main__.TestEvidenceGate.test_03_label_inferred) ... ok
+test_04_inference_kind (__main__.TestEvidenceGate.test_04_inference_kind) ... ok
+test_05_missing_source (__main__.TestEvidenceGate.test_05_missing_source) ... ok
+test_06_history (__main__.TestEvidenceGate.test_06_history) ... ok
+test_07_inherited_summary (__main__.TestEvidenceGate.test_07_inherited_summary) ... ok
+test_08_cross_sample (__main__.TestEvidenceGate.test_08_cross_sample) ... ok
+test_09_missing_endpoint_provenance (__main__.TestEvidenceGate.test_09_missing_endpoint_provenance) ... ok
+test_10_exact_positive (__main__.TestEvidenceGate.test_10_exact_positive) ... ok
+test_11_negated_text (__main__.TestEvidenceGate.test_11_negated_text) ... ok
+test_12_missing_negation (__main__.TestEvidenceGate.test_12_missing_negation) ... ok
+test_13_unknown_negation (__main__.TestEvidenceGate.test_13_unknown_negation) ... ok
+test_14_explicit_absence (__main__.TestEvidenceGate.test_14_explicit_absence) ... ok
+test_15_unrelated_negation (__main__.TestEvidenceGate.test_15_unrelated_negation) ... ok
+test_16_conflict (__main__.TestEvidenceGate.test_16_conflict) ... ok
+test_17_entity_role_without_provenance (__main__.TestEvidenceGate.test_17_entity_role_without_provenance) ... ok
+test_18_reviewed_normalization (__main__.TestEvidenceGate.test_18_reviewed_normalization) ... ok
+test_19_condition (__main__.TestEvidenceGate.test_19_condition) ... ok
+test_20_type_exact (__main__.TestEvidenceGate.test_20_type_exact) ... ok
+test_21_no_silent_override (__main__.TestEvidenceGate.test_21_no_silent_override) ... ok
+test_22_false_zero (__main__.TestEvidenceGate.test_22_false_zero) ... ok
+test_23_empty_required_patterns (__main__.TestEvidenceGate.test_23_empty_required_patterns) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.001s
+
+OK

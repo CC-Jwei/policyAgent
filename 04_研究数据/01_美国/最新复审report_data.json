@@ -1,0 +1,2311 @@
+{
+  "edition": "2026.12",
+  "sources": {
+    "FDA": {
+      "id": "FDA",
+      "name": "FDA 电子烟上市许可清单",
+      "url": "https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/e-cigarettes-vapes-and-other-electronic-nicotine-delivery-systems-ends-authorized-fda",
+      "locator": "按设备与烟弹逐项列示，查至美国 12 月 4 日"
+    },
+    "GLAS": {
+      "id": "GLAS",
+      "name": "FDA · Glas 四款具体烟弹",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-expands-market-access-authorizes-new-ends-products",
+      "locator": "2026-05-05，按产品与设备条件授权"
+    },
+    "GUIDE": {
+      "id": "GUIDE",
+      "name": "FDA · 2026 年 5 月执法优先指南",
+      "url": "https://www.fda.gov/media/192403/download#page=4",
+      "locator": "§III，产品条件及适用对象"
+    },
+    "DIR": {
+      "id": "DIR",
+      "name": "CDC Foundation · 全美名录州汇总",
+      "url": "https://www.cdcfoundation.org/pr/2026/JAMA-Open-Network-Study-E-Cigarette-Directory-Laws",
+      "locator": "2026-09-15，含不同类型名录"
+    },
+    "JAMA": {
+      "id": "JAMA",
+      "name": "Ali 等 · 三州与 31 州对照研究",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.33874",
+      "locator": "JAMA Network Open，表、图 3 及 eTable 1"
+    },
+    "ET": {
+      "id": "ET",
+      "name": "公开研究 · 各州名录时间及对象",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/13579438/bin/jamanetwopen-e2633874-s001.pdf#page=4",
+      "locator": "补充材料表 1，2026 年 6 月状态"
+    },
+    "IA": {
+      "id": "IA",
+      "name": "艾奥瓦州税务部门 · 发布与处罚节点",
+      "url": "https://revenue.iowa.gov/news/2026-11-16/announcement-vapor-products-directory-now-available",
+      "locator": "2026-11-16 公告"
+    },
+    "PHLC": {
+      "id": "PHLC",
+      "name": "Public Health Law Center · 名录提案地图",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map",
+      "locator": "州别法规与历史提案索引"
+    },
+    "NC": {
+      "id": "NC",
+      "name": "北卡税务局 · 修法及执行分工",
+      "url": "https://www.ncdor.gov/taxes-forms/other-taxes-and-fees/vapor-product-and-consumable-product-certification-and-directory/important-notice-changes-related-vapor-and-consumable-products-directory",
+      "locator": "2026 年多阶段过渡"
+    },
+    "NC8": {
+      "id": "NC8",
+      "name": "北卡税务局 · 向州议会提交的执行报告",
+      "url": "https://webservices.ncleg.gov/ViewDocSiteFile/105221#page=4",
+      "locator": "截至 2025-12-31，执行情况部分"
+    },
+    "WI": {
+      "id": "WI",
+      "name": "威斯康星税务局 · 产品名录",
+      "url": "https://www.revenue.wi.gov/Pages/OnlineServices/electronic-vaping-device-directory.aspx",
+      "locator": "目录公告及含大麻成分且不含尼古丁设备"
+    },
+    "WIFA": {
+      "id": "WIFA",
+      "name": "威斯康星税务局 · 名录问答",
+      "url": "https://www.revenue.wi.gov/Pages/FAQS/ise-vape-directory.aspx",
+      "locator": "续证、除名、过渡与处罚时间"
+    },
+    "VA": {
+      "id": "VA",
+      "name": "弗吉尼亚检察长 · 液体尼古丁及尼古丁蒸汽产品目录",
+      "url": "https://oag.state.va.us/regulatory-agencies/lnnvp/",
+      "locator": "公告确认于 2026-04-01 开始执行"
+    },
+    "VAM": {
+      "id": "VAM",
+      "name": "弗吉尼亚检察长 · 执法备忘录",
+      "url": "https://www.oag.state.va.us/files/regulatory%20agencies/liquid%20nicotine/Memorandum-Vape-Enforcement-Guidance-1-1.pdf",
+      "locator": "2026-03-24，法院程序与一线执行"
+    },
+    "TN": {
+      "id": "TN",
+      "name": "田纳西州 · Public Chapter 324",
+      "url": "https://publications.tnsosfiles.com/acts/114/pub/pc0324.pdf#page=4",
+      "locator": "§§ 5–8，首发名录、销售禁限和库存"
+    },
+    "H1": {
+      "id": "H1",
+      "name": "夏威夷 Act 189 签署文本",
+      "url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/GM1291_.PDF",
+      "locator": "§2，定义、例外及 2027-01-01"
+    },
+    "H2": {
+      "id": "H2",
+      "name": "夏威夷 Act 190 签署文本",
+      "url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/GM1292_.PDF",
+      "locator": "§1 新增条款(g)，列名销售限制取两个日期较晚者"
+    },
+    "CA": {
+      "id": "CA",
+      "name": "加州 AB 762 · 已成法文本",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB762",
+      "locator": "《公共资源法》§42260，定义按法条逐件核对"
+    },
+    "CAC": {
+      "id": "CAC",
+      "name": "加州税费部门 · 一次性内置电池设备",
+      "url": "https://cdtfa.ca.gov/taxes-and-fees/cigarette-and-tobacco-guides/distributor/industry-topics.htm",
+      "locator": "进口制造与销售分两年实施"
+    },
+    "UTL": {
+      "id": "UTL",
+      "name": "加州司法部 · 无味烟草目录",
+      "url": "https://utl.doj.ca.gov/",
+      "locator": "按完整产品与包装检索；作用范围为州级口味要求"
+    },
+    "CAS": {
+      "id": "CAS",
+      "name": "加州公共卫生部 · 调味烟草消费调查",
+      "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DCDIC/CTCB/CDPH%20Document%20Library/ResearchandEvaluation/Reports/Shifts_in_Adult_Tobacco_Consumption_and_Spending_One_Year_After_SB_793.pdf#page=2",
+      "locator": "第 1–2 页，2023 年成人回溯调查"
+    },
+    "CAR": {
+      "id": "CAR",
+      "name": "Ali 等 · 加州与对照州的品类销售变化",
+      "url": "https://tobaccomonitoring.org/wp-content/uploads/2025/08/ali-et-al-2025-changes-in-e-cigarette-and-cigarette-sales-in-california-and-neighboring-states-following-a-law.pdf#page=1",
+      "locator": "AJPH，2019Q2–2024Q2，双向固定效应双重差分"
+    },
+    "SF": {
+      "id": "SF",
+      "name": "旧金山口味销售限制后成年用户的产品转变",
+      "url": "https://doi.org/10.1016/j.abrep.2020.100273",
+      "locator": "2019 年 11 月回溯调查；表 4"
+    },
+    "CT": {
+      "id": "CT",
+      "name": "联邦第五巡回法院 · 2026 年 11 月 18 日判决",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca5-21-60778/pdf/USCOURTS-ca5-21-60778-1.pdf",
+      "locator": "第 5 页，特定申请人 MDO 撤销发回"
+    },
+    "COURT": {
+      "id": "COURT",
+      "name": "马里兰联邦地区法院 · 11 月 16 日命令",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mdd-8_26-cv-02767/pdf/USCOURTS-mdd-8_26-cv-02767-0.pdf",
+      "locator": "ECF 94，诉讼参与与答辩日程"
+    },
+    "SCAN": {
+      "id": "SCAN",
+      "name": "Circana 跟踪零售原表",
+      "url": "",
+      "locator": "FMCG_2026.xlsx；州 × UPC × 四周，金额 AS、包装件 AX；45 州 Multi Outlet+ with Convenience"
+    },
+    "ID": {
+      "id": "ID",
+      "name": "A1 商品身份与 MI04 产品结构",
+      "url": "",
+      "locator": "结构映射及 MI04 验证范围；按型号映射，套装与单弹仍可共用型号名"
+    },
+    "BASE": {
+      "id": "BASE",
+      "name": "行业基线与综合报告",
+      "url": "",
+      "locator": "共同概览、产品口径、政策与监管环境"
+    },
+    "UP": {
+      "id": "UP",
+      "name": "MI01、MI02、MI03 行为与需求证据",
+      "url": "",
+      "locator": "逐条输入位置在工作簿；真实换用、咨询、故障、购买任务分别登记"
+    },
+    "POL": {
+      "id": "POL",
+      "name": "逐法原件与档案",
+      "url": "",
+      "locator": "取自全维报告各项原文；历史档案截至 2026 年 10 月 26 日，覆盖索引以逐条日期为准"
+    },
+    "GPO": {
+      "id": "GPO",
+      "name": "美国政府出版局 · 第119届国会逐案状态",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119",
+      "locator": "18份原始 XML 及逐案最后动作随交接包提供"
+    },
+    "N-FDA_LIST": {
+      "id": "N-FDA_LIST",
+      "name": "E-Cigarettes, “Vapes” and Other Electronic Nicotine Delivery Systems (ENDS) Authorized by the FDA | FDA",
+      "url": "https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/e-cigarettes-vapes-and-other-electronic-nicotine-delivery-systems-ends-authorized-fda",
+      "locator": "名录实时页面；截止核阅仍为48，2026-08-28为最新可定位的产品增量决定日"
+    },
+    "N-FDA_JUUL2": {
+      "id": "N-FDA_JUUL2",
+      "name": "FDA Authorizes Marketing of JUUL2 E-Cigarette Device and Tobacco- and Menthol-Flavored Pods | FDA",
+      "url": "https://www.fda.gov/tobacco-products/ctp-newsroom/fda-authorizes-marketing-juul2-e-cigarette-device-and-tobacco-and-menthol-flavored-pods",
+      "locator": "公告首段以及限定产品段"
+    },
+    "N-FDA_GLAS": {
+      "id": "N-FDA_GLAS",
+      "name": "FDA Expands Market Access, Authorizes New ENDS Products | FDA",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-expands-market-access-authorizes-new-ends-products",
+      "locator": "第1–7段，四款烟弹及年龄接入、传播和跟踪条件"
+    },
+    "N-FDA_GLAS_REVIEW": {
+      "id": "N-FDA_GLAS_REVIEW",
+      "name": "Director’s Summary of Glas G2 Electronic Cigarette Products1",
+      "url": "https://www.accessdata.fda.gov/static/searchtobacco/2026/PMP/Glas-Director-Summary-Redacted.pdf#page=2",
+      "locator": "主任审查及5月决定伴随材料，II. Background列出Gold芒果、Sapphire蓝莓"
+    },
+    "N-FDA_NJOY": {
+      "id": "N-FDA_NJOY",
+      "name": "FDA Authorizes Marketing of Four Menthol-Flavored E-Cigarette Products After Extensive Scientific Review | FDA",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-authorizes-marketing-four-menthol-flavored-e-cigarette-products-after-extensive-scientific",
+      "locator": "首批四款薄荷醇NJOY上市令"
+    },
+    "N-FDA_PRI20": {
+      "id": "N-FDA_PRI20",
+      "name": "Enforcement Priorities for Electronic Nicotine Delivery System (ENDS) and Other Deemed Products on the Market Without Premarket Authorization | FDA",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enforcement-priorities-electronic-nicotine-delivery-system-ends-and-other-deemed-products-market",
+      "locator": "修订最终执法指南；产品/口味优先段。烟草及薄荷醇从特定口味类别排除"
+    },
+    "N-FDA_PRI26": {
+      "id": "N-FDA_PRI26",
+      "name": "Enforcement Priorities for Certain New Tobacco Products Marketed Without Premarket Authorization: Guidance for Industry",
+      "url": "https://www.fda.gov/media/192403/download#page=4",
+      "locator": "最终指南pp.3–5及脚注7，补充申请180日、青少年/额外危险例外和用途"
+    },
+    "N-FDA_PRI26_NEWS": {
+      "id": "N-FDA_PRI26_NEWS",
+      "name": "FDA Issues Guidance on Enforcement Priorities for Unauthorized ENDS and Nicotine Pouch Products | FDA",
+      "url": "https://www.fda.gov/tobacco-products/ctp-newsroom/fda-issues-guidance-enforcement-priorities-unauthorized-ends-and-nicotine-pouch-products",
+      "locator": "末段说明低优先与未来授权的关系"
+    },
+    "N-FDA_UNAUTH": {
+      "id": "N-FDA_UNAUTH",
+      "name": "Advisory and Enforcement Actions Against Industry for Unauthorized Tobacco Products | FDA",
+      "url": "https://www.fda.gov/tobacco-products/compliance-enforcement-training/advisory-and-enforcement-actions-against-industry-unauthorized-tobacco-products",
+      "locator": "Which Products Are Subject / Enforcement Priorities；个案裁量与MDO暂缓脚注"
+    },
+    "N-FDA_DRAFT26": {
+      "id": "N-FDA_DRAFT26",
+      "name": "Flavored Electronic Nicotine Delivery Systems (ENDS) Premarket Applications – Considerations Related to Youth Risk | FDA",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/flavored-electronic-nicotine-delivery-systems-ends-premarket-applications-considerations-related",
+      "locator": "页面标注Draft、Not for implementation；口味烟弹青少年风险评估"
+    },
+    "N-FDA_IMPORT": {
+      "id": "N-FDA_IMPORT",
+      "name": "Import Alert 98-07",
+      "url": "https://www.accessdata.fda.gov/cms_Ia/importalert_1164.html",
+      "locator": "Import Alert 98-07，修订日期09-04、所示发布日期09-18；Reason/Guidance"
+    },
+    "N-FDA_SEIZURE": {
+      "id": "N-FDA_SEIZURE",
+      "name": "HHS, CBP Seize $86.5 Million Worth of Illegal E-Cigarettes in Largest-Ever Operation | FDA",
+      "url": "https://www.fda.gov/news-events/press-announcements/hhs-cbp-seize-865-million-worth-illegal-e-cigarettes-largest-ever-operation",
+      "locator": "发布日、芝加哥查获与37家企业后续函段"
+    },
+    "N-GAO_DOJ": {
+      "id": "N-GAO_DOJ",
+      "name": "Combating Illicit Substances: DOJ Enforcement of Unauthorized E-Cigarettes | U.S. GAO",
+      "url": "https://www.gao.gov/products/gao-26-107991",
+      "locator": "GAO-26-107991，3月12日作成，4月10日公开；Highlights图及计数脚注"
+    },
+    "N-PACT_ATF": {
+      "id": "N-PACT_ATF",
+      "name": "Vapes and E-Cigarettes | ATF",
+      "url": "https://www.atf.gov/alcohol-tobacco/vapes-and-e-cigarettes",
+      "locator": "Restrictions on Mailing / PACT Act；年龄、登记、税、配送条件"
+    },
+    "N-PACT_CODE": {
+      "id": "N-PACT_CODE",
+      "name": "15 U.S.C. § 376a: Delivery sales",
+      "url": "https://uscode.house.gov/us/usc/119-118/t15/s376a/",
+      "locator": "15 U.S.C. §376a，(a)、(b)(4) 与 (c)"
+    },
+    "N-PACT_USPS": {
+      "id": "N-PACT_USPS",
+      "name": "Electronic smoking devices – USPS Employee News",
+      "url": "https://news.usps.com/2021/10/21/electronic-smoking-devices-2/",
+      "locator": "Oct. 21变更；conditionally mailable及Alaska/Hawaii条款"
+    },
+    "N-FDA_T21": {
+      "id": "N-FDA_T21",
+      "name": "FDA Issues Final Rule Increasing the Minimum Age for Certain Restrictions on Tobacco Sales | FDA",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-issues-final-rule-increasing-minimum-age-certain-restrictions-tobacco-sales",
+      "locator": "2024-09-30起核验未满30岁的购买者身份证，法定销售年龄21"
+    },
+    "N-REG_JUNE": {
+      "id": "N-REG_JUNE",
+      "name": "eTable 1. State E-Cigarette Directory Law Implementation Dates and Enforcement Status as of June 2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/13579438/bin/jamanetwopen-e2633874-s001.pdf#page=4",
+      "locator": "补表1，16州各行，撰稿者于6月15日查核PHLC；论文发表于9月15日"
+    },
+    "N-REG_SEPT": {
+      "id": "N-REG_SEPT",
+      "name": "New Study Finds E-Cigarette Directory Laws Did Not Lead to Sustained Reductions in Sales of Flavored E-Cigarettes, Which Are Known to Appeal to Youth | CDC Foundation",
+      "url": "https://www.cdcfoundation.org/pr/2026/JAMA-Open-Network-Study-E-Cigarette-Directory-Laws",
+      "locator": "9月15日新闻稿第7段报告17州，资料亦含另一个过时FDA计数，授权改取FDA"
+    },
+    "N-REG_MAP": {
+      "id": "N-REG_MAP",
+      "name": "State E-Cigarette Registry Bill Map | Public Health Law Center",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map",
+      "locator": "图例标示已通过/考虑中/加州无味名单/无进行中法案；州页面标更新月份"
+    },
+    "N-STUDY_3": {
+      "id": "N-STUDY_3",
+      "name": "**eTable 4. Overview of State Directory Listings and E-Cigarette Nicotine Sales: April 2025**ᵃ˒ᵇ",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/13579438/bin/jamanetwopen-e2633874-s001.pdf#page=9",
+      "locator": "补表4，2025年4月各州品牌匹配份额；目录回查2026-07-19；脚注列渠道/偏差"
+    },
+    "N-PHLC_MAP": {
+      "id": "N-PHLC_MAP",
+      "name": "U.S. E-Cigarette Regulations - 50 State Review | An overview of U.S. state and territorial laws related to e-cigarettes, updated quarterly by the Public Health Law Center.",
+      "url": "https://www.publichealthlawcenter.org/resources/us-e-cigarette-regulations-50-state-review",
+      "locator": "入口文字称June 15 2026，静态链接明确标2025，不能用2026给PDF重新定年"
+    },
+    "N-PHLC_LIC": {
+      "id": "N-PHLC_LIC",
+      "name": "States with Laws Requiring Licenses for Retail Sales of E-Cigarettes Summary PDF (6/15/2025)",
+      "url": "https://www.publichealthlawcenter.org/sites/default/files/inline-files/States-with-Laws-Requiring-Licenses-for-Retail-Sales-of-ECigarettes-June15-2025.pdf",
+      "locator": "一页表，Enacted as of June 15 2025；零售涵面对面、售货机及/或网售；两项星号只限液体"
+    },
+    "N-PHLC_PACK": {
+      "id": "N-PHLC_PACK",
+      "name": "States with Laws on Product Packaging of E-Cigarettes Summary PDF (6/15/2025)",
+      "url": "https://www.publichealthlawcenter.org/sites/default/files/inline-files/States-with-Laws-on-ECig-Product-Packaging-June15-2025.pdf",
+      "locator": "一页表按州列已立法产品包装规定及最早适用日期"
+    },
+    "N-TAX_NOV": {
+      "id": "N-TAX_NOV",
+      "name": "State Excise Tax Rates for Non-Cigarette Tobacco Products",
+      "url": "https://cdn.tobaccofreekids.org/resourceFiles/Fact-Sheets/US/0169.pdf",
+      "locator": "4页，逐州 E-Cigarette Tax 列，提取50州+DC，排除美国政府行；不包括地方附加税"
+    },
+    "N-TAX_JAN": {
+      "id": "N-TAX_JAN",
+      "name": "Vaping Taxes by State, 2026 | E-Cigarette and Vape Tax Rates",
+      "url": "https://taxfoundation.org/data/all/state/vaping-taxes/",
+      "locator": "2026-03-02公布，明确以2026年1月计为34州加DC；税基说明"
+    },
+    "N-AL_TAX": {
+      "id": "N-AL_TAX",
+      "name": "Vapor Products Tax Goes into Effect Oct. 1 - Alabama Department of Revenue",
+      "url": "https://www.revenue.alabama.gov/vapor-products-tax-goes-into-effect-oct-1/",
+      "locator": "生效2026-10-01，额外蒸汽产品税10 cents/mL"
+    },
+    "N-SC_TAX": {
+      "id": "N-SC_TAX",
+      "name": "Register for Nicotine Vapor Products Tax accounts beginning September 24 | SCDOR",
+      "url": "https://www.dor.sc.gov/index.php/news/register-nicotine-vapor-products-tax-accounts-beginning-september-24",
+      "locator": "9月公告；州税务局要求自10月1日起征，11月20日首报"
+    },
+    "N-AL_DIR": {
+      "id": "N-AL_DIR",
+      "name": "Electronic Nicotine Delivery System (ENDS) Manufacturers Directory - Alabama Department of Revenue",
+      "url": "https://www.revenue.alabama.gov/tax-types/e-liquid-and-alternative-nicotine-products/",
+      "locator": "官方ENDS目录及查询/认证入口"
+    },
+    "N-AR_FORM": {
+      "id": "N-AR_FORM",
+      "name": "State of Arkansas",
+      "url": "https://www.dfa.arkansas.gov/wp-content/uploads/Directory-Form-Word-Version-Updated-9-23-25.pdf#page=1",
+      "locator": "认证申请表及产品颗粒度、认证基础"
+    },
+    "N-MS_DIR": {
+      "id": "N-MS_DIR",
+      "name": "FILING OPENS JUNE 1 FOR CIGARETTE AND ENDS PRODUCTS | Mississippi Department of Revenue",
+      "url": "https://www.dor.ms.gov/news/filing-opens-june-1-cigarette-and-ends-products",
+      "locator": "HB916；两项目录2025-10-01实际上线；2026-06-01重开认证并按月更新"
+    },
+    "N-NE_DIR": {
+      "id": "N-NE_DIR",
+      "name": "Cigarettes & Other Tobacco Products | Nebraska Department of Revenue",
+      "url": "https://revenue.nebraska.gov/businesses/cigarettes-other-tobacco-products",
+      "locator": "电子尼古丁输送系统清单和实施链接"
+    },
+    "N-OK_DIR": {
+      "id": "N-OK_DIR",
+      "name": "# Vapor Companies with Attestations",
+      "url": "https://oklahoma.gov/content/dam/ok/en/able-commission/documents/Vape%20Attestation%20List.pdf#page=1",
+      "locator": "厂商证明及对应产品表；不要与酒类品牌注册混用"
+    },
+    "N-UT_DIR": {
+      "id": "N-UT_DIR",
+      "name": "E-Cigarettes | Utah State Tax Commission",
+      "url": "https://tax.utah.gov/business/other-taxes/tobacco/e-cigarette/",
+      "locator": "Electronic Cigarette Product Registry，税及登记用途"
+    },
+    "N-WI_DIR": {
+      "id": "N-WI_DIR",
+      "name": "DOR Electronic Vaping Device Directory Common Questions",
+      "url": "https://www.revenue.wi.gov/Pages/FAQS/ise-vape-directory.aspx",
+      "locator": "截至该日州法释义与零售FAQ，及更改日期"
+    },
+    "N-VA_DIR": {
+      "id": "N-VA_DIR",
+      "name": "Liquid Nicotine & Nicotine Vape Product Directory",
+      "url": "https://www.oag.state.va.us/regulatory-agencies/lnnvp/",
+      "locator": "官方Liquid Nicotine & Nicotine Vape Product Directory"
+    },
+    "N-VA_REPORT": {
+      "id": "N-VA_REPORT",
+      "name": "Virginia’s Liquid Nicotine and Nicotine Vapor Product Directory",
+      "url": "https://rga.lis.virginia.gov/Published/2026/RD839/PDF#page=25",
+      "locator": "报告提交和公开于2026年，11月已公开；尤其第11–18页，金额及效果局限"
+    },
+    "N-LA_DIR": {
+      "id": "N-LA_DIR",
+      "name": "Louisiana Vape Directory - Edition 2026-11",
+      "url": "https://atc.louisiana.gov/media/5mtb3zjd/louisiana-vape-directory-2026-11-05.pdf#page=1",
+      "locator": "官方目录2026-11版，按制造商/产品条目列示"
+    },
+    "N-NC_DIR": {
+      "id": "N-NC_DIR",
+      "name": "Important Notice: Changes Related to the Vapor and Consumable Products Directory | NCDOR",
+      "url": "https://www.ncdor.gov/taxes-forms/other-taxes-and-fees/vapor-product-and-consumable-product-certification-and-directory/important-notice-changes-related-vapor-and-consumable-products-directory",
+      "locator": "Changes to certification；§143B-245.11及2026-31/41/61，新执法优先链接、8月11日生效30天更新"
+    },
+    "N-FL_STAT": {
+      "id": "N-FL_STAT",
+      "name": "Statutes & Constitution :View Statutes : Online Sunshine",
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0569%2FSections%2F0569.311.html",
+      "locator": "§569.311列名标准及审查，不是所有产品必须列名"
+    },
+    "N-FL_FIRST": {
+      "id": "N-FL_FIRST",
+      "name": "View PDF",
+      "url": "https://www.myfloridalegal.com/print/pdf/node/27897#page=1",
+      "locator": "州总检察长宣布首发，首批列名产品限3月1日前清架；官员所称目的和负面清单"
+    },
+    "N-KY_STAT": {
+      "id": "N-KY_STAT",
+      "name": "438.306 Retailer to disclose to Secretary of State whether it sells authorized nicotine vapor products -- Secretary of State to maintain list of retailers and provide annual notice to retailers.",
+      "url": "https://apps.legislature.ky.gov/Law/statutes/statute.aspx?id=56790#page=1",
+      "locator": "KRS 438.306(1)–(2)及历史：2024法2025-01-01生效，2026版4月10日生效并规定部分追溯；州编的是零售商披露名单"
+    },
+    "N-PA_START": {
+      "id": "N-PA_START",
+      "name": "Enforcement of Act 57 — which Prohibits Pa. Sales of Unapproved Vape and E-Cigarette Products — Can Begin October 19 - PA Office of Attorney General",
+      "url": "https://www.attorneygeneral.gov/taking-action/enforcement-of-act-57-which-prohibits-pa-sales-of-unapproved-vape-and-e-cigarette-products-can-begin-october-19/",
+      "locator": "Act 57，10-19可执法，准入分支与对门店渐进式实施"
+    },
+    "N-PA_FIELD": {
+      "id": "N-PA_FIELD",
+      "name": "One Month Since Act 57 Took Effect, AG Sunday’s Agents Made Dozens of Inspections for Illegal Vape Products; Early Signs of Promise from a Phila. School - PA Office of Attorney General",
+      "url": "https://www.attorneygeneral.gov/taking-action/one-month-since-act-57-took-effect-ag-sundays-agents-made-dozens-of-inspections-for-illegal-vape-products-early-signs-of-promise-from-a-phila-school/",
+      "locator": "首月执法，数十起教育检查、数封警告、后续复检及条件性罚款"
+    },
+    "N-IA_EIGHTH": {
+      "id": "N-IA_EIGHTH",
+      "name": "United States Court of Appeals",
+      "url": "https://ecf.ca8.uscourts.gov/opndir/26/07/252087P.pdf#page=1",
+      "locator": "No.25-2087，撤销地区法院的初步禁令并发回"
+    },
+    "N-IA_PUBLISH": {
+      "id": "N-IA_PUBLISH",
+      "name": "Announcement: Vapor Products Directory Now Available | Department of Revenue",
+      "url": "https://revenue.iowa.gov/news/2026-11-16/announcement-vapor-products-directory-now-available",
+      "locator": "目录已发；12月17日才开始对违规适用处罚"
+    },
+    "N-TN_START": {
+      "id": "N-TN_START",
+      "name": "TOB-19 – Manufacturers Must Register Vapor Products Sold in this State – Tennessee Department of Revenue",
+      "url": "https://revenue.support.tn.gov/hc/en-us/articles/41939999495572-TOB-19-Manufacturers-Must-Register-Vapor-Products-Sold-in-this-State",
+      "locator": "公告区分2026-01-01目录和2027-01-01未列零售禁售/扣押节点"
+    },
+    "N-HI_START": {
+      "id": "N-HI_START",
+      "name": "NEW! Hawaii Electronic Smoking Device and E-Liquid Directory – Criminal Justice Division",
+      "url": "https://ag.hawaii.gov/cjd/tobacco-enforcement-unit/new-hawaii-electronic-smoking-device-and-e-liquid-directory/",
+      "locator": "Act 190 §1 新增条款(a)、(g)；首次认证不晚于 2026-10-01，在州内销售的限制取 2027-01-01 或实际公布孰晚。"
+    },
+    "N-HI_DISP": {
+      "id": "N-HI_DISP",
+      "name": "FAQ – Criminal Justice Division",
+      "url": "https://ag.hawaii.gov/cjd/tobacco-enforcement-unit/notice-of-new-laws-re-electronic-smoking-devices-and-e-liquids/faq/",
+      "locator": "FAQ区分Act 189/190/229；一次性定义三项条件及FDA上市令豁免须核。"
+    },
+    "N-SC_START": {
+      "id": "N-SC_START",
+      "name": "Code of Laws - Title 44 - Chapter 95- - HEALTH",
+      "url": "https://www.scstatehouse.gov/code/t44c095",
+      "locator": "S.C. Code §44-95-65(N)(1)–(3)及编者注：2027-02-01或首次发布孰后，旧库存60日细分"
+    },
+    "N-CA_UTL": {
+      "id": "N-CA_UTL",
+      "name": "Attorney General Bonta Announces Publication of Unflavored Tobacco List | State of California - Department of Justice - Office of the Attorney General",
+      "url": "https://oag.ca.gov/node/616478",
+      "locator": "首版发布；适用产品未列视作风味产品，SB793/AB3218用途"
+    },
+    "N-FLAVOR_NAT": {
+      "id": "N-FLAVOR_NAT",
+      "name": "State Data - Monitoring Tobacco Product Use",
+      "url": "https://tobaccomonitoring.org/state/rhode-island/",
+      "locator": "州资料截至2026年6月份，概述CA/MA/NJ/NY/RI/UT；DC另用主管机关"
+    },
+    "N-NY_FLAVOR": {
+      "id": "N-NY_FLAVOR",
+      "name": "NYS Open Legislation | NYSenate.gov",
+      "url": "https://www.nysenate.gov/legislation/laws/PBH/1399-MM-1",
+      "locator": "Public Health Law §1399-mm-1(4)，FDA上市令的精确豁免文字"
+    },
+    "N-RI_FLAVOR": {
+      "id": "N-RI_FLAVOR",
+      "name": "webserver.rilegislature.gov",
+      "url": "https://webserver.rilegislature.gov/Statutes/title44/44-20/44-20-61.htm",
+      "locator": "R.I. §44-20-61；烟草/薄荷醇、其他可辨味、凉麻感和营销线索"
+    },
+    "N-DC_FLAVOR": {
+      "id": "N-DC_FLAVOR",
+      "name": "Flavored Tobacco and Electronic Smoking Device Products Prohibition | dlcp",
+      "url": "https://dlcp.dc.gov/page/flavored-tobacco-and-electronic-smoking-device-products-prohibition",
+      "locator": "列明薄荷醇、电子烟另有学校四分之一英里地理限制及水烟吧例外"
+    },
+    "N-MD_SCOPE": {
+      "id": "N-MD_SCOPE",
+      "name": "Field Enforcement Division ",
+      "url": "https://atcc.maryland.gov/wp-content/uploads/sites/24/2024/08/bl_tt77.pdf#page=1",
+      "locator": "TT-77是针对非烟草/非薄荷醇封闭式、一次性产品的执法指示，需要另核现行效力；不能并入立法数量"
+    },
+    "N-TRACK_AZ": {
+      "id": "N-TRACK_AZ",
+      "name": "State E-Cigarette Registry Bill Map — Arizona",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/az",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_IN": {
+      "id": "N-TRACK_IN",
+      "name": "State E-Cigarette Registry Bill Map — Indiana",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/in",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_CA": {
+      "id": "N-TRACK_CA",
+      "name": "State E-Cigarette Registry Bill Map — California",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/ca",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_NY": {
+      "id": "N-TRACK_NY",
+      "name": "State E-Cigarette Registry Bill Map — New York",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/ny",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_FL": {
+      "id": "N-TRACK_FL",
+      "name": "State E-Cigarette Registry Bill Map — Florida",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/fl",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_AL": {
+      "id": "N-TRACK_AL",
+      "name": "State E-Cigarette Registry Bill Map — Alabama",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/al",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_AR": {
+      "id": "N-TRACK_AR",
+      "name": "State E-Cigarette Registry Bill Map — Arkansas",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/ar",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_GA": {
+      "id": "N-TRACK_GA",
+      "name": "State E-Cigarette Registry Bill Map — Georgia",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/ga",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_HI": {
+      "id": "N-TRACK_HI",
+      "name": "State E-Cigarette Registry Bill Map — Hawaii",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/hi",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_ID": {
+      "id": "N-TRACK_ID",
+      "name": "State E-Cigarette Registry Bill Map — Idaho",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/id",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_IL": {
+      "id": "N-TRACK_IL",
+      "name": "State E-Cigarette Registry Bill Map — Illinois",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/il",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_IA": {
+      "id": "N-TRACK_IA",
+      "name": "State E-Cigarette Registry Bill Map — Iowa",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/ia",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_KY": {
+      "id": "N-TRACK_KY",
+      "name": "State E-Cigarette Registry Bill Map — Kentucky",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/ky",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_LA": {
+      "id": "N-TRACK_LA",
+      "name": "State E-Cigarette Registry Bill Map — Louisiana",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/la",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_MD": {
+      "id": "N-TRACK_MD",
+      "name": "State E-Cigarette Registry Bill Map — Maryland",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/md",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_MS": {
+      "id": "N-TRACK_MS",
+      "name": "State E-Cigarette Registry Bill Map — Mississippi",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/ms",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_MO": {
+      "id": "N-TRACK_MO",
+      "name": "State E-Cigarette Registry Bill Map — Missouri",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/mo",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_NE": {
+      "id": "N-TRACK_NE",
+      "name": "State E-Cigarette Registry Bill Map — Nebraska",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/ne",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_NV": {
+      "id": "N-TRACK_NV",
+      "name": "State E-Cigarette Registry Bill Map — Nevada",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/nv",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_NM": {
+      "id": "N-TRACK_NM",
+      "name": "State E-Cigarette Registry Bill Map — New Mexico",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/nm",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_NC": {
+      "id": "N-TRACK_NC",
+      "name": "State E-Cigarette Registry Bill Map — North Carolina",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/nc",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_OH": {
+      "id": "N-TRACK_OH",
+      "name": "State E-Cigarette Registry Bill Map — Ohio",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/oh",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_OK": {
+      "id": "N-TRACK_OK",
+      "name": "State E-Cigarette Registry Bill Map — Oklahoma",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/ok",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_PA": {
+      "id": "N-TRACK_PA",
+      "name": "State E-Cigarette Registry Bill Map — Pennsylvania",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/pa",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_SC": {
+      "id": "N-TRACK_SC",
+      "name": "State E-Cigarette Registry Bill Map — South Carolina",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/sc",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_TN": {
+      "id": "N-TRACK_TN",
+      "name": "State E-Cigarette Registry Bill Map — Tennessee",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/tn",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_TX": {
+      "id": "N-TRACK_TX",
+      "name": "State E-Cigarette Registry Bill Map — Texas",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/tx",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_UT": {
+      "id": "N-TRACK_UT",
+      "name": "State E-Cigarette Registry Bill Map — Utah",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/ut",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_VA": {
+      "id": "N-TRACK_VA",
+      "name": "State E-Cigarette Registry Bill Map — Virginia",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/va",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_WA": {
+      "id": "N-TRACK_WA",
+      "name": "State E-Cigarette Registry Bill Map — Washington",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/wa",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_WV": {
+      "id": "N-TRACK_WV",
+      "name": "State E-Cigarette Registry Bill Map — West Virginia",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/wv",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-TRACK_WI": {
+      "id": "N-TRACK_WI",
+      "name": "State E-Cigarette Registry Bill Map — Wisconsin",
+      "url": "https://www.publichealthlawcenter.org/resources/state-e-cigarette-registry-bill-map/wi",
+      "locator": "页面末尾的法号、节点与更新月份"
+    },
+    "N-UT_SPEC": {
+      "id": "N-UT_SPEC",
+      "name": "E-Cigarettes | Utah State Tax Commission",
+      "url": "https://tax.utah.gov/business/other-taxes/tobacco/e-cigarette/",
+      "locator": "Electronic cigarettes: registry, criteria list §59-14-810，核申请、限量、口味和退市窗口"
+    },
+    "N-HI_SPEC": {
+      "id": "N-HI_SPEC",
+      "name": "FAQ – Criminal Justice Division",
+      "url": "https://ag.hawaii.gov/cjd/tobacco-enforcement-unit/notice-of-new-laws-re-electronic-smoking-devices-and-e-liquids/faq/",
+      "locator": "FAQ，Act189法定一次性定义及美国FDA上市令例外，Act190另须登州清单"
+    },
+    "WID": {
+      "id": "WID",
+      "name": "威斯康星税务局 · 带移除日期的历史条目",
+      "url": "https://www.revenue.wi.gov/Pages/OnlineServices/electronic-vaping-device-directory.aspx",
+      "locator": "官网检索 CSV；DateRemoved、UPC、Manufacturer、BrandName；1,473 行，交接包含冻结原件"
+    }
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "short": "联邦产品许可",
+      "title": "同一款 FDA 授权的水果味烟弹，在犹他仍过不了州级口味门槛",
+      "question": "水果风味是否出现可验证的联邦上市路径？",
+      "finding": "2026 年 5 月，FDA 授权 Glas 四款具体烟弹，其中 Gold 为芒果味、Sapphire 为蓝莓味，另外两款为薄荷醇。FDA 将指定设备的年龄核验等保护措施纳入这项判断。12 月核见的清单共有 48 个条目，设备和烟弹分别列入。",
+      "meaning": "对同一款 50 mg/mL 的 Glas 芒果或蓝莓烟弹，纽约州法为持特定 FDA 上市令的产品保留例外，犹他州登记只接受烟草或薄荷醇口味。口味能否在当地上架，同时取决于准确产品、目的地和地方要求。",
+      "boundary": "美国联邦授权；州级口味和名录要求还要逐商品核对。法院发回指定申请，产品仍需取得相应上市决定。",
+      "figures": [
+        "G19",
+        "G01"
+      ],
+      "sources": [
+        "FDA",
+        "GLAS",
+        "N-UT_SPEC",
+        "N-NY_FLAVOR"
+      ],
+      "selected": true,
+      "v21_review": {
+        "directions": "I01;I06",
+        "disposition": "保留归档限定事实",
+        "reason": "法律层级、具体产品和例外是有效主线；不把授权说成所有市场许可。本轮不重验现行法。",
+        "missing": "官方现行原件及产品资格"
+      }
+    },
+    {
+      "id": "C02",
+      "short": "名录的执行阶段",
+      "title": "同样被归入“名录州”，零售商面对的义务和时间可以相差一年",
+      "question": "全国名录计数里，哪些州已经能约束具体商品？",
+      "finding": "9 月全国资料识别出 17 个已成法州。沿这份名单核对，11 州的正面产品目录已进入常规执法阶段。另有艾奥瓦自 11 月 16 日起限制未列商品销售，12 月 17 日才拟启动处罚。两组合计 12 州已适用正面名录销售要求。佛州列禁售商品，肯塔基列零售商，其余三州仍待销售节点。",
+      "meaning": "选州备货既要知道目录里列的是谁，又要知道未列商品从哪一天起影响哪种行为。田纳西已能查目录，但本轮销售扫描早于其未列商品零售禁售节点。",
+      "boundary": "以 9 月名册为全国起点，更新至美国 12 月 4 日取得的州方公告。加州无味目录另列。",
+      "figures": [
+        "G02",
+        "G03"
+      ],
+      "sources": [
+        "DIR",
+        "ET",
+        "IA",
+        "TN",
+        "H2"
+      ],
+      "selected": false,
+      "v21_review": {
+        "directions": "I02;I05",
+        "disposition": "保留归档限定事实",
+        "reason": "12州销售义务与11州常规执法口径不同，沿用原独立复审修订；不可把教育期称作未生效。",
+        "missing": "州方当前公告"
+      }
+    },
+    {
+      "id": "C03",
+      "short": "目录与商品广度",
+      "title": "路州商品数仍偏低，人均尼古丁销售差异的点估计回到零附近",
+      "question": "名录实施一年后，货架品项和总销量是否同步？",
+      "finding": "相对合成对照，路州 2024 年 7 月的人均尼古丁销售量和在售商品数都低约六成。到 2025 年 4 月，人均销售量的估计差异回到零附近，在售商品数仍低约 48%。",
+      "meaning": "两类结果的估计差异变化不同；2025年4月人均销量95%区间跨零，不能将其写作已经恢复到原水平。",
+      "boundary": "合成双重差分，传统跟踪零售；不含专业店和网售。部分替代模型下，路州整体估计失去统计显著性。",
+      "figures": [
+        "G04",
+        "G05"
+      ],
+      "sources": [
+        "JAMA"
+      ],
+      "selected": true,
+      "v21_review": {
+        "directions": "I05;I08;I09",
+        "disposition": "保留并突出区间",
+        "reason": "人均尼古丁销量点估计回零不等于已证明恢复；突出区间跨零和模型敏感性。",
+        "missing": "准实验原数据及替代模型"
+      }
+    },
+    {
+      "id": "C04",
+      "short": "弗吉尼亚",
+      "title": "弗吉尼亚启动名录执法前后，一次性产品有成交的条码从 491 个降到 279 个",
+      "question": "当地一次性零售出现了哪些与全国同期不同的变化？",
+      "finding": "4 月 1 日前后的两个完整八周里，一次性跟踪零售额从 531 万降到 357 万美元，金额份额从 17.83% 降至 12.85%。同期另 41 州合计从 39.16% 升至 39.51%。",
+      "meaning": "弗州一次性金额份额减少4.98个百分点、另41州增加0.35个百分点，描述性差值约−5.33个百分点。并非政策净因果估计。",
+      "boundary": "两个八周窗分别为 1 月 26 日至 3 月 22 日、4 月 20 日至 6 月 14 日；排除横跨执法日的四周。41 州各有自己的法规；缺少逐商品历史名录、同店样本和反事实。",
+      "figures": [
+        "G06",
+        "G07"
+      ],
+      "sources": [
+        "VA",
+        "VAM",
+        "SCAN"
+      ],
+      "selected": true,
+      "v21_review": {
+        "directions": "I02;I08",
+        "disposition": "原表复算支持",
+        "reason": "成交条码为销售观测；−5.33pp为描述性差值而非DID因果，41州非无政策对照。",
+        "missing": "同店、历史目录及前趋势"
+      }
+    },
+    {
+      "id": "C05",
+      "short": "威斯康星",
+      "title": "威州目录移除事件后，匹配候选与未匹配的同品牌条码均大幅减额",
+      "question": "这次下跌体现了整类产品退出，还是头部品牌销售收缩？",
+      "finding": "州税务局目录列出 33 项 LOON 或其制造商 Maduro 的条目，移除日期均为 7 月 6 日。8 个编码与品名均可对应的候选条码，前后两个完整八周的州内销售额从 711 万降至 58 万美元。",
+      "meaning": "两组州内销售额降幅分别为91.81%和92.83%，而另44州同8个候选条码降幅9.68%。说明变化集中在该地区，但匹配程度不同的组表现近似，不能单独识别8款的政策净效果。",
+      "boundary": "两段八周跳过缺失扫描期及清货过渡期。逐码是编码与品名双核的匹配候选，尚无供应商正式换码表。名录未说明移除原因，销售记录不能据以判定具体门店违法。 未匹配组不是未受政策影响的反事实。",
+      "figures": [
+        "G18",
+        "G08",
+        "G09"
+      ],
+      "sources": [
+        "WID",
+        "WIFA",
+        "SCAN"
+      ],
+      "selected": true,
+      "v21_review": {
+        "directions": "I03;I07;I08",
+        "disposition": "原表复算并收窄",
+        "reason": "匹配候选与未匹配组跌幅近似，无法识别匹配组单独净政策效应；33条移除是归档事实。",
+        "missing": "正式条码身份、独立执行及对照"
+      }
+    },
+    {
+      "id": "C06",
+      "short": "田纳西",
+      "title": "田纳西原表换弹式净增额高度集中于两款具名型号",
+      "question": "名录公布后的换弹式增长来自哪些具体商品？",
+      "finding": "同一批受跟踪渠道里，FOGER Switch Pro 30K 增加约 274 万美元，RAZ VUE 50K 增加约 108 万美元。两款合计增加 382 万美元，接近整个来源分类约 402 万美元的净增额。",
+      "meaning": "该净增发生在原报告记录的禁售节点之前；时间先后与两款集中并不能证明提前响应或用户采用原因。",
+      "boundary": "型号按来源名称和 MI04 结构条件映射，可能同时含单弹和套装；占比的分母为田纳西原表“换弹式”全类净增额。 两个等长12周窗口之间缺四周；非自然季度。",
+      "figures": [
+        "G10"
+      ],
+      "sources": [
+        "TN",
+        "SCAN",
+        "ID"
+      ],
+      "selected": true,
+      "v21_review": {
+        "directions": "I02;I08",
+        "disposition": "原表复算并收窄",
+        "reason": "原表换弹式为品类，型号候选不等于经核准的物理平台；净增集中是描述性事实，不证明提前响应。",
+        "missing": "配置和真实事件因果"
+      }
+    },
+    {
+      "id": "C07",
+      "short": "产品结构与排期",
+      "title": "同样叫“一次性”，夏威夷与加州约束的产品和交易环节不同",
+      "question": "2027 年最早会受影响的是哪些产品、哪一道业务动作？",
+      "finding": "夏威夷 2027 年元旦的 Act 189 对满足三个结构条件的设备限制销售、要约销售及销售分销，并有具体例外。加州先限制为州内销售而进口或制造的特定设备，州内销售和分销再晚一年。",
+      "meaning": "产品定义需要细到储液件能否单独更换、能否补液、电池能否充电以及哪些部件会被弃置。排期需要分别落实到制造、进口和零售。",
+      "boundary": "夏威夷 Act 190 的名录另有“2027 年元旦或实际公开孰晚”条件。具体销售资格还取决于联邦授权、州目录和其他适用要求。",
+      "figures": [
+        "G11"
+      ],
+      "sources": [
+        "H1",
+        "H2",
+        "CA",
+        "CAC",
+        "ID"
+      ],
+      "selected": true,
+      "v21_review": {
+        "directions": "I01;I06;I10",
+        "disposition": "保留归档限定事实",
+        "reason": "两州的法定对象与交易环节不同；未来适用日必须与当前法律状态分开。",
+        "missing": "当前官方原件及具体配置"
+      }
+    },
+    {
+      "id": "C08",
+      "short": "北卡罗来纳",
+      "title": "北卡一次性成交条码增加26个，金额反而减少约55万美元",
+      "question": "名录运行期间，北卡零售样本是品项减少还是存量销售转弱？",
+      "finding": "W2的460个正额成交条码变为W3的486个；362个两窗均成交的条码减额66.04万美元，仅前窗的98个条码对应42.92万美元，仅后窗的124个对应53.95万美元。净减55.01万美元。",
+      "meaning": "成交广度增加并不意味着金额扩张，更不能证明真实货架商品或合法销售资格增加。另41州中30州同品类金额下降，其中16州成交条码增加；该现象并非北卡独有。",
+      "boundary": "截至 2025 年底的八家定向初检均发现问题，两家复检仍违规。24,773 为发现的不合规产品数；当期已核定及已收罚款均为零。无全州合规率分母。 仅前窗或后窗出现正额记录不等于真实退市或上市。",
+      "figures": [
+        "G12",
+        "G13",
+        "G13a"
+      ],
+      "sources": [
+        "NC8",
+        "NC",
+        "SCAN"
+      ],
+      "selected": false,
+      "v21_review": {
+        "directions": "I03;I08",
+        "disposition": "原表复算并强化",
+        "reason": "成交条码广度增加、金额下滑；不能用条码净增推断实际货架新上市或合规率。",
+        "missing": "同店覆盖及商品身份"
+      }
+    },
+    {
+      "id": "C09",
+      "short": "消费者的实际选择",
+      "title": "加州限制调味烟草销售之后，受访成人中减少用量与维持用量的比例接近",
+      "question": "面对口味销售限制，成年使用者的实际反应是否一致？",
+      "finding": "加州 2023 年调查中，1,555 名 18–64 岁调味烟草使用者里，42.7% 自报减少使用，41.6% 保持不变，15.7% 增加。对报告支出减少的 443 人，65.3% 提到将节省的钱用于食品杂货，12.7% 提到用于无味烟草。",
+      "meaning": "停止、减少、维持和转换产品是不同结果。由这一样本得出的直接认识是消费反应分化，具体哪种电子烟能承接需求须有同人行为证据。",
+      "boundary": "调查含多种调味烟草，并非全为电子烟。支出去向可多选。上游原声可核实购买套装或补件时的困难，使用者面临该州政策的连接仍有限。",
+      "figures": [
+        "G14",
+        "G15",
+        "G21"
+      ],
+      "sources": [
+        "CAS",
+        "CAR",
+        "UP"
+      ],
+      "selected": true,
+      "v21_review": {
+        "directions": "I09",
+        "disposition": "保留为公共卫生背景",
+        "reason": "原调查为多种调味烟草而非专属电子烟；结果为自报，不能推出品类个体迁移。",
+        "missing": "独立电子烟题项和纵向观察"
+      }
+    },
+    {
+      "id": "C10",
+      "short": "程序和执法",
+      "title": "法院撤销特定拒绝令，改变的是申请状态，上市决定仍须逐产品查询",
+      "question": "哪些近期联邦程序变化真正改变了企业的产品资格？",
+      "finding": "11 月 18 日，第五巡回法院撤销相关申请人的拒绝令并发回 FDA。另一案 11 月 16 日的命令涉及当事方参与和答辩日程。前者重开了一批申请的程序，后者未给涉案产品签发授权。",
+      "meaning": "企业资产应分别记录申请、行政决定、法院救济、联邦营销许可和州级列名。采购或产品组合的实际更新须回到具体产品决定。",
+      "boundary": "当前状态截至美国 12 月 4 日；联邦 5 月指南设置有条件的执法优先级。",
+      "figures": [
+        "G16"
+      ],
+      "sources": [
+        "CT",
+        "COURT",
+        "FDA",
+        "GUIDE"
+      ],
+      "selected": false,
+      "v21_review": {
+        "directions": "I04",
+        "disposition": "保留归档限定事实",
+        "reason": "程序性撤销、重新审查与正式上市授权不同；原时点有效性须重新查询。",
+        "missing": "裁判原件及许可最新状态"
+      }
+    },
+    {
+      "id": "C11",
+      "short": "联邦议程",
+      "title": "跟踪的 18 件联邦提案仍处在立法程序，不能提前计入当前产品限制",
+      "question": "近期联邦议程里有哪些措施已足以改变当期要求？",
+      "finding": "逐案核对第 119 届国会状态，18 件跟踪提案中 2 件已通过一院，16 件最近的程序动作仍在委员会阶段。原文和各案最后动作列入全维版。",
+      "meaning": "规划长周期项目可以监测立法进度，当前经营约束则以现行法律和已发布的实施日期为准。",
+      "boundary": "仅覆盖 11 月 30 日专题所列 18 件提案，逐案重新读取的时间截至美国 12 月 4 日。",
+      "figures": [
+        "G17"
+      ],
+      "sources": [
+        "GPO",
+        "POL"
+      ],
+      "selected": false,
+      "v21_review": {
+        "directions": "I10",
+        "disposition": "保留归档限定事实",
+        "reason": "提案数量为固定跟踪集合，不代表全国议题总量；未成法不能作为当前约束。",
+        "missing": "后续国会程序"
+      }
+    },
+    {
+      "id": "C12",
+      "short": "税费与交易环节",
+      "title": "州级电子烟专门税扩展至 36 州，税负比较还取决于每毫升或批发价口径",
+      "question": "新增税区是否会等比例推高各类产品税负？",
+      "finding": "2026 年 1 月的汇总为 34 州及特区，11 月 23 日的税表为 36 州及特区。阿拉巴马和南卡在 10 月开始实施相关专门税。",
+      "meaning": "按容量征税时，相同标价下大容量的税额更高。按货值征税时，价格也进入计税基础。州别产品比较应取同一规格和应税环节。",
+      "boundary": "仅计州级电子烟专门税；当地销售税、地方税或确切应缴金额需另查。",
+      "figures": [
+        "G20"
+      ],
+      "sources": [
+        "N-TAX_NOV",
+        "N-AL_TAX",
+        "N-SC_TAX"
+      ],
+      "selected": false,
+      "v21_review": {
+        "directions": "I05;I10",
+        "disposition": "保留归档限定事实",
+        "reason": "州数和特区单列；税种计量基础不同，不直接比较税负。",
+        "missing": "现行税表与交易对象"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "id": "G01",
+      "kind": "table",
+      "title": "四款 Glas 烟弹形成了两类口味的具体先例",
+      "unit": "上市许可条目",
+      "window": "2026 年 5 月 5 日｜FDA 对同一系统作出的决定",
+      "columns": [
+        "获授权商品组",
+        "数量",
+        "本次决定的范围"
+      ],
+      "rows": [
+        [
+          "Gold、Sapphire",
+          2,
+          "分别为芒果、蓝莓；与指定的 Glas G² 设备配合"
+        ],
+        [
+          "另外两款薄荷醇烟弹",
+          2,
+          "同次获得许可的两个产品条目"
+        ],
+        [
+          "FDA 现行电子烟授权清单",
+          48,
+          "12 月 4 日所见总表，含设备与烟弹，也包含上述四项"
+        ]
+      ],
+      "foot": "48 是清单总量，不与前两行相加。",
+      "sources": [
+        "FDA",
+        "GLAS"
+      ],
+      "dec": 0,
+      "full_order_no": 2,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "三行存在包含关系，不能相加；保留表格及范围。"
+      }
+    },
+    {
+      "id": "G02",
+      "kind": "bar",
+      "title": "17 州里有 12 州已适用正面产品名录的销售要求，其中 1 州仍在处罚前教育期",
+      "unit": "州",
+      "window": "CDC Foundation 9 月名册与州方逐项更新",
+      "columns": [
+        "阶段或工具",
+        "州数"
+      ],
+      "rows": [
+        [
+          "正面产品名录已进入常规执法阶段",
+          11
+        ],
+        [
+          "销售要求已适用，处罚前教育期（艾奥瓦）",
+          1
+        ],
+        [
+          "名单对象为禁售商品或零售商",
+          2
+        ],
+        [
+          "等待正式销售限制的日期或触发条件",
+          3
+        ]
+      ],
+      "foot": "每州在这张图中只计一次，各州分组和原件见全维版州别索引。",
+      "sources": [
+        "DIR",
+        "ET",
+        "IA"
+      ],
+      "dec": 0,
+      "full_order_no": 3,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "州数以旧名册17州为范围，12含1处教育期；核对类别互斥。"
+      }
+    },
+    {
+      "id": "G03",
+      "kind": "timeline",
+      "title": "四州零售端面对的是四种不同的时间表",
+      "unit": "法定日期、行政通告、调查观察",
+      "window": "各州独立时间线，截至美国 2026 年 12 月 4 日",
+      "columns": [
+        "州",
+        "关键节点",
+        "对产品或渠道的实际含义"
+      ],
+      "rows": [
+        [
+          "北卡罗来纳",
+          "2025.05.01 → 60 天",
+          "首发名录后设存货过渡期。2026 年 7 月资格及检查分工调整，10 月部分罚则生效。"
+        ],
+        [
+          "威斯康星",
+          "2025.09 → 2026.07 / 09",
+          "常规名录已先行。2026 年夏季另有含大麻成分且不含尼古丁设备的认证和分步处罚。"
+        ],
+        [
+          "弗吉尼亚",
+          "2025.12 → 2026.02 → 04.01",
+          "经历临时禁令与上诉程序。检察长公告确认 4 月 1 日开始执行。"
+        ],
+        [
+          "田纳西",
+          "2026.01.01 → 2027.01.01",
+          "名录已公布。未列商品销售禁限取 2027 年元旦与目录首次可用日期二者较晚者。库存另有过渡条款。"
+        ]
+      ],
+      "foot": "同一条时间线的公布日、销售限制日和罚则日可能不同。",
+      "sources": [
+        "NC",
+        "WI",
+        "WIFA",
+        "VAM",
+        "VA",
+        "TN"
+      ],
+      "dec": 0,
+      "full_order_no": 4,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "不同州独立时间轴；不得把公告与执行混同。"
+      }
+    },
+    {
+      "id": "G04",
+      "kind": "forest",
+      "title": "路州在售商品数持续偏低，人均尼古丁销量的估计差异回到零附近",
+      "unit": "相对合成对照的估计变化，%（95% 置信区间）",
+      "window": "路易斯安那｜实施后不同月份；点为估计值，横线为 95% 置信区间",
+      "columns": [
+        "月份及指标",
+        "估计",
+        "下限",
+        "上限"
+      ],
+      "rows": [
+        [
+          "2024.07 · 人均销售量",
+          -63.43,
+          -74.32,
+          -47.92
+        ],
+        [
+          "2024.07 · 商品数",
+          -63.07,
+          -75.22,
+          -44.98
+        ],
+        [
+          "2024.10 · 人均销售量",
+          -43.01,
+          -63.48,
+          -11.07
+        ],
+        [
+          "2024.10 · 商品数",
+          -61.23,
+          -74.23,
+          -41.67
+        ],
+        [
+          "2025.04 · 人均销售量",
+          0.23,
+          -34.53,
+          53.45
+        ],
+        [
+          "2025.04 · 商品数",
+          -47.89,
+          -67.49,
+          -16.49
+        ]
+      ],
+      "foot": "商品数按可区分零售产品计；人均销售量按尼古丁含量。区间跨零时，数据同时容许上升与下降。",
+      "sources": [
+        "JAMA"
+      ],
+      "dec": 2,
+      "deep_order_no": 5,
+      "full_order_no": 6,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "保留六个点和95%区间，跨零不等于恢复至基线；未重拟模型。"
+      }
+    },
+    {
+      "id": "G05",
+      "kind": "forest",
+      "title": "三州中，只有路易斯安那的全期人均尼古丁销售估计明显低于对照",
+      "unit": "相对合成对照的估计变化，%（95% 置信区间）",
+      "window": "各州实施日至 2025 年 4 月，31 个对照州",
+      "columns": [
+        "辖区",
+        "估计",
+        "下限",
+        "上限"
+      ],
+      "rows": [
+        [
+          "阿拉巴马",
+          5.83,
+          -34.62,
+          71.31
+        ],
+        [
+          "俄克拉何马",
+          13.58,
+          -14.48,
+          50.86
+        ],
+        [
+          "路易斯安那",
+          -38.29,
+          -53.1,
+          -18.8
+        ]
+      ],
+      "foot": "尼古丁销售以 mg/人计。各州的实施时间和实施后窗口不同。",
+      "sources": [
+        "JAMA"
+      ],
+      "dec": 2,
+      "full_order_no": 7,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "跨州估计时窗不同；保留置信区间，不排序政策有效性。"
+      }
+    },
+    {
+      "id": "G06",
+      "kind": "pair",
+      "title": "一次性份额在弗州下降约 5 个百分点，另 41 州合计同期小幅上升",
+      "unit": "一次性占当地跟踪电子烟零售额，%",
+      "window": "执法前、后两个完整八周",
+      "columns": [
+        "地区",
+        "1.26–3.22",
+        "4.20–6.14"
+      ],
+      "rows": [
+        [
+          "弗吉尼亚",
+          17.8315891,
+          12.8500837
+        ],
+        [
+          "另 41 州合计",
+          39.157136,
+          39.5075923
+        ]
+      ],
+      "foot": "另 41 州为比较背景。各州金额加总后求份额，不是州际平均。",
+      "sources": [
+        "VA",
+        "SCAN"
+      ],
+      "dec": 2,
+      "deep_order_no": 3,
+      "full_order_no": 8,
+      "v21_review": {
+        "disposition": "原表复算",
+        "reason": "两组同窗份额复算；比较背景不是无政策反事实。"
+      }
+    },
+    {
+      "id": "G07",
+      "kind": "pair",
+      "title": "弗州一次性条码和包装件同时收缩",
+      "unit": "分别列示条码数及销售包装件（万件）",
+      "window": "弗吉尼亚｜同一执法前后八周",
+      "columns": [
+        "指标",
+        "执法前八周",
+        "执法后八周"
+      ],
+      "rows": [
+        [
+          "成交条码（个）",
+          491.0,
+          279.0
+        ],
+        [
+          "包装件（万件）",
+          31.092691,
+          23.923844
+        ]
+      ],
+      "foot": "各指标只在同一行内比较。条码变化仅反映收录渠道的实际销售覆盖。",
+      "sources": [
+        "VA",
+        "SCAN"
+      ],
+      "dec": 1,
+      "scale": "row",
+      "full_order_no": 9,
+      "v21_review": {
+        "disposition": "原表复算",
+        "reason": "条码数与包装件单位不同，分两行独立尺度。"
+      }
+    },
+    {
+      "id": "G08",
+      "kind": "pair",
+      "title": "LOON 的降额超过威斯康星州一次性电子烟的净降额，其余一次性品牌合计增长",
+      "unit": "跟踪零售额，百万美元",
+      "window": "W2：3月23日–6月14日；W3：7月13日–10月4日。各12周，中间缺四周（原表Q2/Q3标签）。",
+      "columns": [
+        "品牌组",
+        "W2",
+        "W3"
+      ],
+      "rows": [
+        [
+          "LOON",
+          17.87089768,
+          5.845498
+        ],
+        [
+          "其余一次性品牌",
+          0.70560971,
+          1.589108
+        ],
+        [
+          "一次性合计",
+          18.57650739,
+          7.434606
+        ]
+      ],
+      "foot": "两期之间缺少 6 月 15 日至 7 月 12 日。条码以当期至少一次正额成交去重。",
+      "sources": [
+        "SCAN"
+      ],
+      "dec": 2,
+      "deep_order_no": 2,
+      "full_order_no": 11,
+      "v21_review": {
+        "disposition": "原表复算",
+        "reason": "全类净减与两品牌组贡献守恒；将Q2/Q3改为W2/W3。"
+      }
+    },
+    {
+      "id": "G09",
+      "kind": "bar",
+      "title": "同品牌连续两窗有成交条码贡献主要减额",
+      "unit": "两个窗口之间的零售额变化，万美元",
+      "window": "W2：3月23日–6月14日；W3：7月13日–10月4日。各12周，中间缺四周（原表Q2/Q3标签）。",
+      "columns": [
+        "条码组",
+        "净变动"
+      ],
+      "rows": [
+        [
+          "两期持续成交",
+          -1203.162854
+        ],
+        [
+          "仅前期成交",
+          -0.082714
+        ],
+        [
+          "仅后期成交",
+          0.7056
+        ]
+      ],
+      "foot": "持续 23 个、仅前期 1 个、仅后期 5 个。正额成交只识别销售记录；目录列名和在库另需逐码核实。",
+      "sources": [
+        "SCAN"
+      ],
+      "dec": 2,
+      "full_order_no": 12,
+      "v21_review": {
+        "disposition": "原表复算",
+        "reason": "三个交易出现组非商品生命周期；复算守恒，改为正负贡献。"
+      }
+    },
+    {
+      "id": "G10",
+      "kind": "bar",
+      "title": "两款具名型号合计占原品类净增额约95%",
+      "unit": "田纳西跟踪零售额净增，万美元",
+      "window": "W2：3月23日–6月14日；W3：7月13日–10月4日。各12周，中间缺四周（原表Q2/Q3标签）。",
+      "columns": [
+        "净增来源",
+        "金额变化"
+      ],
+      "rows": [
+        [
+          "FOGER SWITCH PRO 30K",
+          273.9557
+        ],
+        [
+          "RAZ VUE 50K",
+          107.7936
+        ],
+        [
+          "同类其余商品",
+          20.0926
+        ]
+      ],
+      "foot": "两款对全类净增额的贡献为 95.0%。金额按州汇总，未作购买者去重。",
+      "sources": [
+        "TN",
+        "SCAN",
+        "ID"
+      ],
+      "dec": 1,
+      "deep_order_no": 4,
+      "full_order_no": 13,
+      "v21_review": {
+        "disposition": "原表复算",
+        "reason": "原品类净增贡献，型号身份有条件；不推断用户复购。"
+      }
+    },
+    {
+      "id": "G11",
+      "kind": "timeline",
+      "title": "2027 年元旦，夏威夷先影响销售，加州先影响供应端",
+      "unit": "已成法的动作与产品范围",
+      "window": "2027–2028｜州内或为州内销售而进行的活动",
+      "columns": [
+        "地区及措施",
+        "首先影响的动作",
+        "法定对象或条件"
+      ],
+      "rows": [
+        [
+          "夏威夷 · Act 189",
+          "2027.01.01｜销售、要约销售、为销售而分销",
+          "不可补液 + 电池不可充电 + 内容物用尽后预定弃置；含 FDA 已签发相应营销许可设备等例外。"
+        ],
+        [
+          "夏威夷 · Act 190",
+          "2027.01.01 或名录实际公开孰晚｜未列商品",
+          "电子吸烟设备与烟液；本法的未列商品限制与 Act 189 的结构要求各自适用。"
+        ],
+        [
+          "加州 · AB 762",
+          "2027.01.01｜为州内销售而进口或制造",
+          "新的或翻新的特定内置电池含烟草设备；法定定义涉及设计或意图不再复用，以及不可补液或不可充电等条件。"
+        ],
+        [
+          "加州 · AB 762",
+          "2028.01.01｜销售、分销、要约销售",
+          "沿用同一产品定义和例外。逐件核对储液容器、线圈和充电条款。"
+        ]
+      ],
+      "foot": "产品包装上的“一次性”“可充电”“分体”不足以单独判定这一组义务。",
+      "sources": [
+        "H1",
+        "H2",
+        "CA",
+        "CAC"
+      ],
+      "dec": 0,
+      "deep_order_no": 7,
+      "full_order_no": 16,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "已成法未来节点，不作当前法定资格认定。"
+      }
+    },
+    {
+      "id": "G12",
+      "kind": "bar",
+      "title": "北卡成交条码的窗口出现和消失",
+      "unit": "一次性正额销售条码，个",
+      "window": "W2：3月23日–6月14日；W3：7月13日–10月4日。各12周，中间缺四周（原表Q2/Q3标签）。",
+      "columns": [
+        "成交组",
+        "去重条码数"
+      ],
+      "rows": [
+        [
+          "两期均成交",
+          362
+        ],
+        [
+          "仅前期成交",
+          98
+        ],
+        [
+          "仅后期成交",
+          124
+        ]
+      ],
+      "foot": "两期之间缺少 6 月 15 日至 7 月 12 日。条码以当期至少一次正额成交去重。",
+      "sources": [
+        "SCAN"
+      ],
+      "dec": 0,
+      "full_order_no": 14,
+      "v21_review": {
+        "disposition": "原表复算",
+        "reason": "条码进入退出为窗口有无正额成交；补金额净变。"
+      }
+    },
+    {
+      "id": "G13",
+      "kind": "pair",
+      "title": "四州一次性正额成交条码数的两窗对比",
+      "unit": "一次性成交条码，个",
+      "window": "W2：3月23日–6月14日；W3：7月13日–10月4日。各12周，中间缺四周（原表Q2/Q3标签）。",
+      "columns": [
+        "辖区",
+        "W2",
+        "W3"
+      ],
+      "rows": [
+        [
+          "威斯康星",
+          100,
+          120
+        ],
+        [
+          "北卡罗来纳",
+          460,
+          486
+        ],
+        [
+          "田纳西",
+          836,
+          873
+        ],
+        [
+          "弗吉尼亚",
+          345,
+          258
+        ]
+      ],
+      "foot": "金额可在证据底表逐州核对。其他 41 州中 30 州的该类金额下降，其中 16 州的条码数增加。 金额为独立指标，本图不显示金额；金额见本轮G13a。",
+      "sources": [
+        "SCAN"
+      ],
+      "dec": 0,
+      "full_order_no": 15,
+      "v21_review": {
+        "disposition": "原表复算",
+        "reason": "原图仅含条码数却以金额下降为标题；增加金额图或改题，避免两种单位共用尺度。"
+      }
+    },
+    {
+      "id": "G14",
+      "kind": "bar",
+      "title": "减少使用和维持用量的受访成人各占约四成",
+      "unit": "受访者占比，%",
+      "window": "加州，2023 年调查｜1,555 名 18–64 岁有调味烟草使用经历者",
+      "columns": [
+        "自报用量变化",
+        "受访者占比"
+      ],
+      "rows": [
+        [
+          "减少",
+          42.7
+        ],
+        [
+          "维持",
+          41.6
+        ],
+        [
+          "增加",
+          15.7
+        ]
+      ],
+      "foot": "回溯自报，产品含多种烟草类型；不能据此推算全州电子烟停用或换用人数。",
+      "sources": [
+        "CAS"
+      ],
+      "dec": 1,
+      "deep_order_no": 8,
+      "full_order_no": 17,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "混合调味烟草调查；保留范围、不推断电子烟需求。"
+      }
+    },
+    {
+      "id": "G15",
+      "kind": "bar",
+      "title": "受限非烟草风味销量回落，烟草味与清凉类的增量只抵消了其中一部分",
+      "unit": "相对对照州的每人每季尼古丁销售量差，mg",
+      "window": "加州与 32 个对照州｜2019Q2–2024Q2，政策实施后平均估计",
+      "columns": [
+        "零售指标",
+        "估计差"
+      ],
+      "rows": [
+        [
+          "非烟草味（不含 clear）",
+          -39.38
+        ],
+        [
+          "烟草味",
+          4.96
+        ],
+        [
+          "clear／其他清凉类",
+          9.01
+        ],
+        [
+          "电子烟总体",
+          -25.41
+        ]
+      ],
+      "foot": "烟草味、其他非烟草味和总体为模型估计；清凉类为总量扣除另两组的差额。研究覆盖可跟踪零售，不能还原某个购物者的去向。",
+      "sources": [
+        "CAR"
+      ],
+      "dec": 2,
+      "full_order_no": 18,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "每人每季mg为估计差，不是个人消费量；不重新估计。"
+      }
+    },
+    {
+      "id": "G16",
+      "kind": "timeline",
+      "title": "三类联邦决定会改变不同的产品状态",
+      "unit": "具体决定及效力",
+      "window": "2026 年 5 月至 11 月",
+      "columns": [
+        "事件",
+        "改变的状态",
+        "对产品方的含义"
+      ],
+      "rows": [
+        [
+          "5 月 5 日 · Glas",
+          "四个烟弹的营销许可",
+          "逐项对应烟弹、特定系统和授权条件。"
+        ],
+        [
+          "5 月 8 日 · FDA 指南",
+          "部分未授权产品的执法优先级",
+          "须满足指南对产品、申请等方面的条件，联邦许可单列。"
+        ],
+        [
+          "11 月 18 日 · 第五巡回法院",
+          "特定申请的拒绝决定被撤销并发回",
+          "后续追踪 FDA 对各项申请的处理。"
+        ]
+      ],
+      "foot": "11 月 16 日另一诉讼案的程序指令另见州别与逐法附录。",
+      "sources": [
+        "CT",
+        "COURT",
+        "GLAS",
+        "GUIDE"
+      ],
+      "dec": 0,
+      "full_order_no": 5,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "区分拒绝令、程序决定与上市许可。"
+      }
+    },
+    {
+      "id": "G17",
+      "kind": "bar",
+      "title": "18 件重点联邦提案中，两件已通过一院",
+      "unit": "跟踪的第 119 届国会提案，件",
+      "window": "截至美国 2026 年 12 月 4 日核对 GPO BILLSTATUS",
+      "columns": [
+        "最后可核阶段",
+        "提案数"
+      ],
+      "rows": [
+        [
+          "已通过一院",
+          2
+        ],
+        [
+          "委员会阶段",
+          16
+        ]
+      ],
+      "foot": "提案进度只反映本组 18 件；全维目录另收录现行法律及机构行动。",
+      "sources": [
+        "GPO"
+      ],
+      "dec": 0,
+      "full_order_no": 21,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "仅18件跟踪提案；不是全部国会法案。"
+      }
+    },
+    {
+      "id": "G18",
+      "kind": "bar",
+      "title": "威州候选匹配组和未匹配组均减额约92%",
+      "unit": "前后两个八周跟踪销售额变化，%",
+      "window": "4 月 20 日至 6 月 14 日，对 8 月 10 日至 10 月 4 日；排除缺期及过渡期",
+      "columns": [
+        "地区与 LOON 商品组",
+        "销售额变化"
+      ],
+      "rows": [
+        [
+          "威州 · 8 个可对应条码",
+          -91.8079262
+        ],
+        [
+          "另 44 州 · 同 8 个条码",
+          -9.6790942
+        ],
+        [
+          "威州 · 18 个未匹配条码",
+          -92.8311224
+        ]
+      ],
+      "foot": "全州面板共 30 个该品牌一次性条码，另 4 个有数字候选但描述不一致，未纳入两组比较。州方目录和零售扫描为两类原始证据。 两个州内组降幅近似；不能把未匹配组作为未受影响对照。",
+      "sources": [
+        "WID",
+        "WIFA",
+        "SCAN"
+      ],
+      "dec": 1,
+      "deep_order_no": 1,
+      "full_order_no": 10,
+      "v21_review": {
+        "disposition": "原表复算",
+        "reason": "三个跌幅复算；4个有数字歧义条码排除；未匹配不等于未受影响对照。"
+      }
+    },
+    {
+      "id": "G19",
+      "kind": "table",
+      "title": "以相同两款 Glas 烟弹为例，联邦许可在州内得到不同结果",
+      "unit": "具体产品 × 适用层级",
+      "window": "Glas Gold、Sapphire 50 mg/mL，配套 Glas G² 指定系统",
+      "columns": [
+        "层级",
+        "可核的判断",
+        "对采购和产品的含义"
+      ],
+      "rows": [
+        [
+          "美国联邦",
+          "两款烟弹均获逐项营销许可",
+          "许可对应产品及授权条件。"
+        ],
+        [
+          "犹他州",
+          "州登记仅限烟草或薄荷醇，另设浓度条件",
+          "这两款的水果味已不符合州级口味条件。"
+        ],
+        [
+          "纽约州",
+          "公共卫生法 §1399-mm-1(4) 为特定联邦上市令保留例外",
+          "需再核门店所在地的地方要求与交易条件。"
+        ]
+      ],
+      "foot": "该对照针对这两款烟弹。未核定具体门店、在售包装或全州可交易量。",
+      "sources": [
+        "FDA",
+        "GLAS",
+        "N-NY_FLAVOR",
+        "N-UT_SPEC"
+      ],
+      "dec": 0,
+      "deep_order_no": 6,
+      "full_order_no": 1,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "固定原产品与法域；表格仅存档，现行资格需核对。"
+      }
+    },
+    {
+      "id": "G20",
+      "kind": "bar",
+      "title": "2026 年新增两州对电子烟征收州级专门税",
+      "unit": "州数；华盛顿特区单列",
+      "window": "2026 年 1 月与 11 月 23 日",
+      "columns": [
+        "全国汇总",
+        "州数"
+      ],
+      "rows": [
+        [
+          "1 月征收专门税的州",
+          34
+        ],
+        [
+          "11 月征收专门税的州",
+          36
+        ]
+      ],
+      "foot": "两个截面均另含华盛顿特区。11 月另有 14 州在该表的电子烟专门税一栏无税率。",
+      "sources": [
+        "N-TAX_JAN",
+        "N-TAX_NOV",
+        "N-AL_TAX",
+        "N-SC_TAX"
+      ],
+      "dec": 0,
+      "full_order_no": 20,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "州数另列DC，不按税额强弱排序。"
+      }
+    },
+    {
+      "id": "G21",
+      "kind": "bar",
+      "title": "旧金山原先只用调味电子烟的 58 名受访者中，35 人仍属这一组，12 人报告停用全部烟草或尼古丁",
+      "unit": "人数",
+      "window": "旧金山地方限制｜2019 年 11 月对 18–34 岁受访者的一次回溯调查，表 4",
+      "columns": [
+        "同一批人自报的后续行为",
+        "人数"
+      ],
+      "rows": [
+        [
+          "继续只用调味电子烟",
+          35
+        ],
+        [
+          "停用全部烟草或尼古丁",
+          12
+        ],
+        [
+          "转入其他产品使用状态",
+          11
+        ]
+      ],
+      "foot": "小规模网络招募。地方研究的政策、年份和受访者均与 2023 年加州调查不同，两组比例不能接成时间趋势。",
+      "sources": [
+        "SF"
+      ],
+      "dec": 0,
+      "full_order_no": 19,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "回溯调查、特定样本；不推出永久停止或总体比例。"
+      }
+    },
+    {
+      "id": "G22",
+      "kind": "bar",
+      "title": "五家制造商拥有清单中的 48 个产品条目，其中 R.J. Reynolds 有 16 个",
+      "rows": [
+        [
+          "R.J. Reynolds Vapor Company",
+          16
+        ],
+        [
+          "NJOY LLC",
+          10
+        ],
+        [
+          "JUUL Labs Inc.",
+          8
+        ],
+        [
+          "Logic Technology Development LLC",
+          8
+        ],
+        [
+          "Glas Inc.",
+          6
+        ]
+      ],
+      "columns": [
+        "项目",
+        "数量"
+      ],
+      "unit": "官方列示的产品/设备条目",
+      "window": "2026-08-28后，检索时官方名录仍为48",
+      "foot": "制造商指FDA名录所列主体。条目包含电源、整机、烟弹和烟液等；不能当作市场SKU数、可售品牌数或同口味互换数。",
+      "sources": [
+        "N-FDA_LIST",
+        "N-FDA_JUUL2"
+      ],
+      "dec": 0,
+      "full_order_no": 22,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "条目含设备和烟弹，不是独立产品系统或企业份额。"
+      }
+    },
+    {
+      "id": "G23",
+      "kind": "bar",
+      "title": "至少 11 个条目明确出现薄荷醇或指定的其他风味",
+      "rows": [
+        [
+          "明确带薄荷醇名称",
+          9
+        ],
+        [
+          "获FDA首批确认的非烟草非薄荷醇烟弹",
+          2
+        ],
+        [
+          "其余，含设备及烟草等",
+          37
+        ]
+      ],
+      "columns": [
+        "项目",
+        "数量"
+      ],
+      "unit": "官方列示条目",
+      "window": "2026-08-28后核阅",
+      "foot": "这里只数列名条目，不能推得每种风味在全部州可售、具体在售产品数或销量。",
+      "sources": [
+        "N-FDA_LIST",
+        "N-FDA_GLAS",
+        "N-FDA_GLAS_REVIEW",
+        "N-FDA_JUUL2",
+        "N-FDA_NJOY"
+      ],
+      "dec": 0,
+      "full_order_no": 23,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "至少11为明确列名，未知不作零。"
+      }
+    },
+    {
+      "id": "G24",
+      "kind": "pair",
+      "title": "三州零售样本中，列名品牌所占的尼古丁销售量份额差距很大",
+      "rows": [
+        [
+          "阿拉巴马",
+          7.9,
+          92.1
+        ],
+        [
+          "俄克拉荷马",
+          46.4,
+          53.6
+        ],
+        [
+          "路易斯安那",
+          47.7,
+          52.3
+        ]
+      ],
+      "columns": [
+        "州",
+        "列名品牌",
+        "其余品牌"
+      ],
+      "unit": "监测渠道内人均电子烟尼古丁销售量占比（mg份额，%）",
+      "window": "2025-04",
+      "foot": "仅覆盖三州的跟踪渠道，按品牌回查；原目录具体条目的资格和个别交易合规仍需逐件核对。路州人均尼古丁销量 2024 年 7 月相对对照低 63.43%，2025 年 4 月估计差异回到零附近；商品数当时仍明显偏低。",
+      "sources": [
+        "N-STUDY_3",
+        "N-REG_SEPT"
+      ],
+      "dec": 1,
+      "full_order_no": 24,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "来源调查的mg份额；不和FMCG金额相乘。"
+      }
+    },
+    {
+      "id": "G25",
+      "kind": "bar",
+      "title": "联邦司法部 88 项执法行动中，有 50 项涉及送货卖家登记名单",
+      "rows": [
+        [
+          "送货卖家列入未登记或不合规名单",
+          50
+        ],
+        [
+          "其他起诉、禁令、民事没收、罚款等行动",
+          38
+        ]
+      ],
+      "columns": [
+        "项目",
+        "数量"
+      ],
+      "unit": "GAO核得的DOJ电子烟相关行动（件）",
+      "window": "联邦财政年度2022–2025",
+      "foot": "2025财年60件包含在88件中，不再相加。这不是FDA警告总数、全国检查率、最终处罚率或市场渗透率。",
+      "sources": [
+        "N-GAO_DOJ"
+      ],
+      "dec": 0,
+      "full_order_no": 25,
+      "v21_review": {
+        "disposition": "归档数值及语义核读，原始外部资料未重新获取",
+        "reason": "执法行动件数，不是违规发生率或执法有效率。"
+      }
+    },
+    {
+      "id": "G13a",
+      "kind": "bar",
+      "title": "四州的原品类金额均减少，成交条码方向却不同",
+      "unit": "净金额变化（万美元）",
+      "window": "W3相对W2；各12周，中间缺四周",
+      "columns": [
+        "州",
+        "净变化"
+      ],
+      "rows": [
+        [
+          "北卡罗来纳",
+          -55.0083
+        ],
+        [
+          "田纳西",
+          -218.8471
+        ],
+        [
+          "弗吉尼亚",
+          -130.531
+        ],
+        [
+          "威斯康星",
+          -1114.1901
+        ]
+      ],
+      "foot": "FMCG原始字段复算；金额与条码数分别测量，不能推断政策净因果。",
+      "sources": [
+        "SCAN"
+      ],
+      "dec": 2,
+      "v21_review": {
+        "disposition": "本轮新增复算图",
+        "reason": "补齐原G13标题中缺少的金额证据。"
+      }
+    }
+  ],
+  "data_cutoff": "2026-12-04",
+  "issue_date": "2026-12-05",
+  "calendar": [
+    {
+      "id": "P1",
+      "source_month": "2026-01",
+      "source_quarter": "Q1",
+      "start": "2025-12-29",
+      "end": "2026-01-25",
+      "days": 28,
+      "states": 45,
+      "source_rows": 21733
+    },
+    {
+      "id": "P2",
+      "source_month": "2026-02",
+      "source_quarter": "Q1",
+      "start": "2026-01-26",
+      "end": "2026-02-22",
+      "days": 28,
+      "states": 45,
+      "source_rows": 21583
+    },
+    {
+      "id": "P3",
+      "source_month": "2026-03",
+      "source_quarter": "Q1",
+      "start": "2026-02-23",
+      "end": "2026-03-22",
+      "days": 28,
+      "states": 45,
+      "source_rows": 20789
+    },
+    {
+      "id": "P4",
+      "source_month": "2026-04",
+      "source_quarter": "Q2",
+      "start": "2026-03-23",
+      "end": "2026-04-19",
+      "days": 28,
+      "states": 45,
+      "source_rows": 20978
+    },
+    {
+      "id": "P5",
+      "source_month": "2026-05",
+      "source_quarter": "Q2",
+      "start": "2026-04-20",
+      "end": "2026-05-17",
+      "days": 28,
+      "states": 45,
+      "source_rows": 21706
+    },
+    {
+      "id": "P6",
+      "source_month": "2026-06",
+      "source_quarter": "Q2",
+      "start": "2026-05-18",
+      "end": "2026-06-14",
+      "days": 28,
+      "states": 45,
+      "source_rows": 22039
+    },
+    {
+      "id": "P7",
+      "source_month": "2026-07",
+      "source_quarter": "Q3",
+      "start": "2026-07-13",
+      "end": "2026-08-09",
+      "days": 28,
+      "states": 45,
+      "source_rows": 22663
+    },
+    {
+      "id": "P8",
+      "source_month": "2026-08",
+      "source_quarter": "Q3",
+      "start": "2026-08-10",
+      "end": "2026-09-06",
+      "days": 28,
+      "states": 45,
+      "source_rows": 22770
+    },
+    {
+      "id": "P9",
+      "source_month": "2026-09",
+      "source_quarter": "Q3",
+      "start": "2026-09-07",
+      "end": "2026-10-04",
+      "days": 28,
+      "states": 45,
+      "source_rows": 22725
+    }
+  ],
+  "uses": [
+    {
+      "owner": "A1",
+      "locator": "/market_contract；/objects",
+      "claim_id": "C07",
+      "sha256": "884841319d7d341c9d44174f4ba3347b2d3c29ccf8a74a58c42408f162673053",
+      "source": "03_A1_共享行业结构平台/1_Skill/build-product-structure-library/references/market-bridge/统一产品平台合约_v1.0_跨品类审阅版.json",
+      "effect": "商品身份、销售包装及结构分别比较。双电池可有独立报废件，真实商品需按法定字段复核。"
+    },
+    {
+      "owner": "MI04",
+      "locator": "/validation/approved_sku_count；/graph",
+      "claim_id": "C07",
+      "sha256": "9b0cf0a65e1852da8741f4f81fad475bcf91d8faea981ff59079faee41ecbfbc",
+      "source": "13_MI04_产品服务与供给演进/1_Skill/run_v34/mi04_state.json",
+      "effect": "原型对照限结构；原项目无获批SKU映射，覆盖额未推为合规产品销售额。"
+    },
+    {
+      "owner": "MI06",
+      "locator": "/claims/M01 及 /metric_scope；同源FMCG工作簿",
+      "claim_id": "C05",
+      "sha256": "85c0ae8dbf72e7ed97724dbdb7b1337f6c3c5132bdf30ef6e52d3d394490fd1c",
+      "source": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v27/run/market_state_v27.json",
+      "effect": "以美国四周跟踪零售为分母，分别重新计算四州品牌、品类和同期对照，并避免重复计算同源底表。"
+    },
+    {
+      "owner": "MI07",
+      "locator": "/readers/MI08/event_review、effect；/claims/N12",
+      "claim_id": "C02",
+      "sha256": "6ce6ff3b5965228e896a2ae626f7da630a91c2927a730c2676436fba6bee8803",
+      "source": "16_MI07_渠道与商业生态/4_本轮研究/channel_state.json",
+      "effect": "重核四州生效条件。原两组品牌相对差额不能测量人员换购。路州原研究按有效条码和人均尼古丁量分别核读。"
+    },
+    {
+      "owner": "MI02",
+      "locator": "/claims/N04、N06",
+      "claim_id": "C09",
+      "sha256": "2597bceb4822297581ea064034d3a93451a23cd12fc9ee99516f77797666c1c8",
+      "source": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/discovery_v35/run/need_state_v35.json",
+      "effect": "配套失败、疾病安全和停用等原始需求是基线，要进入政策需求需另有政策改变了原满足方式的证据。"
+    },
+    {
+      "owner": "MI01",
+      "locator": "/claims/B07",
+      "claim_id": "C09",
+      "sha256": "21c4a46266448d5f481235a6e184572b35c9c35f4da4a5a455da1a559fd9bc64",
+      "source": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/behavior_v22/run/mi01_state_v22.json",
+      "effect": "设备实际换用、计划和持有状态分开。社媒候选不代表全州人群迁移。"
+    },
+    {
+      "owner": "MI03",
+      "locator": "/claims/C07 及 /reviewed_behaviour_evidence/T07",
+      "claim_id": "C09",
+      "sha256": "8c7ab5cab253a30ba6f5789ed54447b71ee439a8f81f27dc5e121905deea2c33",
+      "source": "12_MI03_价值权衡与选择/4_跨对话发布/价值权衡_R2/MI03_价值权衡_20261204/final/value_state.json",
+      "effect": "本地缺货改线上、转品牌和批量买入各为个案。原评没有政策连接时不赋予政策原因。"
+    },
+    {
+      "owner": "BASE",
+      "locator": "行业快照；共用口径与术语",
+      "claim_id": "C01",
+      "sha256": "63f7ea77365e38babf91345946a3300a25117b2f115f71a2119436808cccc499",
+      "source": "00_总体架构/共享参考/美国电子烟行业基础情况.html",
+      "effect": "沿用平台、产品和统计范围的术语，法定状态另回到官方。",
+      "document_id": "BASE"
+    },
+    {
+      "owner": "SX",
+      "locator": "政策与监管环境；跨领域综合",
+      "claim_id": "C02",
+      "sha256": "8661b0d307ff34fa3247cf6afbc51bbf49bf4e259835b6062b5e5c749a32cba5",
+      "source": "00_总体架构/共享参考/美国电子烟行业综合报告.html",
+      "effect": "把历史名录—渠道解释作为待核问题。",
+      "document_id": "SX"
+    },
+    {
+      "owner": "MI02",
+      "locator": "需求价值研究卡；潜在需求发现",
+      "claim_id": "C09",
+      "sha256": "dfcfd59bbb8fc0d0010ba4f3a6d2ae120d76f41c350018459b92a38c9d1bcf5f",
+      "source": "17_MI08_法规政策/4_本轮研究/inputs/MI02_v4.1_完整需求研究报告.html",
+      "effect": "v4.1候选报告的持续启动、停用、售后等需求按原任务保留。未见可连接的州/法规事件时不升级为政策新增需求。",
+      "document_id": "MI02-4.1"
+    }
+  ],
+  "deep_figures": {
+    "C05": [
+      "G18",
+      "G08"
+    ],
+    "C04": [
+      "G06"
+    ],
+    "C06": [
+      "G10"
+    ],
+    "C03": [
+      "G04"
+    ],
+    "C01": [
+      "G19"
+    ],
+    "C07": [
+      "G11"
+    ],
+    "C09": [
+      "G14"
+    ]
+  },
+  "extras": {
+    "X01": "全国州别索引",
+    "X02": "联邦与供应链",
+    "X03": "执行与日历",
+    "X04": "近期政策变化",
+    "X05": "法规与业务环节",
+    "X06": "逐法索引",
+    "X07": "产品结构与暴露",
+    "X08": "联邦立法与前瞻",
+    "X09": "政策与实际需求",
+    "X10": "研究附录 · 范围与证据"
+  },
+  "full_order": [
+    "C01",
+    "C02",
+    "C10",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C08",
+    "C07",
+    "C09",
+    "C12",
+    "C11"
+  ],
+  "full": "MI08_美国电子烟政策与市场_全维报告.html",
+  "deep": "MI08_美国电子烟政策与市场_深度报告.html",
+  "xlsx": "MI08_美国电子烟政策与市场_证据底表.xlsx"
+}

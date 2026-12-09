@@ -1,0 +1,17 @@
+{
+  "status": "pending_A1_review",
+  "base_vocab_version": "2.1.0",
+  "candidates": {
+    "compatible_with": {
+      "name": "有文献依据的配套/兼容关系",
+      "def": "限定型号版本的配套；不推出跨版本可用",
+      "status": "NEW_A1_REVIEW"
+    },
+    "retains": {
+      "name": "定位/保持",
+      "def": "来源明确描述的保持或定位；不推导实际强度",
+      "status": "NEW_A1_REVIEW"
+    }
+  },
+  "note": "未批准词条不写入正式受控库"
+}

@@ -1,0 +1,12 @@
+test_01_reuse (__main__.Snapshot.test_01_reuse) ... ok
+test_02_not_approved (__main__.Snapshot.test_02_not_approved) ... ok
+test_03_expired (__main__.Snapshot.test_03_expired) ... ok
+test_04_scope (__main__.Snapshot.test_04_scope) ... ok
+test_05_version (__main__.Snapshot.test_05_version) ... ok
+test_06_tamper (__main__.Snapshot.test_06_tamper) ... ok
+test_07_missing_date (__main__.Snapshot.test_07_missing_date) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK

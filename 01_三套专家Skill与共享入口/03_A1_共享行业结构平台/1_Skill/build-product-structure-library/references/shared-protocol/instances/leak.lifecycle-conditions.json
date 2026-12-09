@@ -1,0 +1,274 @@
+{
+ "schema_version": "1.0",
+ "dictionary_version": "1.1.0",
+ "as_of": "2026-10-31",
+ "owner": "orchestrator（A1提供状态码，A2提供工况口径，失效库提供生命周期覆盖，机理库提供变量绑定）",
+ "purpose": "七方共用的产品状态与工况代码。A2 CTQ卡的测试条件、失效库覆盖矩阵、A1平台状态、机理库场景×机理矩阵都引用同一代码，不各自命名。",
+ "states": [
+  {
+   "id": "PS-FACTORY",
+   "name": "工厂灌装封装",
+   "aliases": {
+    "failure": [
+     "灌装/封装"
+    ],
+    "a2_stage": [
+     "—（制造内部质量）"
+    ],
+    "a1": "PS-FACTORY"
+   }
+  },
+  {
+   "id": "PS-TRANSIT",
+   "name": "运输与商家储存",
+   "aliases": {
+    "failure": [
+     "出厂未启用",
+     "运输",
+     "商家存储"
+    ],
+    "a2_stage": [
+     "选择获取"
+    ],
+    "a1": "PS-TRANSIT"
+   },
+   "note": "失效库把出厂未启用、运输、商家存储分三格；这里合为一个状态，用工况区分"
+  },
+  {
+   "id": "PS-SEALED-USER",
+   "name": "购买后未启用",
+   "aliases": {
+    "failure": [
+     "购买后未启用存储"
+    ],
+    "a2_stage": [
+     "携带储存"
+    ],
+    "a1": "PS-SEALED-USER"
+   }
+  },
+  {
+   "id": "PS-ACTIVATED",
+   "name": "首次启用",
+   "aliases": {
+    "failure": [
+     "首次启用"
+    ],
+    "a2_stage": [
+     "首次准备"
+    ],
+    "a1": "PS-ACTIVATED"
+   }
+  },
+  {
+   "id": "PS-IN-USE",
+   "name": "使用中",
+   "aliases": {
+    "failure": [
+     "正常/连续使用"
+    ],
+    "a2_stage": [
+     "使用",
+     "状态判断",
+     "补液/补能"
+    ],
+    "a1": "PS-IN-USE"
+   }
+  },
+  {
+   "id": "PS-IDLE",
+   "name": "使用后闲置/携带",
+   "aliases": {
+    "failure": [
+     "使用后存放"
+    ],
+    "a2_stage": [
+     "携带储存"
+    ],
+    "a1": "PS-IDLE"
+   }
+  },
+  {
+   "id": "PS-EOL",
+   "name": "寿命末期/处置",
+   "aliases": {
+    "failure": [
+     "寿命末期/处置"
+    ],
+    "a2_stage": [
+     "寿命与停用"
+    ],
+    "a1": "PS-EOL"
+   }
+  }
+ ],
+ "conditions": [
+  {
+   "id": "C-STATIC-ORIENT",
+   "name": "静置最不利姿态",
+   "variables": [
+    "V-L-ORIENT",
+    "V-D-HYDRO"
+   ],
+   "typical": "最不利方向≥6 h（GB 41700 6.1.2）；倒置竖直再水平各≥6 h，20±5 °C（AFNOR XP D90-300-1，据CORESTA摘要转述）",
+   "source_ids": [
+    "STD-GB41700",
+    "STD-AFNOR-D90300",
+    "LIT-PMI2016"
+   ]
+  },
+  {
+   "id": "C-LOWP",
+   "name": "低外压（航空/高原）",
+   "variables": [
+    "V-L-PAMB",
+    "V-D-HEADSPACE-DP",
+    "V-C-HEADSPACE-V"
+   ],
+   "typical": "PMI动态法降至800 mbar绝压；包装运输参照ASTM D6653：4877 m当量保持60 min，试前5.6±2 °C调节≥24 h（定性试验）",
+   "source_ids": [
+    "LIT-PMI2016",
+    "STD-ASTM-D6653"
+   ]
+  },
+  {
+   "id": "C-HEAT",
+   "name": "高温/温升",
+   "variables": [
+    "V-L-TEMP",
+    "V-MP-BETA",
+    "V-D-HEADSPACE-DP"
+   ],
+   "typical": "PMI动态法22 °C与42 °C；车内高温为用户报告情境，项目值待定",
+   "source_ids": [
+    "LIT-PMI2016",
+    "VOC-R1"
+   ]
+  },
+  {
+   "id": "C-TCYCLE",
+   "name": "温度/压力循环",
+   "variables": [
+    "V-L-CYCLES",
+    "V-L-TEMP",
+    "V-L-PAMB"
+   ],
+   "typical": "无标准值；项目定义",
+   "source_ids": []
+  },
+  {
+   "id": "C-AGITATE",
+   "name": "振动/摇动",
+   "variables": [
+    "V-D-INERTIA"
+   ],
+   "typical": "PMI动态法0→250 rpm→0摇动",
+   "source_ids": [
+    "LIT-PMI2016"
+   ]
+  },
+  {
+   "id": "C-DROP",
+   "name": "跌落/冲击",
+   "variables": [
+    "V-D-INERTIA",
+    "V-H-SEAL-CP"
+   ],
+   "typical": "GB 41700列有跌落项目（本轮未核读条款细节）",
+   "source_ids": [
+    "STD-GB41700"
+   ]
+  },
+  {
+   "id": "C-PUFF",
+   "name": "规定抽吸",
+   "variables": [
+    "V-D-SUCTION",
+    "V-T-PULSE"
+   ],
+   "typical": "GB 41700附录D标准抽吸条件（参数本轮未核读）",
+   "source_ids": [
+    "STD-GB41700"
+   ]
+  },
+  {
+   "id": "C-PUFF-IDLE",
+   "name": "抽吸后静置",
+   "variables": [
+    "V-S-AIRWAY-LIQ",
+    "V-S-WICK-SAT"
+   ],
+   "typical": "项目定义",
+   "source_ids": []
+  },
+  {
+   "id": "C-AGE",
+   "name": "浸液老化",
+   "variables": [
+    "V-L-AGE",
+    "V-MP-SWELL",
+    "V-MP-CSET"
+   ],
+   "typical": "项目定义（覆盖货架期）",
+   "source_ids": []
+  },
+  {
+   "id": "C-POCKET",
+   "name": "体温贴身携带",
+   "variables": [
+    "V-L-TEMP",
+    "V-L-ORIENT"
+   ],
+   "typical": "用户报告情境；项目值待定",
+   "source_ids": [
+    "VOC-R1"
+   ]
+  },
+  {
+   "id": "C-COLD",
+   "name": "低温暴露",
+   "variables": [
+    "V-L-TEMP",
+    "V-MP-BETA",
+    "V-MP-MU",
+    "V-D-HEADSPACE-DP",
+    "V-C-HEADSPACE-V",
+    "V-H-SEAL-CP",
+    "V-H-WICK-PC"
+   ],
+   "typical": "寒冷地区室外−10~−30 °C，数小时；项目值待定",
+   "source_ids": [],
+   "added_by": "causality r16"
+  },
+  {
+   "id": "C-WARMUP",
+   "name": "低温→室内回温瞬变",
+   "variables": [
+    "V-L-TEMP",
+    "V-D-HEADSPACE-DP",
+    "V-T-EQUAL-TAU",
+    "V-C-DISPLACE",
+    "V-MP-GAMMA",
+    "V-MP-MU"
+   ],
+   "typical": "进入室内（约20–25 °C）后10–60 min；回温速率待测",
+   "source_ids": [],
+   "added_by": "causality r16"
+  },
+  {
+   "id": "C-HUMID",
+   "name": "室内湿空气（露点高于器件表面温度）",
+   "variables": [
+    "V-L-TEMP"
+   ],
+   "typical": "室内RH 30–60%，露点约3–15 °C；需新增环境湿度变量（已提议V-L-RH）",
+   "source_ids": [],
+   "added_by": "causality r16"
+  }
+ ],
+ "rules": [
+  "CTQ卡的test_conditions写成 state_id × condition_id 组合，并给出参数取值来源（标准/文献/项目）；无来源写null。",
+  "失效库的覆盖矩阵lifecycle改用state_id，原中文名作别名保留。",
+  "新增工况先在本字典登记并绑定共享变量。"
+ ]
+}

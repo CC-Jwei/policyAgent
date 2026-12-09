@@ -1,0 +1,323 @@
+﻿country,dimension,name,atomic_id,case_id,locator,requirement,boundary,status,urls
+FR,D01,市场准入与产品身份,FR01-017,FR01,L3513-10,预期上市至少六个月前通知ANSES。,重大变更及字段见R3513-6；不是批准。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D01,市场准入与产品身份,FR01-018,FR01,L3513-11,年度提交上年各品牌、各类型的销售数据及市场研究摘要；TPD Art20(7)另列偏好及销售方式。,年度报告不等同公开POS。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D01,市场准入与产品身份,FR01-019,FR01,L3513-12（废止）,旧收费条款已于2020年废止。,不能沿用历史服务页面295欧元作为现行法定费用；如有新收费须查另立依据。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D01,市场准入与产品身份,FR05-001,FR05,R3513-6,提供申报主体及责任联系信息。,身份和产品配置需一致。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D01,市场准入与产品身份,FR05-002,FR05,R3513-6,提供成分及排放定量清单。,申报不是检测认证。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D01,市场准入与产品身份,FR05-003,FR05,R3513-6,提交成分、排放及受热吸入毒理数据。,无数据不等于无风险。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D01,市场准入与产品身份,FR05-004,FR05,R3513-6,提交正常及可预见使用的尼古丁摄入剂量信息。,需真实测试。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D01,市场准入与产品身份,FR05-005,FR05,R3513-6,描述组件和相关结构。,型号和SKU不可直接合并。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D01,市场准入与产品身份,FR05-006,FR05,R3513-6,描述生产流程及符合要求的声明。,不替代安全验证。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D01,市场准入与产品身份,FR05-007,FR05,R3513-6,确认对产品质量与安全负责。,依法核对责任主体。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D01,市场准入与产品身份,FR05-008,FR05,2016-08-22命令 Art 11–15,使用通知系统向ANSES提交，重大改变需更新，并核验附件语言要求。,本轮条文定位为官方法规检索入口；完整字段未下载。,现行,https://www.legifrance.gouv.fr/search/all?query=arr%C3%AAt%C3%A9%20du%2022%20ao%C3%BBt%202016%20produits%20du%20vapotage; https://www.anses.fr/fr/article/produits-du-vapotage; https://eur-lex.europa.eu/eli/dec_impl/2015/2183/oj
+FR,D01,市场准入与产品身份,FR01-001,FR01,L3513-1,定义覆盖可产生含或不含尼古丁蒸气的装置及烟弹、储液容器等，以及补充液。,按法定对象，不按市场名称。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D01,市场准入与产品身份,FR01-002,FR01,L3513-2,法律定义排除属于药品或医疗器械的产品。,普通电子烟不能自称医疗产品。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D01,市场准入与产品身份,EU01-001,EU01,"Art 2(16),20(1)",电子烟定义以可消费含尼古丁蒸气为核心；特定授权药品及医疗器械走对应制度。,不能由TPD直接推定零尼古丁免监管；核对国内转化。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D01,市场准入与产品身份,EU01-002,EU01,Art 20(2),上市前六个月电子通知主管机关；重大修改重新通知。,通知不等于上市批准，也不代表其他要求满足。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D01,市场准入与产品身份,EU01-003,EU01,Art 20(2)(a),提供责任主体名称、联系方式等识别信息。,欧盟境内责任信息按通知格式。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D01,市场准入与产品身份,EU01-004,EU01,Art 20(2)(b),按品牌及类型列明成分及排放量。,申报信息不等于独立检测证实。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D01,市场准入与产品身份,EU01-005,EU01,Art 20(2)(c),提交成分与排放毒理资料，涵盖受热及吸入情况。,未提供数据不等于无风险。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D01,市场准入与产品身份,EU01-006,EU01,Art 20(2)(d),正常或可合理预见条件下尼古丁摄入及剂量资料。,需区分浓度和实际递送剂量。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D01,市场准入与产品身份,EU01-007,EU01,Art 20(2)(e)-(g),组件、生产过程、责任声明及质量安全资料。,数据完整性与产品实体一致性独立核验。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D01,市场准入与产品身份,EU01-019,EU01,Art 20(7),年度销售、消费群体与偏好、销售方式及市场研究摘要。,报告数据公开性不同于零售全量。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D01,市场准入与产品身份,EU01-020,EU01,Art 20(8),公开通知资料时兼顾商业秘密；监测市场演变。,目录不代表实时在售。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D01,市场准入与产品身份,EU02-001,EU02,决定及附件,使用统一电子提交格式，保持产品标识、提交主体和资料可追溯。,不等于销售许可。,现行,https://eur-lex.europa.eu/eli/dec_impl/2015/2183/oj
+FR,D01,市场准入与产品身份,EU02-002,EU02,附件,提交产品、成分、排放、毒理及组件等结构化信息。,字段全量及版本未在本轮下载。,现行,https://eur-lex.europa.eu/eli/dec_impl/2015/2183/oj; https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D02,产品形态、容量与法律分类,FR01-001,FR01,L3513-1,定义覆盖可产生含或不含尼古丁蒸气的装置及烟弹、储液容器等，以及补充液。,按法定对象，不按市场名称。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D02,产品形态、容量与法律分类,FR01-006,FR01,L3513-5-1,禁止法定一次性整机。,是否可充电不改变该定义；烟弹例外仅限此禁止项。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208; https://www.legifrance.gouv.fr/eli/loi/2025/2/24/TSSX2330943L/jo/texte
+FR,D02,产品形态、容量与法律分类,FR01-023,FR01,L3513-15,按法及技术命令核验储液容积与浓度。,2ml/10ml/20mg/ml具体适用见FR03；不对组合作概括许可。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208; https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/
+FR,D02,产品形态、容量与法律分类,FR02-001,FR02,Art 1/L3513-5-1,禁止为销售、分发或免费提供而持有，以及出售、销售、分发或免费提供预填充且不可再次补液的法定雾化整机。,不能按商品名称或是否充电判断，须按实际结构和行为核验。,2025-02-26生效,https://www.legifrance.gouv.fr/eli/loi/2025/2/24/TSSX2330943L/jo/texte; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D02,产品形态、容量与法律分类,FR02-002,FR02,同条,以L3513-1定义确定对象。,烟弹本身排除在这项禁止之外，不豁免其他规则。,2025-02-26生效,https://www.legifrance.gouv.fr/eli/loi/2025/2/24/TSSX2330943L/jo/texte; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D02,产品形态、容量与法律分类,FR02-003,FR02,"Art 1 / L3513-7,15,19",调整技术条款与实施授权。,必须结合现行合并文本。,2025-02-26生效,https://www.legifrance.gouv.fr/eli/loi/2025/2/24/TSSX2330943L/jo/texte; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D02,产品形态、容量与法律分类,FR02-004,FR02,DGCCRF问答,核对法国国内投放、生产与交易的法律适用范围。,主管指南与刑罚条文同时核查；不据此给出规避建议或跨境销售许可。,2025-02-26生效,https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques; https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/
+FR,D02,产品形态、容量与法律分类,FR03-001,FR03,Art 1,尼古丁浓度不超过20mg/ml。,非安全阈值。,现行；与CSP及TPD并读,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/
+FR,D02,产品形态、容量与法律分类,FR03-002,FR03,Art 3,补充液容器最大10ml。,不是全部装置累计容量的一般豁免。,现行；与CSP及TPD并读,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/
+FR,D02,产品形态、容量与法律分类,FR03-003,FR03,Art 3,最大2ml要求按该条及TPD适用对象核验。,开放式储液容器及组合须逐条核对；不认定具体SKU合法。,现行；与CSP及TPD并读,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/; https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D02,产品形态、容量与法律分类,EU01-001,EU01,"Art 2(16),20(1)",电子烟定义以可消费含尼古丁蒸气为核心；特定授权药品及医疗器械走对应制度。,不能由TPD直接推定零尼古丁免监管；核对国内转化。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D02,产品形态、容量与法律分类,EU01-008,EU01,Art 20(3)(a),含尼古丁液体的补充液容器最大10ml；一次性产品及一次性烟弹或储液容器最大2ml。具体法定对象按原文。,国内法文字及具体结构须单独核验；不认定特定组合合法。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D02,产品形态、容量与法律分类,EU01-009,EU01,Art 20(3)(b),尼古丁浓度不得超过20mg/ml。,非健康安全阈值。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D02,产品形态、容量与法律分类,EU05-001,EU05,"Art 11(1),96",适用时终端用户应能够容易拆卸与更换便携电池。,法定例外须逐项证明；可充电并不等于满足拆换。,已生效；第11条未来适用,https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng/; https://eur-lex.europa.eu/eli/C/2025/214/oj/eng
+FR,D03,成分、风味与尼古丁限制,FR01-008,FR01,L3513-7,使用高纯度成分，杂质仅允许技术不可避免的痕量。,不等于已证明吸入安全。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D03,成分、风味与尼古丁限制,FR01-009,FR01,L3513-7,禁止制造健康益处印象的维生素或其他添加剂。,依当前条文及相应实施规则。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D03,成分、风味与尼古丁限制,FR01-010,FR01,L3513-7,禁止与能量、活力关联的咖啡因、牛磺酸等添加剂。,不以标签替代成分审查。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D03,成分、风味与尼古丁限制,FR01-011,FR01,L3513-7,禁止产生排放着色效果的添加剂。,法定成分类别。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D03,成分、风味与尼古丁限制,FR01-012,FR01,L3513-7,禁止促进吸入或尼古丁吸收的相关添加剂。,具体物质按法律和科学证据核验。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D03,成分、风味与尼古丁限制,FR01-013,FR01,L3513-7,禁止具有致癌、致突变、生殖毒性属性的相关添加剂。,另核CLP危害分类。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D03,成分、风味与尼古丁限制,FR01-014,FR01,L3513-8,除尼古丁外，受热或未受热成分不应造成健康风险。,需毒理及实际排放证据。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D03,成分、风味与尼古丁限制,FR01-015,FR01,L3513-8,正常使用条件下递送剂量保持一致。,不得理解为优化尼古丁摄入。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D03,成分、风味与尼古丁限制,FR03-001,FR03,Art 1,尼古丁浓度不超过20mg/ml。,非安全阈值。,现行；与CSP及TPD并读,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/
+FR,D03,成分、风味与尼古丁限制,FR01-028,FR01,L3513-3,成分定义包括添加剂及产品中其他物质或元素。,与特定禁止类别并读。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D03,成分、风味与尼古丁限制,EU01-009,EU01,Art 20(3)(b),尼古丁浓度不得超过20mg/ml。,非健康安全阈值。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D03,成分、风味与尼古丁限制,EU01-010,EU01,"Art 20(3)(c),Art 7(6)",不得使用指令指明的特定添加剂类别。,国内负面清单另行核查。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D03,成分、风味与尼古丁限制,EU01-011,EU01,Art 20(3)(d),使用高纯度成分；仅可存在技术不可避免的痕量杂质。,不代表许可某具体化学品。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D03,成分、风味与尼古丁限制,EU01-012,EU01,Art 20(3)(e),除尼古丁外，成分在受热或未受热状态均不得造成健康风险。,须有毒理资料，非自动推定。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D03,成分、风味与尼古丁限制,EU04-001,EU04,CLP Art 4,上市前按危害分类、标记及包装义务核验。,零尼古丁不等于无危险分类。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2008/1272/oj
+FR,D03,成分、风味与尼古丁限制,EU06-002,EU06,ST16743/26,倡议尼古丁上限、广泛风味限制、标准化、包装、广告及远程销售规则。,不能当作正式立法提案或已生效禁令；法国参与。,公开咨询及倡议；未核实正式新法,https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf
+FR,D04,产品安全、排放、检测及上市后监督,FR01-014,FR01,L3513-8,除尼古丁外，受热或未受热成分不应造成健康风险。,需毒理及实际排放证据。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D04,产品安全、排放、检测及上市后监督,FR01-015,FR01,L3513-8,正常使用条件下递送剂量保持一致。,不得理解为优化尼古丁摄入。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D04,产品安全、排放、检测及上市后监督,FR01-016,FR01,L3513-9,防儿童开启、防篡改、破裂和泄漏，并满足安全补液。,具体设备需要检验。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208; https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016D0586
+FR,D04,产品安全、排放、检测及上市后监督,FR01-020,FR01,L3513-13,建立疑似不良反应收集系统。,保留真实结果。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D04,产品安全、排放、检测及上市后监督,FR01-021,FR01,L3513-13,怀疑不合规或不安全时立即纠正、撤出或召回；向ANSES报告风险及结果。,不以通知记录替代处置。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D04,产品安全、排放、检测及上市后监督,FR01-022,FR01,L3513-14,ANSES发现或有合理理由认为产品可能有严重健康风险时，立即通知卫生部并建议适当临时措施。,需区分个案与一般法。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D04,产品安全、排放、检测及上市后监督,FR01-027,FR01,L3513-19,授权规定相关执行办法。,授权不等于后续细则已成法。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208; https://www.legifrance.gouv.fr/eli/loi/2025/2/24/TSSX2330943L/jo/texte
+FR,D04,产品安全、排放、检测及上市后监督,FR03-004,FR03,Art 2,满足防儿童、防篡改、破裂及泄漏安全要求。,核对欧盟补液决定与检测。,现行；与CSP及TPD并读,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/; https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016D0586
+FR,D04,产品安全、排放、检测及上市后监督,FR03-007,FR03,Art 5,法条规定尼古丁含量及排放测量的可重复性和不确定度要求，并规定排放一致性的检验标准。,仅作为安全及法规检验依据；不构成产品递送优化方法。,现行；与CSP及TPD并读,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/
+FR,D04,产品安全、排放、检测及上市后监督,FR03-008,FR03,Art 6,验证标签准确性的方法须满足准确、重复、线性和特异性要求。,需实际检测证据。,现行；与CSP及TPD并读,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/
+FR,D04,产品安全、排放、检测及上市后监督,FR05-003,FR05,R3513-6,提交成分、排放及受热吸入毒理数据。,无数据不等于无风险。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D04,产品安全、排放、检测及上市后监督,FR05-004,FR05,R3513-6,提交正常及可预见使用的尼古丁摄入剂量信息。,需真实测试。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D04,产品安全、排放、检测及上市后监督,FR05-005,FR05,R3513-6,描述组件和相关结构。,型号和SKU不可直接合并。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D04,产品安全、排放、检测及上市后监督,FR05-006,FR05,R3513-6,描述生产流程及符合要求的声明。,不替代安全验证。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D04,产品安全、排放、检测及上市后监督,FR05-007,FR05,R3513-6,确认对产品质量与安全负责。,依法核对责任主体。,现行,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042389708/2026-08-11
+FR,D04,产品安全、排放、检测及上市后监督,EU01-005,EU01,Art 20(2)(c),提交成分与排放毒理资料，涵盖受热及吸入情况。,未提供数据不等于无风险。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D04,产品安全、排放、检测及上市后监督,EU01-006,EU01,Art 20(2)(d),正常或可合理预见条件下尼古丁摄入及剂量资料。,需区分浓度和实际递送剂量。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D04,产品安全、排放、检测及上市后监督,EU01-007,EU01,Art 20(2)(e)-(g),组件、生产过程、责任声明及质量安全资料。,数据完整性与产品实体一致性独立核验。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D04,产品安全、排放、检测及上市后监督,EU01-012,EU01,Art 20(3)(e),除尼古丁外，成分在受热或未受热状态均不得造成健康风险。,须有毒理资料，非自动推定。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D04,产品安全、排放、检测及上市后监督,EU01-013,EU01,Art 20(3)(f),正常使用条件下尼古丁递送保持一致。,非追求更强递送的优化要求。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D04,产品安全、排放、检测及上市后监督,EU01-014,EU01,Art 20(3)(g),防儿童开启、防篡改、破裂及泄漏，并保障补液安全。,补液实施决定另见EU03。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010; https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016D0586
+FR,D04,产品安全、排放、检测及上市后监督,EU01-015,EU01,Art 20(4)(a),含使用储存、禁忌、风险群体、潜在不良反应、成瘾毒性与联系方式。,语言按国内规定。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D04,产品安全、排放、检测及上市后监督,EU01-021,EU01,Art 20(9),收集疑似不良反应，必要时立即纠正、撤出或召回并报告。,实际事件必须留痕。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D04,产品安全、排放、检测及上市后监督,EU01-022,EU01,Art 20(11),有合理严重风险依据时可采取临时措施并通知欧委会。,不是无条件全国禁售授权。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D04,产品安全、排放、检测及上市后监督,EU03-001,EU03,Art 2,补液机制须符合规定的防泄漏安全条件。,不提供以结构规避容量限制的方案；具体符合性需独立测试。,现行,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016D0586
+FR,D04,产品安全、排放、检测及上市后监督,EU03-002,EU03,Art 3,随产品提供安全补液说明及规定的信息。,核对国内语言及说明书义务。,现行,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016D0586
+FR,D04,产品安全、排放、检测及上市后监督,EU04-003,EU04,"Art 45,Annex VIII",适用时进行毒物中心信息申报和UFI标识。,须核对危害类别、豁免及主体。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2008/1272/oj
+FR,D05,包装、外观、显示与标签,FR01-024,FR01,L3513-16,成分、尼古丁含量及每剂递送、批号、儿童警告、两面健康警示。,警示格式见FR04。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208; https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547576/
+FR,D05,包装、外观、显示与标签,FR01-025,FR01,L3513-17,提供法定使用储存、禁忌、不良反应等说明。,法国市场须核对法语。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208; https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/
+FR,D05,包装、外观、显示与标签,FR01-026,FR01,L3513-18,禁止误导健康、生活方式、食品/化妆品相似性、环保印象及促销利益等法定表达。,不是所有标识均可使用；与共通广告条款并行。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D05,包装、外观、显示与标签,FR03-005,FR03,Art 4,法语、清晰可读且字号与包装尺寸相称；全成分按重量降序标示。,详细计量和标示格式需结合完整原文。,现行；与CSP及TPD并读,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/
+FR,D05,包装、外观、显示与标签,FR03-006,FR03,Art 7,提供使用储存、禁忌、风险、不良反应及联系信息。,配合CSP L3513-17。,现行；与CSP及TPD并读,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D05,包装、外观、显示与标签,FR03-008,FR03,Art 6,验证标签准确性的方法须满足准确、重复、线性和特异性要求。,需实际检测证据。,现行；与CSP及TPD并读,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547614/
+FR,D05,包装、外观、显示与标签,FR04-001,FR04,Art 12,使用法定法语警示，内容为尼古丁高度成瘾及不建议非吸烟者使用。,中文为意译，不可用来替代法语原文。,现行,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547576/
+FR,D05,包装、外观、显示与标签,FR04-002,FR04,Art 13(I),单元包装及外包装两块最大表面各占30%。,非整个包装面积的30%。,现行,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547576/
+FR,D05,包装、外观、显示与标签,FR04-003,FR04,Art 13(II)-(III),黑色粗体Helvetica、白底、居中且方向满足法定要求。,需测量实际包装。,现行,https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032547576/
+FR,D05,包装、外观、显示与标签,EU01-015,EU01,Art 20(4)(a),含使用储存、禁忌、风险群体、潜在不良反应、成瘾毒性与联系方式。,语言按国内规定。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D05,包装、外观、显示与标签,EU01-016,EU01,Art 20(4)(b),列成分、尼古丁含量与递送、批次、儿童警告及健康警示。,警示面积与格式核对国内法规。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D05,包装、外观、显示与标签,EU04-001,EU04,CLP Art 4,上市前按危害分类、标记及包装义务核验。,零尼古丁不等于无危险分类。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2008/1272/oj
+FR,D05,包装、外观、显示与标签,EU04-002,EU04,"CLP Art 17,35",危险标签与包装要求独立于TPD健康警示；按分类和包装要求实施。,不得以TPD警示替代CLP。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2008/1272/oj
+FR,D05,包装、外观、显示与标签,EU04-003,EU04,"Art 45,Annex VIII",适用时进行毒物中心信息申报和UFI标识。,须核对危害类别、豁免及主体。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2008/1272/oj
+FR,D05,包装、外观、显示与标签,EU04-004,EU04,"2024/2865 Art 35(2a),Annex II 3.4",按新规则判断补液站是否可用及相关安全义务。,按分类而非单纯“是否雾化”；法国DGCCRF明确含尼古丁补液站限制。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2024/2865/oj; https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques
+FR,D05,包装、外观、显示与标签,EU04-005,EU04,2025/2439,部分修订条款适用日调整。,延期不适用于所有条款，需逐项核对。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2025/2439/oj; https://eur-lex.europa.eu/eli/reg/2024/2865/oj
+FR,D05,包装、外观、显示与标签,EU06-002,EU06,ST16743/26,倡议尼古丁上限、广泛风味限制、标准化、包装、广告及远程销售规则。,不能当作正式立法提案或已生效禁令；法国参与。,公开咨询及倡议；未核实正式新法,https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf
+FR,D06,消费税、税标与进口税务,FR07-001,FR07,PLF2026 Art 23,曾提出电子烟专项消费税安排。,历史拟议，并非现行税。,相关条款未保留,https://www.legifrance.gouv.fr/dossierlegislatif/JORFDOLE000052390038; https://www.senat.fr/rap/l25-312/l25-312_mono.html
+FR,D06,消费税、税标与进口税务,FR07-002,FR07,PLF2026 Art 23,同时涉及销售渠道管理。,未保留条款不能作为现行许可要求。,相关条款未保留,https://www.legifrance.gouv.fr/dossierlegislatif/JORFDOLE000052390038; https://www.senat.fr/rap/l25-312/l25-312_mono.html
+FR,D06,消费税、税标与进口税务,FR07-003,FR07,财政法2026-103,相关第23条最终未保留。,不能据此宣称没有增值税或其他一般税负。,相关条款未保留,https://www.legifrance.gouv.fr/dossierlegislatif/JORFDOLE000052390038; https://www.senat.fr/rap/l25-312/l25-312_mono.html
+FR,D06,消费税、税标与进口税务,FR08-001,FR08,I-1339 / 拟L315-2,拟纳入统一消费税法律框架。,修正案通过不等于最终法律。,未成法的修正案文本,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf; https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D06,消费税、税标与进口税务,FR08-002,FR08,"I-1339 / 拟L315-5,6",拟以ml计税且为0欧元/ml，拟2027-01-01。,不是已实施专项税；不得将拟议日期当法定节点。,未成法的修正案文本,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf; https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D06,消费税、税标与进口税务,FR08-003,FR08,"I-1339 / 拟L3513-18-2,3",拟引入零售资质与远程销售许可证。,拟议文本适用细节不作为现行渠道指引。,未成法的修正案文本,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf; https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D06,消费税、税标与进口税务,FR08-004,FR08,I-1339 III,拟从2027-07-01实施许可、检查及处罚安排。,预算一读整案后被否决，不能称已排期。,未成法的修正案文本,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf; https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D06,消费税、税标与进口税务,FR08-005,FR08,I-3643,提出0.15欧元/ml消费税；未获通过。,非成法。,尚在程序；相关修正案未构成现行法,https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/3643; https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/3643
+FR,D06,消费税、税标与进口税务,FR08-006,FR08,I-445/I-883/I-2719,相关零税率及许可方案未获通过。,不同修正案需逐案核对；预算继续。,尚在程序；相关修正案未构成现行法,https://www.senat.fr/enseance/2026-2027/155/Amdt_I-883.html; https://redir.gslb.senat.fr/enseance/2026-2027/155/Amdt_I-2719.html; https://www.senat.fr/amendements/2026-2027/155/Amdt_I-445.html; https://www.senat.fr/seances/s202611/s20261127/s20261127011.html
+FR,D06,消费税、税标与进口税务,FR08-007,FR08,I-1339 p3 拟L315-8,草案拟在税率变更时对商业持有商品适用新税率。,未成法；非现行库存税。,尚在程序；相关修正案未构成现行法,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D06,消费税、税标与进口税务,FR08-008,FR08,I-1339 p4 拟L3513-18-1,拟引入经济监管专节，按L3513-1定义；文本列特定海外地区排除。,仅历史修正案，非现行许可制度。,尚在程序；相关修正案未构成现行法,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D06,消费税、税标与进口税务,EU07-001,EU07,2025/0580 CNS,初始提案拟扩大消费税范围至新产品。,非现行统一税率。,已提出；协调阶段；未核实最终指令,https://eur-lex.europa.eu/procedure/EN/2025_580; https://taxation-customs.ec.europa.eu/news/european-commission-modernises-tobacco-taxation-directive-2025-07-16_en
+FR,D06,消费税、税标与进口税务,EU07-002,EU07,ST16837/26,12月4日文件建议确认一般立场并重新征询欧洲议会。,待确认会议决定；税收立法需完成法定程序。,已提出；协调阶段；未核实最终指令,https://data.consilium.europa.eu/doc/document/ST-16837-2026-INIT/en/pdf
+FR,D06,消费税、税标与进口税务,EU07-003,EU07,ST16837/26,需取得最新协调文本才能比较具体税率、单位和过渡。,不得把早期提案数值写成最终义务。,已提出；协调阶段；未核实最终指令,https://data.consilium.europa.eu/doc/document/ST-16837-2026-INIT/en/pdf
+FR,D07,销售渠道、交易许可及线上销售,FR01-005,FR01,L3513-5,禁止向未满18岁者销售或免费提供，核验年龄证明。,含或不含尼古丁均按共通条款。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D07,销售渠道、交易许可及线上销售,FR07-002,FR07,PLF2026 Art 23,同时涉及销售渠道管理。,未保留条款不能作为现行许可要求。,相关条款未保留,https://www.legifrance.gouv.fr/dossierlegislatif/JORFDOLE000052390038; https://www.senat.fr/rap/l25-312/l25-312_mono.html
+FR,D07,销售渠道、交易许可及线上销售,FR08-003,FR08,"I-1339 / 拟L3513-18-2,3",拟引入零售资质与远程销售许可证。,拟议文本适用细节不作为现行渠道指引。,未成法的修正案文本,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf; https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D07,销售渠道、交易许可及线上销售,FR08-004,FR08,I-1339 III,拟从2027-07-01实施许可、检查及处罚安排。,预算一读整案后被否决，不能称已排期。,未成法的修正案文本,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf; https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D07,销售渠道、交易许可及线上销售,FR08-008,FR08,I-1339 p4 拟L3513-18-1,拟引入经济监管专节，按L3513-1定义；文本列特定海外地区排除。,仅历史修正案，非现行许可制度。,尚在程序；相关修正案未构成现行法,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D07,销售渠道、交易许可及线上销售,FR08-009,FR08,I-1339 p4 拟L3513-18-2,草案区分法定烟草零售点与经行政批准的机构，提出人员、能力与培训等要求。,非现行渠道授权，具体条件拟由实施法令确定。,尚在程序；相关修正案未构成现行法,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D07,销售渠道、交易许可及线上销售,FR08-010,FR08,I-1339 p5 拟L3515-6-14,草案提出禁售、暂停或撤销相关资格等处罚路径。,并未成法，不是当前罚则。,尚在程序；相关修正案未构成现行法,https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3210P1D1N001339.pdf
+FR,D07,销售渠道、交易许可及线上销售,EU01-018,EU01,"Art 20(6),18",成员国可限制跨境远程销售；允许时遵守登记与年龄等要求。,德国与法国具体制度分别核验。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D07,销售渠道、交易许可及线上销售,EU04-004,EU04,"2024/2865 Art 35(2a),Annex II 3.4",按新规则判断补液站是否可用及相关安全义务。,按分类而非单纯“是否雾化”；法国DGCCRF明确含尼古丁补液站限制。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2024/2865/oj; https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques
+FR,D07,销售渠道、交易许可及线上销售,EU04-005,EU04,2025/2439,部分修订条款适用日调整。,延期不适用于所有条款，需逐项核对。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2025/2439/oj; https://eur-lex.europa.eu/eli/reg/2024/2865/oj
+FR,D07,销售渠道、交易许可及线上销售,EU06-002,EU06,ST16743/26,倡议尼古丁上限、广泛风味限制、标准化、包装、广告及远程销售规则。,不能当作正式立法提案或已生效禁令；法国参与。,公开咨询及倡议；未核实正式新法,https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf
+FR,D08,广告、促销、赞助及商业传播,FR01-003,FR01,L3513-4,禁止直接及间接广告宣传。,法定专业通信及符合条件的店内提示等狭义例外，不扩大至一般促销。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208; https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques
+FR,D08,广告、促销、赞助及商业传播,FR01-004,FR01,L3513-4,禁止产生直接或间接推广效果的赞助及公益资助。,按实际传播行为判断。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D08,广告、促销、赞助及商业传播,FR01-026,FR01,L3513-18,禁止误导健康、生活方式、食品/化妆品相似性、环保印象及促销利益等法定表达。,不是所有标识均可使用；与共通广告条款并行。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D08,广告、促销、赞助及商业传播,FR06-002,FR06,L3515-3(I),列举的雾化产品违法（如广告、成分、浓度、安全、标签及禁售等）适用10万欧元法定罚金。,必须核对对应项及责任主体。,现行；未成年人处罚2025-06-29起,https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/
+FR,D08,广告、促销、赞助及商业传播,EU01-017,EU01,Art 20(5),跨境影响的商业传播、广播及赞助按规定限制。,国内广告限制可能更宽。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D08,广告、促销、赞助及商业传播,EU06-002,EU06,ST16743/26,倡议尼古丁上限、广泛风味限制、标准化、包装、广告及远程销售规则。,不能当作正式立法提案或已生效禁令；法国参与。,公开咨询及倡议；未核实正式新法,https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf
+FR,D09,未成年人保护与使用场所,FR01-005,FR01,L3513-5,禁止向未满18岁者销售或免费提供，核验年龄证明。,含或不含尼古丁均按共通条款。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D09,未成年人保护与使用场所,FR01-007,FR01,L3513-6,学校及未成年人相关设施、封闭公共交通、封闭且覆盖的集体工作场所限制使用。,不能将所有室外禁烟场所自动认定为禁雾化；地方/场所另核。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D09,未成年人保护与使用场所,FR06-001,FR06,Décret 2025-582,将相关违法处罚提高至第五级违警罪。,不能将法定类别当实际判罚；不与公共场所使用处罚混同。,现行；未成年人处罚2025-06-29起,https://www.legifrance.gouv.fr/eli/decret/2025/6/27/2025-582/jo/texte; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D09,未成年人保护与使用场所,EU06-002,EU06,ST16743/26,倡议尼古丁上限、广泛风味限制、标准化、包装、广告及远程销售规则。,不能当作正式立法提案或已生效禁令；法国参与。,公开咨询及倡议；未核实正式新法,https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf
+FR,D10,电池、回收与环保责任,FR09-001,FR09,R543-172等,设备按电子废弃物体系核验生产者责任及回收。,本轮初核范围；不能推断所有雾化耗材都属于同类电子设备。,现行；限定核查,https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042962348/
+FR,D10,电池、回收与环保责任,FR09-002,FR09,与EU05交叉,单独核对欧盟电池规定。,环境回收与电池拆换不是同一法律动作。,现行；限定核查,https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng/; https://eur-lex.europa.eu/eli/C/2025/214/oj/eng
+FR,D10,电池、回收与环保责任,FR02-001,FR02,Art 1/L3513-5-1,禁止为销售、分发或免费提供而持有，以及出售、销售、分发或免费提供预填充且不可再次补液的法定雾化整机。,不能按商品名称或是否充电判断，须按实际结构和行为核验。,2025-02-26生效,https://www.legifrance.gouv.fr/eli/loi/2025/2/24/TSSX2330943L/jo/texte; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D10,电池、回收与环保责任,FR02-002,FR02,同条,以L3513-1定义确定对象。,烟弹本身排除在这项禁止之外，不豁免其他规则。,2025-02-26生效,https://www.legifrance.gouv.fr/eli/loi/2025/2/24/TSSX2330943L/jo/texte; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D10,电池、回收与环保责任,EU05-001,EU05,"Art 11(1),96",适用时终端用户应能够容易拆卸与更换便携电池。,法定例外须逐项证明；可充电并不等于满足拆换。,已生效；第11条未来适用,https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng/; https://eur-lex.europa.eu/eli/C/2025/214/oj/eng
+FR,D10,电池、回收与环保责任,EU05-002,EU05,Art 11,提供与安全拆换相关的说明及信息。,不得用缺少验证的宣传代替。,已生效；第11条未来适用,https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng/; https://eur-lex.europa.eu/eli/C/2025/214/oj/eng
+FR,D10,电池、回收与环保责任,EU05-003,EU05,Art 11(2)-(3),限定的安全或功能例外按原文适用。,普通雾化设备不得自动套用例外。,已生效；第11条未来适用,https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng/; https://eur-lex.europa.eu/eli/C/2025/214/oj/eng
+FR,D11,执法、处罚、司法及实施资源,FR02-004,FR02,DGCCRF问答,核对法国国内投放、生产与交易的法律适用范围。,主管指南与刑罚条文同时核查；不据此给出规避建议或跨境销售许可。,2025-02-26生效,https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques; https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/
+FR,D11,执法、处罚、司法及实施资源,FR02-005,FR02,L3515-3,法定列举违法涉及最高10万欧元罚金；没收、再犯等另核。,法定罚则不是实际判罚。,2025-02-26生效,https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/
+FR,D11,执法、处罚、司法及实施资源,FR06-001,FR06,Décret 2025-582,将相关违法处罚提高至第五级违警罪。,不能将法定类别当实际判罚；不与公共场所使用处罚混同。,现行；未成年人处罚2025-06-29起,https://www.legifrance.gouv.fr/eli/decret/2025/6/27/2025-582/jo/texte; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D11,执法、处罚、司法及实施资源,FR06-002,FR06,L3515-3(I),列举的雾化产品违法（如广告、成分、浓度、安全、标签及禁售等）适用10万欧元法定罚金。,必须核对对应项及责任主体。,现行；未成年人处罚2025-06-29起,https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/
+FR,D11,执法、处罚、司法及实施资源,FR06-003,FR06,L3515-3(II),可按法定条件没收相关物品。,不是所有检查都自动没收。,现行；未成年人处罚2025-06-29起,https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/
+FR,D11,执法、处罚、司法及实施资源,FR06-004,FR06,L3515-3(III),再犯法定罚金可至20万欧元并可能禁止相关销售不超过5年。,实际判决需单独证据。,现行；未成年人处罚2025-06-29起,https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/
+FR,D11,执法、处罚、司法及实施资源,FR01-020,FR01,L3513-13,建立疑似不良反应收集系统。,保留真实结果。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D11,执法、处罚、司法及实施资源,FR01-021,FR01,L3513-13,怀疑不合规或不安全时立即纠正、撤出或召回；向ANSES报告风险及结果。,不以通知记录替代处置。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D11,执法、处罚、司法及实施资源,FR01-022,FR01,L3513-14,ANSES发现或有合理理由认为产品可能有严重健康风险时，立即通知卫生部并建议适当临时措施。,需区分个案与一般法。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D11,执法、处罚、司法及实施资源,EU01-021,EU01,Art 20(9),收集疑似不良反应，必要时立即纠正、撤出或召回并报告。,实际事件必须留痕。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D11,执法、处罚、司法及实施资源,EU01-022,EU01,Art 20(11),有合理严重风险依据时可采取临时措施并通知欧委会。,不是无条件全国禁售授权。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D12,政策暴露、市场变化及公共卫生效果,FR01-018,FR01,L3513-11,年度提交上年各品牌、各类型的销售数据及市场研究摘要；TPD Art20(7)另列偏好及销售方式。,年度报告不等同公开POS。,现行；部分条款2025年修订,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D12,政策暴露、市场变化及公共卫生效果,FR02-001,FR02,Art 1/L3513-5-1,禁止为销售、分发或免费提供而持有，以及出售、销售、分发或免费提供预填充且不可再次补液的法定雾化整机。,不能按商品名称或是否充电判断，须按实际结构和行为核验。,2025-02-26生效,https://www.legifrance.gouv.fr/eli/loi/2025/2/24/TSSX2330943L/jo/texte; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032549208
+FR,D12,政策暴露、市场变化及公共卫生效果,FR02-004,FR02,DGCCRF问答,核对法国国内投放、生产与交易的法律适用范围。,主管指南与刑罚条文同时核查；不据此给出规避建议或跨境销售许可。,2025-02-26生效,https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques; https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/
+FR,D12,政策暴露、市场变化及公共卫生效果,EU01-019,EU01,Art 20(7),年度销售、消费群体与偏好、销售方式及市场研究摘要。,报告数据公开性不同于零售全量。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D12,政策暴露、市场变化及公共卫生效果,EU01-020,EU01,Art 20(8),公开通知资料时兼顾商业秘密；监测市场演变。,目录不代表实时在售。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+FR,D12,政策暴露、市场变化及公共卫生效果,EU06-001,EU06,Ares(2026)5013006,评估现有框架、征询可能的修法方向。,非现行义务。,公开咨询及倡议；未核实正式新法,https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=intcom%3AAres%282026%295013006; https://health.ec.europa.eu/tobacco/evaluation-legislative-framework-tobacco-control_en; https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-public-consultation-revision-eu-tobacco-rules-2026-05-22_fr?prefLang=de
+DE,D01,市场准入与产品身份,DE01-001,DE01,§1(1),德国将电子烟及补充液纳入相关产品，含零尼古丁产品扩展适用。,每条仍需看明确的适用范围。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D01,市场准入与产品身份,DE02-001,DE02,§24(1),按要求报告主体及欧盟责任联系。,实际身份须确认。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D01,市场准入与产品身份,DE02-002,DE02,§24(1),成分及排放定量清单。,不当作独立安全证明。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D01,市场准入与产品身份,DE02-003,DE02,§24(1),毒理、受热与吸入相关资料。,缺证不得标为安全。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D01,市场准入与产品身份,DE02-004,DE02,§24(1),尼古丁摄入剂量相关信息（按适用性）。,零尼古丁字段不假填。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D01,市场准入与产品身份,DE02-005,DE02,§24(1),组件、生产过程、质量和安全责任声明。,实际SKU及组成变化单独核验。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D01,市场准入与产品身份,DE02-006,DE02,§24(3),计划上市前至少六个月通知。,不等于审批；过渡按具体文本。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D01,市场准入与产品身份,DE02-007,DE02,§24(4),组成或组件改变影响通知事项时按规定重新通知。,不是所有名称修改均等同重大变化。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D01,市场准入与产品身份,DE02-008,DE02,§25,每年6月30日前报告上年度按品牌及类型的销售数量等。,不等于全市场公开交易数据。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D01,市场准入与产品身份,DE02-009,DE02,§25,消费群体偏好、销售方式与市场研究等按要求提供。,仅用作监管及公共卫生，不用于未成年人营销。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D01,市场准入与产品身份,EU01-001,EU01,"Art 2(16),20(1)",电子烟定义以可消费含尼古丁蒸气为核心；特定授权药品及医疗器械走对应制度。,不能由TPD直接推定零尼古丁免监管；核对国内转化。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D01,市场准入与产品身份,EU01-002,EU01,Art 20(2),上市前六个月电子通知主管机关；重大修改重新通知。,通知不等于上市批准，也不代表其他要求满足。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D01,市场准入与产品身份,EU01-003,EU01,Art 20(2)(a),提供责任主体名称、联系方式等识别信息。,欧盟境内责任信息按通知格式。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D01,市场准入与产品身份,EU01-004,EU01,Art 20(2)(b),按品牌及类型列明成分及排放量。,申报信息不等于独立检测证实。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D01,市场准入与产品身份,EU01-005,EU01,Art 20(2)(c),提交成分与排放毒理资料，涵盖受热及吸入情况。,未提供数据不等于无风险。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D01,市场准入与产品身份,EU01-006,EU01,Art 20(2)(d),正常或可合理预见条件下尼古丁摄入及剂量资料。,需区分浓度和实际递送剂量。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D01,市场准入与产品身份,EU01-007,EU01,Art 20(2)(e)-(g),组件、生产过程、责任声明及质量安全资料。,数据完整性与产品实体一致性独立核验。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D01,市场准入与产品身份,EU01-019,EU01,Art 20(7),年度销售、消费群体与偏好、销售方式及市场研究摘要。,报告数据公开性不同于零售全量。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D01,市场准入与产品身份,EU01-020,EU01,Art 20(8),公开通知资料时兼顾商业秘密；监测市场演变。,目录不代表实时在售。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D01,市场准入与产品身份,EU02-001,EU02,决定及附件,使用统一电子提交格式，保持产品标识、提交主体和资料可追溯。,不等于销售许可。,现行,https://eur-lex.europa.eu/eli/dec_impl/2015/2183/oj
+DE,D01,市场准入与产品身份,EU02-002,EU02,附件,提交产品、成分、排放、毒理及组件等结构化信息。,字段全量及版本未在本轮下载。,现行,https://eur-lex.europa.eu/eli/dec_impl/2015/2183/oj; https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D02,产品形态、容量与法律分类,DE01-001,DE01,§1(1),德国将电子烟及补充液纳入相关产品，含零尼古丁产品扩展适用。,每条仍需看明确的适用范围。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D02,产品形态、容量与法律分类,DE01-004,DE01,§14(1)1,补充液容器≤10ml。,零尼古丁的具体规定不得从此项推断。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/__14.html
+DE,D02,产品形态、容量与法律分类,DE01-005,DE01,§14(1)2,法条明确2ml适用对象。,文字与TPD储液容器范围需并读，不据此推定开放式或组合合规。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/__14.html; https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D02,产品形态、容量与法律分类,DE01-006,DE01,§14(1)3,≤20mg/ml。,非安全阈值。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/__14.html
+DE,D02,产品形态、容量与法律分类,DE01-007,DE01,§14(2),正常使用时尼古丁递送保持一致。,须实际安全验证。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/__14.html
+DE,D02,产品形态、容量与法律分类,DE01-008,DE01,§14(3),防儿童、防篡改、防破裂与泄漏、安全补液。,不能因零尼古丁免除。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/__14.html
+DE,D02,产品形态、容量与法律分类,DE06-001,DE06,§3,按电子设备法定义确定回收对象。,烟液及不带电子器件耗材不可自动认定为设备。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D02,产品形态、容量与法律分类,DE06-002,DE06,§6等,依法核验生产者登记、标识及处理义务。,本轮限定核查，完整登记流程需另审。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D02,产品形态、容量与法律分类,DE06-003,DE06,§17(1a),在交付地点或附近免费接收废旧设备。,须并读§46特定停止经营情形。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html; https://www.gesetze-im-internet.de/elektrog_2015/__17.html; https://www.gesetze-im-internet.de/elektrog_2015/__46.html
+DE,D02,产品形态、容量与法律分类,DE06-004,DE06,§17(1a),回收不得以购买新设备为条件。,不等于全国产品禁售。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D02,产品形态、容量与法律分类,DE06-005,DE06,§17(2),远程销售亦需按法定要求落实回收。,具体安排须按条文及实际销售方式。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D02,产品形态、容量与法律分类,DE06-006,DE06,"§18a,§46(2)",落实回收点标识与信息要求。,须核查实际回收设施。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D02,产品形态、容量与法律分类,DE06-007,DE06,§46(1),在2026-06-30前设置回收点；条文另列此后不再提供相关设备情形。,不从例外推导规避或变更经营建议。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html; https://www.gesetze-im-internet.de/elektrog_2015/__46.html
+DE,D02,产品形态、容量与法律分类,EU01-001,EU01,"Art 2(16),20(1)",电子烟定义以可消费含尼古丁蒸气为核心；特定授权药品及医疗器械走对应制度。,不能由TPD直接推定零尼古丁免监管；核对国内转化。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D02,产品形态、容量与法律分类,EU01-008,EU01,Art 20(3)(a),含尼古丁液体的补充液容器最大10ml；一次性产品及一次性烟弹或储液容器最大2ml。具体法定对象按原文。,国内法文字及具体结构须单独核验；不认定特定组合合法。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D02,产品形态、容量与法律分类,EU01-009,EU01,Art 20(3)(b),尼古丁浓度不得超过20mg/ml。,非健康安全阈值。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D02,产品形态、容量与法律分类,EU05-001,EU05,"Art 11(1),96",适用时终端用户应能够容易拆卸与更换便携电池。,法定例外须逐项证明；可充电并不等于满足拆换。,已生效；第11条未来适用,https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng/; https://eur-lex.europa.eu/eli/C/2025/214/oj/eng
+DE,D03,成分、风味与尼古丁限制,DE01-002,DE01,§13(1),使用高纯度成分及满足受热/未受热健康安全要求。,零尼古丁不自动免除。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D03,成分、风味与尼古丁限制,DE01-003,DE01,§13(2),允许通过条例具体规定成分限制。,草案与正式条例分开。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D03,成分、风味与尼古丁限制,DE01-006,DE01,§14(1)3,≤20mg/ml。,非安全阈值。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/__14.html
+DE,D03,成分、风味与尼古丁限制,DE02-014,DE02,§28 + Anlage 2,禁用具有健康益处印象的维生素等特定类别。,附件2全清单以现行德文为准。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html; https://www.gesetze-im-internet.de/tabakerzv/anlage_2.html
+DE,D03,成分、风味与尼古丁限制,DE02-015,DE02,§28 + Anlage 2,禁用咖啡因、牛磺酸等特定成分。,不提供配方替代建议。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html; https://www.gesetze-im-internet.de/tabakerzv/anlage_2.html
+DE,D03,成分、风味与尼古丁限制,DE02-016,DE02,§28 + Anlage 2,禁用特定致癌、致突变、生殖毒性类别等。,并行CLP。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html; https://www.gesetze-im-internet.de/tabakerzv/anlage_2.html
+DE,D03,成分、风味与尼古丁限制,DE02-017,DE02,§28 + Anlage 2,"附件列明双乙酰、2,3-戊二酮、香豆素等特定物质。",举例非完整清单；不能据未列物质推断允许。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html; https://www.gesetze-im-internet.de/tabakerzv/anlage_2.html
+DE,D03,成分、风味与尼古丁限制,DE03-001,DE03,2026-01-23草案,早期修订方案提出禁用若干添加剂（既有档案记13种）。,非现行禁用清单，完整草案需核。,拟议；未核实最终成法,https://www.bundestag.de/presse/hib/kurzmeldungen-1233736; https://www.bohillebrand.de/das-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat-bmleh-rueckt-vom-geplanten-verbot-sogenannter-cooling-agents-in-e-zigaretten-ab/; https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0022408
+DE,D03,成分、风味与尼古丁限制,DE03-002,DE03,BfR 054/2026,提出风险管理参考限量建议，吸入数据缺乏。,科学意见不是法定允许浓度；不得据此指导配方。,拟议；未核实最终成法,https://www.bfr.bund.de/stellungnahme/hoechstmengenvorschlaege-fuer-den-einsatz-von-kuehlstoffen-in-e-zigaretten/
+DE,D03,成分、风味与尼古丁限制,DE03-003,DE03,BfR 052/2026,指出研究不足和可能健康风险，外推存在限制。,风险不确定性不能解释为安全。,拟议；未核实最终成法,https://www.bfr.bund.de/stellungnahme/kuehlstoffe-in-e-zigaretten-sind-schlecht-erforscht-gesundheitsschaeden-moeglich/
+DE,D03,成分、风味与尼古丁限制,DE03-004,DE03,2026-10-05后续披露,相关资料称拟从部分全面禁止转向限量路径。,二手披露及质询；未取得正式修订原文。,拟议；未核实最终成法,https://www.bundestag.de/presse/hib/kurzmeldungen-1233736; https://www.bohillebrand.de/das-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat-bmleh-rueckt-vom-geplanten-verbot-sogenannter-cooling-agents-in-e-zigaretten-ab/
+DE,D03,成分、风味与尼古丁限制,DE03-005,DE03,21/9095,议会质询草案调整及依据。,质询不等于政府答复或成法。,拟议；未核实最终成法,https://www.bundestag.de/presse/hib/kurzmeldungen-1233736
+DE,D03,成分、风味与尼古丁限制,EU01-009,EU01,Art 20(3)(b),尼古丁浓度不得超过20mg/ml。,非健康安全阈值。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D03,成分、风味与尼古丁限制,EU01-010,EU01,"Art 20(3)(c),Art 7(6)",不得使用指令指明的特定添加剂类别。,国内负面清单另行核查。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D03,成分、风味与尼古丁限制,EU01-011,EU01,Art 20(3)(d),使用高纯度成分；仅可存在技术不可避免的痕量杂质。,不代表许可某具体化学品。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D03,成分、风味与尼古丁限制,EU01-012,EU01,Art 20(3)(e),除尼古丁外，成分在受热或未受热状态均不得造成健康风险。,须有毒理资料，非自动推定。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D03,成分、风味与尼古丁限制,EU04-001,EU04,CLP Art 4,上市前按危害分类、标记及包装义务核验。,零尼古丁不等于无危险分类。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2008/1272/oj
+DE,D03,成分、风味与尼古丁限制,EU06-002,EU06,ST16743/26,倡议尼古丁上限、广泛风味限制、标准化、包装、广告及远程销售规则。,不能当作正式立法提案或已生效禁令；法国参与。,公开咨询及倡议；未核实正式新法,https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf
+DE,D04,产品安全、排放、检测及上市后监督,DE01-007,DE01,§14(2),正常使用时尼古丁递送保持一致。,须实际安全验证。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/__14.html
+DE,D04,产品安全、排放、检测及上市后监督,DE01-008,DE01,§14(3),防儿童、防篡改、防破裂与泄漏、安全补液。,不能因零尼古丁免除。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/__14.html
+DE,D04,产品安全、排放、检测及上市后监督,DE01-012,DE01,§16(1),履行安全监测、投诉及疑似不良反应收集义务。,不等于无投诉即可证明安全。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D04,产品安全、排放、检测及上市后监督,DE01-013,DE01,§16(2)-(3),不合规或安全风险时采取纠正、撤出/召回及告知主管机关。,实际事件与处置结果单独登记。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D04,产品安全、排放、检测及上市后监督,DE02-003,DE02,§24(1),毒理、受热与吸入相关资料。,缺证不得标为安全。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D04,产品安全、排放、检测及上市后监督,DE02-004,DE02,§24(1),尼古丁摄入剂量相关信息（按适用性）。,零尼古丁字段不假填。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D04,产品安全、排放、检测及上市后监督,DE02-005,DE02,§24(1),组件、生产过程、质量和安全责任声明。,实际SKU及组成变化单独核验。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D04,产品安全、排放、检测及上市后监督,DE02-018,DE02,§28a,执行欧盟补液安全实施决定。,按产品检验，不给出结构规避设计。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html; https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016D0586
+DE,D04,产品安全、排放、检测及上市后监督,EU01-005,EU01,Art 20(2)(c),提交成分与排放毒理资料，涵盖受热及吸入情况。,未提供数据不等于无风险。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D04,产品安全、排放、检测及上市后监督,EU01-006,EU01,Art 20(2)(d),正常或可合理预见条件下尼古丁摄入及剂量资料。,需区分浓度和实际递送剂量。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D04,产品安全、排放、检测及上市后监督,EU01-007,EU01,Art 20(2)(e)-(g),组件、生产过程、责任声明及质量安全资料。,数据完整性与产品实体一致性独立核验。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D04,产品安全、排放、检测及上市后监督,EU01-012,EU01,Art 20(3)(e),除尼古丁外，成分在受热或未受热状态均不得造成健康风险。,须有毒理资料，非自动推定。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D04,产品安全、排放、检测及上市后监督,EU01-013,EU01,Art 20(3)(f),正常使用条件下尼古丁递送保持一致。,非追求更强递送的优化要求。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D04,产品安全、排放、检测及上市后监督,EU01-014,EU01,Art 20(3)(g),防儿童开启、防篡改、破裂及泄漏，并保障补液安全。,补液实施决定另见EU03。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010; https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016D0586
+DE,D04,产品安全、排放、检测及上市后监督,EU01-015,EU01,Art 20(4)(a),含使用储存、禁忌、风险群体、潜在不良反应、成瘾毒性与联系方式。,语言按国内规定。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D04,产品安全、排放、检测及上市后监督,EU01-021,EU01,Art 20(9),收集疑似不良反应，必要时立即纠正、撤出或召回并报告。,实际事件必须留痕。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D04,产品安全、排放、检测及上市后监督,EU01-022,EU01,Art 20(11),有合理严重风险依据时可采取临时措施并通知欧委会。,不是无条件全国禁售授权。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D04,产品安全、排放、检测及上市后监督,EU03-001,EU03,Art 2,补液机制须符合规定的防泄漏安全条件。,不提供以结构规避容量限制的方案；具体符合性需独立测试。,现行,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016D0586
+DE,D04,产品安全、排放、检测及上市后监督,EU03-002,EU03,Art 3,随产品提供安全补液说明及规定的信息。,核对国内语言及说明书义务。,现行,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016D0586
+DE,D04,产品安全、排放、检测及上市后监督,EU04-003,EU04,"Art 45,Annex VIII",适用时进行毒物中心信息申报和UFI标识。,须核对危害类别、豁免及主体。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2008/1272/oj
+DE,D05,包装、外观、显示与标签,DE01-009,DE01,§15(1),附规定说明书。,依TabakerzV德语及内容要求。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D05,包装、外观、显示与标签,DE01-010,DE01,§15(1)2a,包装须按要求标示成瘾警示。,零尼古丁适用性单独核对。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D05,包装、外观、显示与标签,DE01-011,DE01,§15,其他法定标签及包装信息。,需与§27实施条例并读。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D05,包装、外观、显示与标签,DE01-014,DE01,§18(4),禁止误导性及法定不当表达；香味与尼古丁信息的特定文字边界。,不构成一般营销或广告豁免。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D05,包装、外观、显示与标签,DE02-010,DE02,§26,提供德语使用储存说明、禁忌、风险群体、不良反应。,需真实产品说明书核验。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D05,包装、外观、显示与标签,DE02-011,DE02,§26,成瘾性与毒性及责任联系方式；适用时附安全补液说明。,配合欧盟2016/586。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html; https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016D0586
+DE,D05,包装、外观、显示与标签,DE02-012,DE02,§27(1),全成分按重量降序、适用尼古丁含量及每剂量、批号、儿童与青少年警告。,按产品具体适用。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D05,包装、外观、显示与标签,DE02-013,DE02,§27,法定德语健康警示覆盖两块最大表面各30%。,不得混同法国警示文本；核对实际包装。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html; https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D05,包装、外观、显示与标签,EU01-015,EU01,Art 20(4)(a),含使用储存、禁忌、风险群体、潜在不良反应、成瘾毒性与联系方式。,语言按国内规定。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D05,包装、外观、显示与标签,EU01-016,EU01,Art 20(4)(b),列成分、尼古丁含量与递送、批次、儿童警告及健康警示。,警示面积与格式核对国内法规。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D05,包装、外观、显示与标签,EU04-001,EU04,CLP Art 4,上市前按危害分类、标记及包装义务核验。,零尼古丁不等于无危险分类。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2008/1272/oj
+DE,D05,包装、外观、显示与标签,EU04-002,EU04,"CLP Art 17,35",危险标签与包装要求独立于TPD健康警示；按分类和包装要求实施。,不得以TPD警示替代CLP。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2008/1272/oj
+DE,D05,包装、外观、显示与标签,EU04-003,EU04,"Art 45,Annex VIII",适用时进行毒物中心信息申报和UFI标识。,须核对危害类别、豁免及主体。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2008/1272/oj
+DE,D05,包装、外观、显示与标签,EU04-004,EU04,"2024/2865 Art 35(2a),Annex II 3.4",按新规则判断补液站是否可用及相关安全义务。,按分类而非单纯“是否雾化”；法国DGCCRF明确含尼古丁补液站限制。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2024/2865/oj; https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques
+DE,D05,包装、外观、显示与标签,EU04-005,EU04,2025/2439,部分修订条款适用日调整。,延期不适用于所有条款，需逐项核对。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2025/2439/oj; https://eur-lex.europa.eu/eli/reg/2024/2865/oj
+DE,D05,包装、外观、显示与标签,EU06-002,EU06,ST16743/26,倡议尼古丁上限、广泛风味限制、标准化、包装、广告及远程销售规则。,不能当作正式立法提案或已生效禁令；法国参与。,公开咨询及倡议；未核实正式新法,https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf
+DE,D06,消费税、税标与进口税务,DE04-001,DE04,§1(2c),以适用于设备产生气溶胶/蒸气的法定烟草替代品定义征税。,不以是否含尼古丁为唯一标准；专门医疗用途药品依法排除。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html
+DE,D06,消费税、税标与进口税务,DE04-002,DE04,§1,税收疆域按法定定义；Helgoland及Büsingen特殊。,跨境交易应查实际辖区。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html
+DE,D06,消费税、税标与进口税务,DE04-003,DE04,§2(1)7,2026年0.32欧元/ml。,2026年10月后经修正恢复原税率；不得提前使用2027阶。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://bundesrat.de/DE/plenum/bundesrat-kompakt/26/1070/1070-pk.html
+DE,D06,消费税、税标与进口税务,DE04-004,DE04,§2(1)7,2027年0.38欧元/ml。,已成法未来税阶。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html
+DE,D06,消费税、税标与进口税务,DE04-005,DE04,§2(1)7,2028年0.40欧元/ml。,已成法，未来修法可能改变。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html
+DE,D06,消费税、税标与进口税务,DE04-006,DE04,§2(1)7,2029年0.42欧元/ml。,同上。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html
+DE,D06,消费税、税标与进口税务,DE04-007,DE04,§2(1)7,2030年起0.44欧元/ml。,同上。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html
+DE,D06,消费税、税标与进口税务,DE04-008,DE04,§17,依法在税收发生时使用税标，按法定责任及交易环节办理。,税标取得量不是零售；逐批核对实际义务。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/__17.html
+DE,D06,消费税、税标与进口税务,DE04-009,DE04,§38/2026修法,2026年10月法与11月修正造成日期变化，按现行法及追溯规定处理。,不能直接要求全部库存重贴标；依具体库存及法规。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://dip.bundestag.de/vorgang/gesetz-zur-%C3%A4nderung-des-tabaksteuergesetzes/338367?ctx=a&f.deskriptor=E-Zigarette&pos=1&rows=25; https://bundesrat.de/DE/plenum/bundesrat-kompakt/26/1070/1070-pk.html
+DE,D06,消费税、税标与进口税务,DE05-001,DE05,§61,当前过渡条款涉及提前订购税标安排。,本轮未确认每种交易的具体手续，不能推定一律重新贴标。,现行；税阶过渡,https://www.gesetze-im-internet.de/tabstv_2010/BJNR326300009.html; https://www.gesetze-im-internet.de/tabstv_2010/BJNR326300009.html
+DE,D06,消费税、税标与进口税务,DE05-002,DE05,与TabStG §17,按税标、税收发生及主管海关要求核验。,不得以旧税标数量证明合法库存。,现行；税阶过渡,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstv_2010/BJNR326300009.html
+DE,D06,消费税、税标与进口税务,EU07-001,EU07,2025/0580 CNS,初始提案拟扩大消费税范围至新产品。,非现行统一税率。,已提出；协调阶段；未核实最终指令,https://eur-lex.europa.eu/procedure/EN/2025_580; https://taxation-customs.ec.europa.eu/news/european-commission-modernises-tobacco-taxation-directive-2025-07-16_en
+DE,D06,消费税、税标与进口税务,EU07-002,EU07,ST16837/26,12月4日文件建议确认一般立场并重新征询欧洲议会。,待确认会议决定；税收立法需完成法定程序。,已提出；协调阶段；未核实最终指令,https://data.consilium.europa.eu/doc/document/ST-16837-2026-INIT/en/pdf
+DE,D06,消费税、税标与进口税务,EU07-003,EU07,ST16837/26,需取得最新协调文本才能比较具体税率、单位和过渡。,不得把早期提案数值写成最终义务。,已提出；协调阶段；未核实最终指令,https://data.consilium.europa.eu/doc/document/ST-16837-2026-INIT/en/pdf
+DE,D07,销售渠道、交易许可及线上销售,DE01-020,DE01,§22,登记、年龄核验及目的地适用法义务。,不是一般网售许可证；零尼古丁扩展规定及目的地制度分别查。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D07,销售渠道、交易许可及线上销售,DE01-021,DE01,§22(6),相关个人信息不得违规用于其他目的或传输。,与数据保护义务并行。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D07,销售渠道、交易许可及线上销售,DE07-002,DE07,"§10(2),(4)",自动售卖须符合防止未成年人取得的法定限制。,不提供规避年龄核验方法。,现行,https://www.gesetze-im-internet.de/juschg/__10.html
+DE,D07,销售渠道、交易许可及线上销售,DE07-003,DE07,"§10(3),(4)",不得通过邮购方式向未成年人提供或交付。,与TabakerzG跨境登记义务并行。,现行,https://www.gesetze-im-internet.de/juschg/__10.html; https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D07,销售渠道、交易许可及线上销售,DE06-005,DE06,§17(2),远程销售亦需按法定要求落实回收。,具体安排须按条文及实际销售方式。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D07,销售渠道、交易许可及线上销售,EU01-018,EU01,"Art 20(6),18",成员国可限制跨境远程销售；允许时遵守登记与年龄等要求。,德国与法国具体制度分别核验。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D07,销售渠道、交易许可及线上销售,EU04-004,EU04,"2024/2865 Art 35(2a),Annex II 3.4",按新规则判断补液站是否可用及相关安全义务。,按分类而非单纯“是否雾化”；法国DGCCRF明确含尼古丁补液站限制。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2024/2865/oj; https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques
+DE,D07,销售渠道、交易许可及线上销售,EU04-005,EU04,2025/2439,部分修订条款适用日调整。,延期不适用于所有条款，需逐项核对。,现行；修订条款分期适用,https://eur-lex.europa.eu/eli/reg/2025/2439/oj; https://eur-lex.europa.eu/eli/reg/2024/2865/oj
+DE,D07,销售渠道、交易许可及线上销售,EU06-002,EU06,ST16743/26,倡议尼古丁上限、广泛风味限制、标准化、包装、广告及远程销售规则。,不能当作正式立法提案或已生效禁令；法国参与。,公开咨询及倡议；未核实正式新法,https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf
+DE,D08,广告、促销、赞助及商业传播,DE01-014,DE01,§18(4),禁止误导性及法定不当表达；香味与尼古丁信息的特定文字边界。,不构成一般营销或广告豁免。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D08,广告、促销、赞助及商业传播,DE01-015,DE01,§19,限制印刷媒体、广播、信息社会服务中的广告及跨境赞助。,专业例外按原文，不泛化。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D08,广告、促销、赞助及商业传播,DE01-016,DE01,§20,视听商业传播按相应禁止规定执行。,具体媒介分类须核对。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D08,广告、促销、赞助及商业传播,DE01-017,DE01,"§20a,§47",户外广告禁止适用；专业商店外表面等法定例外。,例外不扩大至一般户外营销。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D08,广告、促销、赞助及商业传播,DE01-018,DE01,§20b(1),该款的免费样品禁止对象须按原文列举。,不能把针对特定烟草的条款直接写为全部雾化免费样品禁令；未成年人另受JuSchG。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/juschg/__10.html
+DE,D08,广告、促销、赞助及商业传播,DE01-019,DE01,§20b(2),商业性质抽奖中的法定限制适用相关产品。,不推导促销允许。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D08,广告、促销、赞助及商业传播,EU01-017,EU01,Art 20(5),跨境影响的商业传播、广播及赞助按规定限制。,国内广告限制可能更宽。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D08,广告、促销、赞助及商业传播,EU06-002,EU06,ST16743/26,倡议尼古丁上限、广泛风味限制、标准化、包装、广告及远程销售规则。,不能当作正式立法提案或已生效禁令；法国参与。,公开咨询及倡议；未核实正式新法,https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf
+DE,D09,未成年人保护与使用场所,DE07-001,DE07,"§10(1),(4)",禁止向儿童和青少年提供相关电子烟产品及允许其在规定公共情境消费。,与成分是否含尼古丁无关。,现行,https://www.gesetze-im-internet.de/juschg/__10.html
+DE,D09,未成年人保护与使用场所,DE07-002,DE07,"§10(2),(4)",自动售卖须符合防止未成年人取得的法定限制。,不提供规避年龄核验方法。,现行,https://www.gesetze-im-internet.de/juschg/__10.html
+DE,D09,未成年人保护与使用场所,DE07-003,DE07,"§10(3),(4)",不得通过邮购方式向未成年人提供或交付。,与TabakerzG跨境登记义务并行。,现行,https://www.gesetze-im-internet.de/juschg/__10.html; https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D09,未成年人保护与使用场所,DE08-001,DE08,联邦/州场所规则,按实际州法、场所类型及电子烟定义逐项核验。,未核实的场所不能给出允许或禁止的肯定判定。,部分核查，未建立16州全量档案,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html; https://www.gesetze-im-internet.de/juschg/__10.html
+DE,D09,未成年人保护与使用场所,EU06-002,EU06,ST16743/26,倡议尼古丁上限、广泛风味限制、标准化、包装、广告及远程销售规则。,不能当作正式立法提案或已生效禁令；法国参与。,公开咨询及倡议；未核实正式新法,https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf
+DE,D10,电池、回收与环保责任,DE06-001,DE06,§3,按电子设备法定义确定回收对象。,烟液及不带电子器件耗材不可自动认定为设备。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D10,电池、回收与环保责任,DE06-002,DE06,§6等,依法核验生产者登记、标识及处理义务。,本轮限定核查，完整登记流程需另审。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D10,电池、回收与环保责任,DE06-003,DE06,§17(1a),在交付地点或附近免费接收废旧设备。,须并读§46特定停止经营情形。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html; https://www.gesetze-im-internet.de/elektrog_2015/__17.html; https://www.gesetze-im-internet.de/elektrog_2015/__46.html
+DE,D10,电池、回收与环保责任,DE06-004,DE06,§17(1a),回收不得以购买新设备为条件。,不等于全国产品禁售。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D10,电池、回收与环保责任,DE06-005,DE06,§17(2),远程销售亦需按法定要求落实回收。,具体安排须按条文及实际销售方式。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D10,电池、回收与环保责任,DE06-006,DE06,"§18a,§46(2)",落实回收点标识与信息要求。,须核查实际回收设施。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D10,电池、回收与环保责任,DE06-007,DE06,§46(1),在2026-06-30前设置回收点；条文另列此后不再提供相关设备情形。,不从例外推导规避或变更经营建议。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html; https://www.gesetze-im-internet.de/elektrog_2015/__46.html
+DE,D10,电池、回收与环保责任,EU05-001,EU05,"Art 11(1),96",适用时终端用户应能够容易拆卸与更换便携电池。,法定例外须逐项证明；可充电并不等于满足拆换。,已生效；第11条未来适用,https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng/; https://eur-lex.europa.eu/eli/C/2025/214/oj/eng
+DE,D10,电池、回收与环保责任,EU05-002,EU05,Art 11,提供与安全拆换相关的说明及信息。,不得用缺少验证的宣传代替。,已生效；第11条未来适用,https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng/; https://eur-lex.europa.eu/eli/C/2025/214/oj/eng
+DE,D10,电池、回收与环保责任,EU05-003,EU05,Art 11(2)-(3),限定的安全或功能例外按原文适用。,普通雾化设备不得自动套用例外。,已生效；第11条未来适用,https://eur-lex.europa.eu/eli/reg/2023/1542/2026-08-13/eng/; https://eur-lex.europa.eu/eli/C/2025/214/oj/eng
+DE,D11,执法、处罚、司法及实施资源,DE01-012,DE01,§16(1),履行安全监测、投诉及疑似不良反应收集义务。,不等于无投诉即可证明安全。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D11,执法、处罚、司法及实施资源,DE01-013,DE01,§16(2)-(3),不合规或安全风险时采取纠正、撤出/召回及告知主管机关。,实际事件与处置结果单独登记。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D11,执法、处罚、司法及实施资源,DE01-022,DE01,§27–36,法定检查、措施及刑事/行政责任按具体条项确定。,本轮未逐款确认罚额与州执法案例，不能直接给出通用罚款。,现行；2021扩展零尼古丁,https://www.gesetze-im-internet.de/tabakerzg/BJNR056910016.html
+DE,D11,执法、处罚、司法及实施资源,DE04-008,DE04,§17,依法在税收发生时使用税标，按法定责任及交易环节办理。,税标取得量不是零售；逐批核对实际义务。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/__17.html
+DE,D11,执法、处罚、司法及实施资源,DE06-003,DE06,§17(1a),在交付地点或附近免费接收废旧设备。,须并读§46特定停止经营情形。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html; https://www.gesetze-im-internet.de/elektrog_2015/__17.html; https://www.gesetze-im-internet.de/elektrog_2015/__46.html
+DE,D11,执法、处罚、司法及实施资源,DE06-004,DE06,§17(1a),回收不得以购买新设备为条件。,不等于全国产品禁售。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D11,执法、处罚、司法及实施资源,DE06-005,DE06,§17(2),远程销售亦需按法定要求落实回收。,具体安排须按条文及实际销售方式。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D11,执法、处罚、司法及实施资源,DE06-006,DE06,"§18a,§46(2)",落实回收点标识与信息要求。,须核查实际回收设施。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D11,执法、处罚、司法及实施资源,EU01-021,EU01,Art 20(9),收集疑似不良反应，必要时立即纠正、撤出或召回并报告。,实际事件必须留痕。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D11,执法、处罚、司法及实施资源,EU01-022,EU01,Art 20(11),有合理严重风险依据时可采取临时措施并通知欧委会。,不是无条件全国禁售授权。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D12,政策暴露、市场变化及公共卫生效果,DE04-003,DE04,§2(1)7,2026年0.32欧元/ml。,2026年10月后经修正恢复原税率；不得提前使用2027阶。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://bundesrat.de/DE/plenum/bundesrat-kompakt/26/1070/1070-pk.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE04-004,DE04,§2(1)7,2027年0.38欧元/ml。,已成法未来税阶。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE04-005,DE04,§2(1)7,2028年0.40欧元/ml。,已成法，未来修法可能改变。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE04-006,DE04,§2(1)7,2029年0.42欧元/ml。,同上。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE04-007,DE04,§2(1)7,2030年起0.44欧元/ml。,同上。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE04-008,DE04,§17,依法在税收发生时使用税标，按法定责任及交易环节办理。,税标取得量不是零售；逐批核对实际义务。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://www.gesetze-im-internet.de/tabstg_2009/__17.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE04-009,DE04,§38/2026修法,2026年10月法与11月修正造成日期变化，按现行法及追溯规定处理。,不能直接要求全部库存重贴标；依具体库存及法规。,现行；2027税率已成法排期,https://www.gesetze-im-internet.de/tabstg_2009/BJNR187010009.html; https://dip.bundestag.de/vorgang/gesetz-zur-%C3%A4nderung-des-tabaksteuergesetzes/338367?ctx=a&f.deskriptor=E-Zigarette&pos=1&rows=25; https://bundesrat.de/DE/plenum/bundesrat-kompakt/26/1070/1070-pk.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE02-008,DE02,§25,每年6月30日前报告上年度按品牌及类型的销售数量等。,不等于全市场公开交易数据。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE02-009,DE02,§25,消费群体偏好、销售方式与市场研究等按要求提供。,仅用作监管及公共卫生，不用于未成年人营销。,现行；第五次修订另列,https://www.gesetze-im-internet.de/tabakerzv/BJNR098010016.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE06-003,DE06,§17(1a),在交付地点或附近免费接收废旧设备。,须并读§46特定停止经营情形。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html; https://www.gesetze-im-internet.de/elektrog_2015/__17.html; https://www.gesetze-im-internet.de/elektrog_2015/__46.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE06-004,DE06,§17(1a),回收不得以购买新设备为条件。,不等于全国产品禁售。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE06-005,DE06,§17(2),远程销售亦需按法定要求落实回收。,具体安排须按条文及实际销售方式。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE06-006,DE06,"§18a,§46(2)",落实回收点标识与信息要求。,须核查实际回收设施。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html
+DE,D12,政策暴露、市场变化及公共卫生效果,DE06-007,DE06,§46(1),在2026-06-30前设置回收点；条文另列此后不再提供相关设备情形。,不从例外推导规避或变更经营建议。,2026-07-01专项回收已实施,https://www.gesetze-im-internet.de/elektrog_2015/BJNR173910015.html; https://www.gesetze-im-internet.de/elektrog_2015/__46.html
+DE,D12,政策暴露、市场变化及公共卫生效果,EU01-019,EU01,Art 20(7),年度销售、消费群体与偏好、销售方式及市场研究摘要。,报告数据公开性不同于零售全量。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D12,政策暴露、市场变化及公共卫生效果,EU01-020,EU01,Art 20(8),公开通知资料时兼顾商业秘密；监测市场演变。,目录不代表实时在售。,现行；经成员国转化,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation:2014L0040/20231023_0020010
+DE,D12,政策暴露、市场变化及公共卫生效果,EU06-001,EU06,Ares(2026)5013006,评估现有框架、征询可能的修法方向。,非现行义务。,公开咨询及倡议；未核实正式新法,https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=intcom%3AAres%282026%295013006; https://health.ec.europa.eu/tobacco/evaluation-legislative-framework-tobacco-control_en; https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-public-consultation-revision-eu-tobacco-rules-2026-05-22_fr?prefLang=de

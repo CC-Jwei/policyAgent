@@ -1,0 +1,15 @@
+{
+  "K0_US": "reuse",
+  "context_A1": "pass",
+  "context_MI08": "pass",
+  "K0_FR": "needs_host_ai",
+  "tests/test_match_gate.py": {
+    "returncode": 0,
+    "output": "_11_negated_text (__main__.TestEvidenceGate.test_11_negated_text) ... ok\ntest_12_missing_negation (__main__.TestEvidenceGate.test_12_missing_negation) ... ok\ntest_13_unknown_negation (__main__.TestEvidenceGate.test_13_unknown_negation) ... ok\ntest_14_explicit_absence (__main__.TestEvidenceGate.test_14_explicit_absence) ... ok\ntest_15_unrelated_negation (__main__.TestEvidenceGate.test_15_unrelated_negation) ... ok\ntest_16_conflict (__main__.TestEvidenceGate.test_16_conflict) ... ok\ntest_17_entity_role_without_provenance (__main__.TestEvidenceGate.test_17_entity_role_without_provenance) ... ok\ntest_18_reviewed_normalization (__main__.TestEvidenceGate.test_18_reviewed_normalization) ... ok\ntest_19_condition (__main__.TestEvidenceGate.test_19_condition) ... ok\ntest_20_type_exact (__main__.TestEvidenceGate.test_20_type_exact) ... ok\ntest_21_no_silent_override (__main__.TestEvidenceGate.test_21_no_silent_override) ... ok\ntest_22_false_zero (__main__.TestEvidenceGate.test_22_false_zero) ... ok\ntest_23_empty_required_patterns (__main__.TestEvidenceGate.test_23_empty_required_patterns) ... ok\n\n----------------------------------------------------------------------\nRan 23 tests in 0.001s\n\nOK\n"
+  },
+  "tests/test_snapshot.py": {
+    "returncode": 0,
+    "output": "test_01_reuse (__main__.Snapshot.test_01_reuse) ... ok\ntest_02_not_approved (__main__.Snapshot.test_02_not_approved) ... ok\ntest_03_expired (__main__.Snapshot.test_03_expired) ... ok\ntest_04_scope (__main__.Snapshot.test_04_scope) ... ok\ntest_05_version (__main__.Snapshot.test_05_version) ... ok\ntest_06_tamper (__main__.Snapshot.test_06_tamper) ... ok\ntest_07_missing_date (__main__.Snapshot.test_07_missing_date) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nOK\n"
+  },
+  "reports_unchanged": 4
+}
