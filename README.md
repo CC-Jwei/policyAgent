@@ -19,17 +19,20 @@
 
 ```bash
 python -m pip install -r requirements_group.txt
-python group_entry.py prepare --workspace ./workspaces/fr --industry-id e-cigarette --region FR --purpose "雾化产品政策研究" --as-of 2026-12-09
-python group_entry.py context --workspace ./workspaces/fr --expert A1
-python group_entry.py context --workspace ./workspaces/fr --expert MI08
+python run.py --region FR
+python run.py --all
+python run.py --region UK --step report
+python run.py --region DE,FR --step k0,a1
 ```
 
-研究顺序：K0 行业认知 → A1 产品结构 → MI08 政策研究。外部取证和成稿由主持环境完成。
+`run.py` 把 K0、A1、MI08、阅读版验收合成一条命令。`--region` 指定地区，可重复或逗号分隔，也接受「法国」这类中文名；`--all` 一次跑美、英、德、法。`--step` 选择 `k0`、`a1`、`mi08`、`report` 的任意组合，省略则整链按这个顺序执行。一个工作区只绑定一个地区。
+
+K0 没有同范围底稿时停下来等候选，不编造行业事实。`a1` 和 `mi08` 准备专家上下文；取证和成稿仍按对应 Skill 由主持环境完成。`report` 验收 `out/<地区>/` 里的产品决策阅读版。
 
 三个编辑入口：
 
 - K0：`skills/k0/SKILL.md`
 - A1：`skills/a1/build-product-structure-library/SKILL.md`
-- MI08：`skills/mi08/mi08-expert/skills/mi08-policy-expert/SKILL.md`
+- MI08：`skills/mi08/mi08-expert/skills/mi08-policy-expert/SKILL.md`。给产品决策者的成稿另出阅读版，交付前跑同目录 `scripts/check_decision_report.py`
 
 交接边界、报告日期和未随包提供的历史路径，见 `docs/handoff/同事接手指南.md`。
