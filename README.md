@@ -29,6 +29,15 @@ python run.py --region DE,FR --step k0,a1
 
 K0 没有同范围底稿时停下来等候选，不编造行业事实。`a1` 和 `mi08` 准备专家上下文；取证和成稿仍按对应 Skill 由主持环境完成。`report` 验收 `out/<地区>/` 里的产品决策阅读版。
 
+德国、英国、美国、法国的已核对报告是另一条命令，不跑 K0 或 A1。一次执行把长报告和阅读版写进对应的 `out/<地区>/`：
+
+```bash
+python generate_report.py --region 德国
+python generate_report.py --all
+```
+
+`python generate_de_report.py` 仍只写德国。`--all` 按美国、英国、德国、法国的顺序各写一份。地址写在 `report_countries.py`，模型不能追加。它从 `.env` 读取 DeepSeek 配置。摘录对不上原文，或阅读版过不了版式检查时，不留下该国这两份网页。下载原文和已核对摘录在 `data/<地区>-generated/`。判断只写摘录里有的话；没下载到的专题写成「无法判断」。
+
 三个编辑入口：
 
 - K0：`skills/k0/SKILL.md`
