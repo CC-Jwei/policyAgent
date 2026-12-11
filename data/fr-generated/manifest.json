@@ -1,0 +1,99 @@
+[
+  {
+    "id": "FR10",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032549880/2026-07-31",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 0,
+    "reused": true
+  },
+  {
+    "id": "FR51",
+    "url": "https://www.legifrance.gouv.fr/affichCodeArticle.do?categorieLien=cid&cidTexte=LEGITEXT000006072665&dateTexte=&idArticle=LEGIARTI000051246084",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 0,
+    "reused": true
+  },
+  {
+    "id": "FR15",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051247078",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "FR2016",
+    "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000032575627",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 2,
+    "reused": true
+  },
+  {
+    "id": "FRTECH",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032547614",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "FRFAQ",
+    "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "FRNIC",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032547614",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "FRADS",
+    "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques",
+    "kind": "guidance",
+    "bytes": 132515,
+    "chars": 55152,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "FRPACK",
+    "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques",
+    "kind": "guidance",
+    "bytes": 133343,
+    "chars": 55152,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "FRMIN",
+    "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000032549208/",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 1,
+    "reused": true
+  },
+  {
+    "id": "FRPEN",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048654404",
+    "kind": "statute",
+    "status": "failed",
+    "error": "浏览器没有通过人机验证"
+  },
+  {
+    "id": "FRPUFF",
+    "url": "https://presse.economie.gouv.fr/interdiction-des-puffs-un-tournant-pour-la-sante-et-lenvironnement/",
+    "kind": "retelling",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  }
+]

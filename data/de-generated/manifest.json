@@ -1,0 +1,180 @@
+[
+  {
+    "id": "DE14",
+    "url": "https://www.gesetze-im-internet.de/tabakerzg/__14.html",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DE16",
+    "url": "https://www.gesetze-im-internet.de/tabakerzg/__16.html",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DE18",
+    "url": "https://www.gesetze-im-internet.de/tabakerzg/__18.html",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DE19",
+    "url": "https://www.gesetze-im-internet.de/tabakerzg/__19.html",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DE20A",
+    "url": "https://www.gesetze-im-internet.de/tabakerzg/__20a.html",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 2,
+    "reused": true
+  },
+  {
+    "id": "DE22",
+    "url": "https://www.gesetze-im-internet.de/tabakerzg/__22.html",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DE47",
+    "url": "https://www.gesetze-im-internet.de/tabakerzg/__47.html",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DE10",
+    "url": "https://www.gesetze-im-internet.de/juschg/__10.html",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DETAX",
+    "url": "https://www.gesetze-im-internet.de/tabstg_2009/__2.html",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DECOURT",
+    "url": "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-1588?hl=true",
+    "kind": "judgment",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DEBAY",
+    "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2161_A_560-27",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DEBW",
+    "url": "https://beteiligungsportal.baden-wuerttemberg.de/fileadmin/redaktion/m-mlr/intern/dateien/publikationen/2025_07_21_MLR_Jahresbericht_LM%C3%9C_2024.pdf",
+    "kind": "inspection",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DEHE",
+    "url": "https://lhl.hessen.de/fachartikel/liquids-fuer-e-zigaretten",
+    "kind": "inspection",
+    "status": "failed",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "id": "DEBFR",
+    "url": "https://www.bfr.bund.de/stellungnahme/hoechstmengenvorschlaege-fuer-den-einsatz-von-kuehlstoffen-in-e-zigaretten/",
+    "kind": "opinion",
+    "status": "ok",
+    "claims": 0,
+    "reused": true
+  },
+  {
+    "id": "DEBIO",
+    "url": "https://www.bioeg.de/forschung/studien/abgeschlossene-studien/studien-ab-1997/suchtpraevention/drogenaffinitaetsstudie-2025/",
+    "kind": "survey",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DEBIOP",
+    "url": "https://www.bioeg.de/fileadmin/user_upload/Studien/PDF/Infoblatt_DAS_2025_Rauchen_20260521.pdf",
+    "kind": "survey",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "DEBMG",
+    "url": "https://www.bundesgesundheitsministerium.de/ministerium/ressortforschung/suche-projektsteckbriefe/handlungsfelder/gesundheitsfoerderung-und-praevention/debra-iv",
+    "kind": "survey",
+    "status": "ok",
+    "claims": 1,
+    "reused": true
+  },
+  {
+    "id": "DESTAT",
+    "url": "https://www.bundesfinanzministerium.de/Monatsberichte/Ausgabe/2025/01/Inhalte/Kapitel-4-Wirtschafts-und-Finanzlage/4-2-steuereinnahmen-dezember-2024-pdf.pdf?__blob=publicationFile&v=5",
+    "kind": "statistics",
+    "status": "failed",
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+    "id": "DE24",
+    "url": "https://www.gesetze-im-internet.de/tabakerzv/__24.html",
+    "kind": "statute",
+    "bytes": 8829,
+    "chars": 4152,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "DE13",
+    "url": "https://www.gesetze-im-internet.de/tabakerzg/__13.html",
+    "kind": "statute",
+    "bytes": 5649,
+    "chars": 1934,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "DE27",
+    "url": "https://www.gesetze-im-internet.de/tabakerzv/__27.html",
+    "kind": "statute",
+    "bytes": 5119,
+    "chars": 1701,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "DEELEC",
+    "url": "https://vd-eh.de/2026-finale-steuerstufe-und-ruecknahmepflicht-fuer-einweg-vapes/",
+    "kind": "retelling",
+    "bytes": 161339,
+    "chars": 8629,
+    "status": "ok",
+    "claims": 3
+  }
+]

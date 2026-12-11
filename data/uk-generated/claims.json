@@ -1,0 +1,658 @@
+[
+  {
+    "source_id": "UK01",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "《Tobacco and Vapes Act 2026》载明为 UK Public General Acts 2026 c. 18。",
+    "quote": "Tobacco and Vapes Act 2026 You are here: UK Public General Acts 2026 c. 18",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK01",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "截至07 December 2026 或之前，Tobacco and Vapes Act 2026 已纳入所有已知生效变更。",
+    "quote": "Changes to legislation: Tobacco and Vapes Act 2026 is up to date with all changes known to be in force on or before 07 December 2026.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK01",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "第1条应由2026 c. 18 s. 175(3)规定生效。",
+    "quote": "s. 1 coming into force by 2026 c. 18 s. 175(3)",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK01",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "第7、8、9条分别涉及snus等的制造禁令、销售禁令，以及意图供应而持有snus等。",
+    "quote": "7. Ban on manufacture of snus etc 8. Ban on sales of snus etc 9. Possession of snus etc with intent to supply",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK03",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "国务大臣必须对本法实施情况进行审查，并向议会提交审查结论报告。",
+    "quote": "The Secretary of State must— (a) carry out a review of the operation of this Act during the relevant period, and (b) prepare and lay before Parliament a report setting out the conclusions of that review.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK03",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "相关期间是国务大臣认为适当的、自本法通过之日起不少于4年且不超过7年的期间。",
+    "quote": "means such period as the Secretary of State considers appropriate being a period of not less than 4 years, nor more than 7 years, beginning with the day on which this Act is passed.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK03",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "在本法或根据本法制定的条例若非因本条本不适用于议会地产的范围内，它们如此适用。",
+    "quote": "To the extent that this Act or regulations made under it would not (but for this section) apply in relation to the Parliamentary Estate, they do so apply.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK03",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "国务大臣可以通过条例作出对本法的后续性规定。",
+    "quote": "The Secretary of State may by regulations make provision that is consequential on this Act.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK14",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "该条例可引称为《2016年烟草及相关产品条例》。",
+    "quote": "These Regulations may be cited as the Tobacco and Related Products Regulations 2016.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK14",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "“小雪茄”指单位重量不超过3克的雪茄。",
+    "quote": "“ cigarillo ” means a cigar with a unit weight of not more than 3 grams;",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK14",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "“容器包装”具有第4(2)条所赋予的含义。",
+    "quote": "“ container pack ” has the meaning given to it in regulation 4(2);",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK14",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "国务大臣依据1972年《欧洲共同体法》第2(2)条赋予的权力制定该条例。",
+    "quote": "The Secretary of State makes these Regulations in exercise of the powers conferred by section 2(2) of the European Communities Act 1972 M1 .",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK15",
+    "theme": "D02",
+    "role": "guidance",
+    "statement": "规定电子烟烟弹容量不得超过2ml。",
+    "quote": "restrict e-cigarette tanks to a capacity of no more than 2ml",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK15",
+    "theme": "D02",
+    "role": "guidance",
+    "statement": "规定单只补充容器中供销售的含尼古丁电子烟油最大体积为10ml。",
+    "quote": "restrict the maximum volume of nicotine-containing e-liquid for sale in one refill container to 10ml",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK15",
+    "theme": "D02",
+    "role": "guidance",
+    "statement": "规定电子烟油的尼古丁浓度不得超过20mg/ml。",
+    "quote": "restrict e-liquids to a nicotine strength of no more than 20mg/ml",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK15",
+    "theme": "D02",
+    "role": "guidance",
+    "statement": "要求所有电子烟和电子烟油在销售前由MHRA通报并公布。",
+    "quote": "require all e-cigarettes and e-liquids be notified and published by the MHRA before they can be sold",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK19",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "该法规将并非设计或意图重复使用的电子烟界定为单次使用电子烟。",
+    "quote": "A single-use vape is a vape which is not designed or intended to be re-used",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK19",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "就本条规定而言，电子烟不可填充，除非其设计包含可单独获得并可由个人用户正常更换的单次使用容器，或可由个人用户正常充装的容器。",
+    "quote": "(2) For the purposes of this regulation, a vape is not refillable unless it is designed to include— (a) a single-use container which is separately available and can be replaced by an individual user in the normal course of use, or (b) a container which can be refilled by an individual user in the normal course of use.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK19",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "就本条规定而言，若设计包含不可充电电池，或并非可单独获得且意图由个人用户正常更换的线圈，则电子烟不可充电。",
+    "quote": "(3) For the purposes of this regulation, a vape is not rechargeable if it is designed to contain— (a) a battery which cannot be recharged, or (b) a coil which is not separately available and intended to be replaced by an individual user in the normal course of use, including any coil which is contained in a single-use cartridge or pod which is not separately available and cannot be replaced by an individual user in the normal course of use.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK11",
+    "theme": "D03",
+    "role": "consultation",
+    "statement": "吸烟每年造成约80,000人死亡。",
+    "quote": "Smoking is the single most entirely preventable cause of ill health, disability and death in the UK. It is responsible for around 80,000 deaths a year, including around:",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK11",
+    "theme": "D03",
+    "role": "consultation",
+    "statement": "ASH 2025年青少年调查发现，英格兰11至17岁青少年中，经常吸电子烟的比例在2021至2022年间增加了一倍多，2025年有1/5尝试过电子烟。",
+    "quote": "the ASH 2025 youth survey found that among 11 to 17 year olds in England regular vaping more than doubled between 2021 and 2022, and in 2025 1 in 5 have tried vaping.",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK11",
+    "theme": "D03",
+    "role": "consultation",
+    "statement": "政府还将稍后另行就以无烟、无电子烟和无加热烟草场所规则、产品展示限制、设备品牌和颜色等要素限制、烟草产品包装以及电子烟和尼古丁产品包装的提案启动单独咨询。",
+    "quote": "we will also launch a separate consultation at a later date on proposals for: smoke-free, vape-free and heated tobacco-free places rules on the display of products restrictions to elements of devices such as branding and colour the packaging of tobacco products the packaging of vape and nicotine products",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK11",
+    "theme": "D03",
+    "role": "consultation",
+    "statement": "本次证据征集中的专题需要更多信息，以帮助形成未来咨询的提案。",
+    "quote": "The topics in this call for evidence need further information to help inform proposals for a future consultation.",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK07",
+    "theme": "D05",
+    "role": "consultation",
+    "statement": "该咨询已关闭，更新于 7 September 2026。",
+    "quote": "Closed consultation Tobacco and vapes: packaging, appearance and display Updated 7 September 2026",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK07",
+    "theme": "D05",
+    "role": "consultation",
+    "statement": "该咨询由 Department of Health & Social Care 发布，标题为 Tobacco and vapes: packaging, appearance and display。",
+    "quote": "Department of Health & Social Care Closed consultation Tobacco and vapes: packaging, appearance and display Updated 7 September 2026",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK07",
+    "theme": "D05",
+    "role": "consultation",
+    "statement": "该咨询的目录列出烟草包装、加热烟草装置外观、电子烟和尼古丁产品包装与口味描述、电子烟装置外观、零售展示、咨询阶段影响评估、如何回应、后续步骤和咨询问题。",
+    "quote": "Tobacco packaging Heated tobacco device appearance Vaping and nicotine product packaging and flavour descriptors Vape device appearance Retail display Consultation stage impact assessments How to respond Next steps Consultation questions References Privacy notice",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK21",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "对在英国生产或进口的电子烟产品征收消费税。",
+    "quote": "An excise duty is charged on vaping products produced in, or imported into, the United Kingdom.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK21",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "税率是每10毫升2.20英镑，向下取整到最接近的便士。",
+    "quote": "The duty is charged at a rate of £2.20 per 10 millilitres, rounded down to the nearest penny.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK21",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "电子烟产品税应依照规定缴纳，应缴金额应依照规定确定并到期。",
+    "quote": "Vaping products duty is to be paid, and the amount chargeable is to be determined and become due, in accordance with provision made by or under—",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK21",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "电子烟产品必须依照本部分和TCTA 2018第45条下的法规加盖印花。",
+    "quote": "A vaping product must be stamped in accordance with regulations made under this Part and section 45 of TCTA 2018.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK23",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "指引要求将电子烟税印花贴在最外层零售包装上，使包装或印花在不被损坏的情况下无法打开。",
+    "quote": "Stamps must be affixed to the outermost retail packaging so it cannot be opened without damaging the packaging or the stamp.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK23",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "指引规定只有 HMRC 批准的采购经营者（英国制造商、仓库保管人和英国代表）可以通过安全平台从指定供应商处购买印花。",
+    "quote": "Only HMRC-approved purchasing operators (UK manufacturers, warehousekeepers and UK representatives) may buy stamps from the appointed supplier using a secure platform, the details of which will be set out in your approval letter.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK23",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "指引说明 HMRC 将根据申请中提供的信息按滚动 3 个月周期设定购买限额，并在商定参数内自动调整。",
+    "quote": "HMRC will set purchase limits per rolling 3-month period based on information provided in your application, with automated adjustments within agreed parameters.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK23",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "指引要求必须在收到印花后 12 个月内激活印花。",
+    "quote": "You must activate your stamps within 12 months of receiving them.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK24",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "依据 regulation 4，所有批准的共同条件要求 Approved Person 在批准活动中通过对相关供应链勤勉评估 duty fraud 风险、采取合理且相称的检查、采取有效步骤缓解已识别风险并保持适当记录和流程来行使 due diligence。",
+    "quote": "It is a condition of all approvals under regulation 4 that the Approved Person must, in the course of their approved activities, exercise due diligence by objectively assessing the risk of duty fraud in any relevant supply chain, undertaking reasonable and proportionate checks in connection with their trading activities, taking effective steps to mitigate identified risks and maintaining appropriate records and processes for this purpose.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK24",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "依据 regulation 4，若 Commissioners 确信企业是真实且商业可行、确有批准需要，并且所有重要角色或利益人员守法、负责且不构成重大潜在收入不合规或欺诈风险，则个人为 fit and proper。",
+    "quote": "For the purposes of regulation 4, a person is fit and proper if the Commissioners are satisfied that the business is a genuine enterprise which is commercially viable, with a genuine need for approval under these regulations, and that all persons with an important role or interest in it are law-abiding, responsible, and do not pose any significant risk of potential revenue non-compliance or fraud.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK24",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "依据 regulation 6(5)，指定期间为 Commissioners 书面通知 Approved Person 变更被接受之日，或通知发出后 30 个日历日且 Commissioners 未反对变更之日中的较早者。",
+    "quote": "For the purposes of regulation 6(5), the specified period is the earlier of: (a) the date on which the Commissioners notify the Approved Person in writing that the change is accepted; or (b) 30 calendar days after the notification is given, unless the Commissioners object to the change.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK24",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "批准申请必须采用 GOV.UK 上提交的申请表形式，因 2010 年《平等法》所定义受保护特征而被数字排斥者可适用替代安排。",
+    "quote": "An application for approval must take the form of a submitted application form on GOV.UK. Alternative provisions are available for those who are digitally excluded by virtue of a protected characteristic as defined in the Equality Act 2010.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK35",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "该文书名为《2026年雾化产品（生产、税花及生效）条例》。",
+    "quote": "The Vaping Products (Production, Duty Stamps and Commencement) Regulations 2026",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK35",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "第2部分涉及雾化产品批准，第4条规定批准要求。",
+    "quote": "Part 2 Vaping products approvals 4. Approval requirement",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK35",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "第11部分涉及税花限制，第24条规定税花发放限制。",
+    "quote": "Part 11 Duty stamps - limits 24. Limits on issue of duty stamps",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK35",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "第15部分涉及税花扫描，第32条规定一般扫描事件，第33条规定不在英国消费的已贴税花雾化产品的扫描事件。",
+    "quote": "Part 15 Duty stamps - scanning 32. Scanning events - general 33. Scanning events - stamped vaping products not for consumption in the UK",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "UK06",
+    "theme": "D09",
+    "role": "guidance",
+    "statement": "指南说明，从1 January 2027起，向在1 January 2009或之后出生的人销售烟草产品、草药吸烟产品和卷烟纸属于犯罪。",
+    "quote": "From 1 January 2027, it will be an offence to sell tobacco products, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK06",
+    "theme": "D09",
+    "role": "guidance",
+    "statement": "指南说明，在进行销售前，零售商必须确信顾客在1 January 2009之前出生。",
+    "quote": "Before making a sale, retailers must be satisfied that the customer was born before 1 January 2009.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK06",
+    "theme": "D09",
+    "role": "guidance",
+    "statement": "指南说明，从1 January 2027起，该通知必须更新以包含新的年龄销售信息。",
+    "quote": "From 1 January 2027, this notice must be updated to include information about the new age of sale.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK06",
+    "theme": "D09",
+    "role": "guidance",
+    "statement": "指南说明，从29 October 2026起，限制这些产品的免费分发。",
+    "quote": "restrictions on the free distribution of these products from 29 October 2026",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK37",
+    "theme": "D09",
+    "role": "guidance",
+    "statement": "指南说明所有电子烟和尼古丁产品的销售年龄为18岁及以上。",
+    "quote": "the age of sale for all vaping and nicotine products will be age 18 and over",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK37",
+    "theme": "D09",
+    "role": "guidance",
+    "statement": "指南说明向未满18岁的人销售这些产品将构成犯罪。",
+    "quote": "It will be an offence to sell these products to a person under the age of 18",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK37",
+    "theme": "D09",
+    "role": "guidance",
+    "statement": "指南说明18岁及以上的人替未满18岁的人购买或试图购买电子烟或尼古丁产品也构成犯罪。",
+    "quote": "It will also be an offence for anyone aged 18 or over to buy, or attempt to buy, vaping or nicotine products on behalf of a person under the age of 18",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK37",
+    "theme": "D09",
+    "role": "guidance",
+    "statement": "指南说明任何人以推广产品为目的或效果免费赠送电子烟或尼古丁产品将构成犯罪。",
+    "quote": "it will also be an offence for anyone to: give away a vaping or nicotine product for free where the purpose or effect is to promote the product",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK12",
+    "theme": "D09",
+    "role": "consultation",
+    "statement": "该文件由卫生与社会保障部发布，并标记为已结束咨询。",
+    "quote": "Department of Health & Social Care Closed consultation Smoke-free, heated tobacco-free and vape-free places in England Published 13 February 2026",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK12",
+    "theme": "D09",
+    "role": "consultation",
+    "statement": "咨询文件说明政府承诺打造无烟英国，并保护后代免受烟草危害和尼古丁成瘾风险。",
+    "quote": "As part of this, we are committed to creating a smoke-free UK and protecting future generations from the harms of tobacco and risks of nicotine addiction.",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK12",
+    "theme": "D09",
+    "role": "consultation",
+    "statement": "咨询文件引用调查称，加热烟草使用率约为 0.3%，认知度正在上升。",
+    "quote": "with University College London’s Smoking Toolkit Study in October 2025 reporting its use by around 0.3% of people aged 16 years and over, awareness is rising.",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK12",
+    "theme": "D09",
+    "role": "consultation",
+    "statement": "咨询文件指出，电子烟危害低于吸烟，可帮助成年吸烟者戒烟。",
+    "quote": "Evidence shows that vaping is less harmful than smoking and can be effective in helping adult smokers to quit",
+    "limit": "这是征询文本，不是已经生效的规则。"
+  },
+  {
+    "source_id": "UK20",
+    "theme": "D10",
+    "role": "guidance",
+    "statement": "企业可以继续销售和供应可重复使用的电子烟。",
+    "quote": "You can still sell and supply vapes that are reusable.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK20",
+    "theme": "D10",
+    "role": "guidance",
+    "statement": "企业必须安排回收任何一次性电子烟的剩余库存。",
+    "quote": "You must arrange to recycle any leftover stock of single-use vapes.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK20",
+    "theme": "D10",
+    "role": "guidance",
+    "statement": "企业有责任检查其销售或供应的产品合法并符合可重复使用电子烟的定义。",
+    "quote": "It is your responsibility to check the products you sell or supply are legal and meet the definition of a reusable vape.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK20",
+    "theme": "D10",
+    "role": "guidance",
+    "statement": "在检查期间，企业必须协助执法机构并提供其要求的任何信息或证据。",
+    "quote": "You must assist the enforcing authority and provide any information or evidence they ask for during an inspection.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK33",
+    "theme": "D10",
+    "role": "guidance",
+    "statement": "该资料列出参与电子烟和雾化产品监管的各监管机构的联系方式与职责。",
+    "quote": "The information below contains the contact details and responsibilities of each of the regulatory bodies involved in the regulation of e-cigarette and vape products.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK33",
+    "theme": "D10",
+    "role": "guidance",
+    "statement": "在大不列颠、北爱尔兰、欧盟和其他国家/地区设有业务基地的零售商，必须向健康改善与差异办公室注册，才能进行进出北爱尔兰的此类销售。",
+    "quote": "Retailers based in Great Britain, Northern Ireland, the European Union, and other countries must register with the Office for Health Improvement and Disparities at CBS.Tobacco@dhsc.gov.uk to make these types of sales into and out of Northern Ireland.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK33",
+    "theme": "D10",
+    "role": "guidance",
+    "statement": "在英国将电子烟/雾化产品投放市场的公司需要注册为电气和电子设备生产者和电池生产者。",
+    "quote": "Companies that place e-cigarettes/vapes on the market in the UK need to register as an electrical and electronic equipment (EEE) producer and a batteries producer.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UK33",
+    "theme": "D10",
+    "role": "guidance",
+    "statement": "生产者必须注册，以便履行在这些产品成为废弃物后资助收集和处理的法定义务。",
+    "quote": "Producers must register so that they can fulfil their legal obligations to finance collection and treatment of these products once they become waste.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKVIG",
+    "theme": "D04",
+    "role": "guidance",
+    "statement": "《2016年烟草及相关产品条例》第6部分规定电子烟生产者有义务向MHRA提交其拟上市产品的通知。",
+    "quote": "Part 6 of the Tobacco and Related Products Regulations 2016 ( TRPR ) places obligations on the producers of electronic cigarettes including the requirement to submit a notification to the MHRA of such products they intend to market.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKVIG",
+    "theme": "D04",
+    "role": "guidance",
+    "statement": "TRPR第39条规定了电子烟和电子液体（补充容器）生产者的警戒要求。",
+    "quote": "Regulation 39 of the TRPR sets out the vigilance requirements for producers of e-cigarettes and e-liquids (refill containers).",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKVIG",
+    "theme": "D04",
+    "role": "guidance",
+    "statement": "若生产者有理由认为拟供应或已供应的电子烟或补充容器不安全、质量不佳或不符合第6部分规定，则必须按适当情况处理。",
+    "quote": "Where the producer has reason to believe that an electronic cigarette or refill container which it intends to or has supplied is not safe, not of good quality, or fails to conform with Part 6 of the regulations, they must (as appropriate):",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKVIG",
+    "theme": "D04",
+    "role": "guidance",
+    "statement": "收到信息后应迅速审查，以考虑其是否提示产品存在问题以及是否需要采取行动保护公众健康。",
+    "quote": "When information is received, this should be reviewed promptly in order to consider if it suggests any problems with your product and if any action is required to protect public health.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKONL",
+    "theme": "D07",
+    "role": "guidance",
+    "statement": "所有电子烟和尼古丁产品的销售年龄为18岁及以上，向18岁以下的人销售这些产品属犯罪。",
+    "quote": "the age of sale for all vaping and nicotine products will be age 18 and over. It will be an offence to sell these products to a person under the age of 18",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKONL",
+    "theme": "D07",
+    "role": "guidance",
+    "statement": "18岁及以上的人为18岁以下的人购买或试图购买电子烟或尼古丁产品也属犯罪。",
+    "quote": "It will also be an offence for anyone aged 18 or over to buy, or attempt to buy, vaping or nicotine products on behalf of a person under the age of 18.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKONL",
+    "theme": "D07",
+    "role": "guidance",
+    "statement": "免费赠送电子烟或尼古丁产品以促进该产品也属犯罪。",
+    "quote": "it will also be an offence for anyone to: give away a vaping or nicotine product for free where the purpose or effect is to promote the product",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKONL",
+    "theme": "D07",
+    "role": "guidance",
+    "statement": "向未成年人销售电子烟或尼古丁产品的人，在英格兰、威尔士和苏格兰可被处以200英镑的定额罚款；在北爱尔兰经议会批准可处以250英镑定额罚款。",
+    "quote": "If a person commits an offence of selling vaping or nicotine products to an underage person, they can receive an FPN of £200 in England, Wales and Scotland. In Northern Ireland, subject to approval by the Northern Ireland Assembly, a person can receive a £250 FPN for committing this offence.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKNEWS",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "18岁及以上成年人若代18岁以下者购买或试图购买电子烟或尼古丁产品，也将构成犯罪。",
+    "quote": "adults aged 18 or over will also commit an offence if they buy, or attempt to buy, a vaping or nicotine product on behalf of someone under 18.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKNEWS",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "这些措施还禁止商店和在线的大幅促销折扣与推广赠品，以及销售或发放电子烟或尼古丁产品的自动售货机。",
+    "quote": "The measures also prohibit promotional giveaways and substantial promotional discounts in shops and online, alongside vending machines that either sell or dispense vapes or nicotine products.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKNEWS",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "地方当局戒烟服务可继续提供产品，以帮助成年吸烟者戒烟。",
+    "quote": "Local authority stop smoking services can continue providing products to help adult smokers to quit.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKNEWS",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "Trading Standards 将在英格兰主导零售执法，并获得新的定额罚款权力以更快处理违规零售商。",
+    "quote": "Trading Standards will lead retail enforcement in England, supported by new fixed penalty powers which will enable swifter action against rogue retailers.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKFPN",
+    "theme": "D11",
+    "role": "guidance",
+    "statement": "自29 October 2026起，英国各地执法机构将可就烟草制品、草药吸烟制品、卷烟纸以及电子烟和尼古丁制品相关的一系列罪行发出FPN。",
+    "quote": "From 29 October 2026, enforcement authorities across the UK will be able to issue FPNs for a range of offences relating to tobacco products, herbal smoking products, cigarette papers and vaping and nicotine products.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKFPN",
+    "theme": "D11",
+    "role": "guidance",
+    "statement": "在英格兰和威尔士，贸易标准机构将自29 October 2026起可就一系列罪行发出FPN，并取代现有的代理购买FPN制度。",
+    "quote": "In England and Wales, trading standards will be able to issue FPNs for a range of offences from 29 October 2026. This will replace the existing FPN regime for proxy purchasing offences.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKFPN",
+    "theme": "D11",
+    "role": "guidance",
+    "statement": "自2027年1月起，英格兰和威尔士的烟草零售商若未在烟草制品销售点显眼处展示烟草销售年龄标志，可能被发出FPN。",
+    "quote": "From 1 January 2027, tobacco retailers in England and Wales may be issued with an FPN if they fail to display a tobacco age of sale sign in a prominent place that is visible at each point of sale of tobacco products.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKFPN",
+    "theme": "D11",
+    "role": "guidance",
+    "statement": "在英格兰和威尔士，自2027年1月起，向2009年1月1日或之后出生者销售烟草制品、草药吸烟制品或卷烟纸，或代其代理购买此类产品，可能被发出FPN。",
+    "quote": "In England and Wales, from 1 January 2027, a person may be issued with an FPN if they: sell tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009 proxy purchase tobacco products, herbal smoking products or cigarette papers on behalf of anyone born on or after 1 January 2009",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "UKONS",
+    "theme": "D12",
+    "role": "statistics",
+    "statement": "2025年英国18岁及以上人口中约有4.9 million人吸烟，占9.8%。",
+    "quote": "Around 4.9 million people aged 18 years and over (9.8% of the population) smoked cigarettes in the UK in 2025.",
+    "limit": "这是官方统计口径，不能换成零售额。"
+  },
+  {
+    "source_id": "UKONS",
+    "theme": "D12",
+    "role": "statistics",
+    "statement": "相较2024年的10.6%，这延续长期下降趋势。",
+    "quote": "This is a decrease from 2024 (10.6%), which follows a long-term downward trend.",
+    "limit": "这是官方统计口径，不能换成零售额。"
+  },
+  {
+    "source_id": "UKONS",
+    "theme": "D12",
+    "role": "statistics",
+    "statement": "2025年大不列颠16岁及以上成年人中约有5.4 million人每日或偶尔使用电子烟，占9.9%。",
+    "quote": "In Great Britain, around 5.4 million adults aged 16 years and over (9.9%) used an e-cigarette daily or occasionally in 2025, based on the Opinions and Lifestyle Survey (OPN).",
+    "limit": "这是官方统计口径，不能换成零售额。"
+  },
+  {
+    "source_id": "UKONS",
+    "theme": "D12",
+    "role": "statistics",
+    "statement": "2021至2025期间当前吸烟者比例最高的地方当局包括Fenland 18.7%、Blackpool和Kingston upon Hull均为18.5%。",
+    "quote": "The local authorities with the highest prevalence of current smokers in the five-year period 2021 to 2025 were: Fenland with 18.7% Blackpool and Kingston upon Hull both with 18.5%",
+    "limit": "这是官方统计口径，不能换成零售额。"
+  }
+]

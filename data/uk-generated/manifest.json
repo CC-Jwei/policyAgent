@@ -1,0 +1,171 @@
+[
+  {
+    "id": "UK01",
+    "url": "https://www.legislation.gov.uk/ukpga/2026/18/contents",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK03",
+    "url": "https://www.legislation.gov.uk/ukpga/2026/18/part/8/enacted?view=plain",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK14",
+    "url": "https://www.legislation.gov.uk/uksi/2016/507/2026-10-29?view=plain",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK15",
+    "url": "https://www.gov.uk/guidance/e-cigarettes-regulations-for-consumer-products",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK19",
+    "url": "https://www.legislation.gov.uk/uksi/2024/1216/regulation/3",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 3,
+    "reused": true
+  },
+  {
+    "id": "UK11",
+    "url": "https://www.gov.uk/government/calls-for-evidence/tobacco-and-vapes-evidence-to-support-legislation/tobacco-and-vapes-evidence-to-support-legislation",
+    "kind": "consultation",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK07",
+    "url": "https://www.gov.uk/government/consultations/tobacco-and-vapes-packaging-appearance-and-display/tobacco-and-vapes-packaging-appearance-and-display",
+    "kind": "consultation",
+    "status": "ok",
+    "claims": 3,
+    "reused": true
+  },
+  {
+    "id": "UK21",
+    "url": "https://www.legislation.gov.uk/ukpga/2026/11/part/4",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK23",
+    "url": "https://www.gov.uk/guidance/how-vaping-duty-stamps-work",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK24",
+    "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK35",
+    "url": "https://www.legislation.gov.uk/uksi/2026/331/contents",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK06",
+    "url": "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK37",
+    "url": "https://www.gov.uk/guidance/selling-vaping-and-nicotine-products",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK12",
+    "url": "https://www.gov.uk/government/consultations/smoke-free-heated-tobacco-free-and-vape-free-places-in-england/smoke-free-heated-tobacco-free-and-vape-free-places-in-england",
+    "kind": "consultation",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK20",
+    "url": "https://www.gov.uk/guidance/single-use-vapes-ban",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UK33",
+    "url": "https://www.gov.uk/government/publications/mhra-e-cigarette-and-vape-products-regulator-profile/mhra-e-cigarette-and-vape-products-regulator-profile",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UKVIG",
+    "url": "https://www.gov.uk/government/publications/chapter-10-general-advice-on-vigilance-great-britain/general-advice-on-vigilance-electronic-cigarette-devices-and-refill-containers",
+    "kind": "guidance",
+    "bytes": 78194,
+    "chars": 16289,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "UKONL",
+    "url": "https://www.gov.uk/guidance/selling-vaping-and-nicotine-products",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UKNEWS",
+    "url": "https://www.gov.uk/government/news/under-18-sales-ban-extended-to-nicotine-products-and-all-vapes",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UKFPN",
+    "url": "https://www.gov.uk/guidance/tobacco-vaping-and-nicotine-products-fixed-penalty-notices",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "UKONS",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/2025",
+    "kind": "statistics",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "USLIST",
+    "url": "https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/e-cigarettes-vapes-and-other-electronic-nicotine-delivery-systems-ends-authorized-fda",
+    "kind": "guidance",
+    "bytes": 45871,
+    "chars": 11822,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "USKY",
+    "url": "https://law.justia.com/codes/kentucky/chapter-438/section-438-3061/",
+    "kind": "retelling",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USCA",
+    "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB762",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USTN",
+    "url": "https://www.tn.gov/content/dam/tn/revenue/documents/notices/tobacco/25-06tob.pdf",
+    "kind": "guidance",
+    "status": "failed",
+    "error": "浏览器没有通过人机验证"
+  },
+  {
+    "id": "USNY",
+    "url": "https://www.nysenate.gov/legislation/laws/PBH/1399-MM-1",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USDRAFT",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/flavored-electronic-nicotine-delivery-systems-ends-premarket-applications-considerations-related",
+    "kind": "guidance",
+    "bytes": 608584,
+    "chars": 16681,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "USPRI",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enforcement-priorities-certain-new-tobacco-products-marketed-without-premarket-authorization",
+    "kind": "guidance",
+    "bytes": 609181,
+    "chars": 16919,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "USAL",
+    "url": "https://www.revenue.alabama.gov/vapor-products-tax-goes-into-effect-oct-1/",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USUT",
+    "url": "https://tax.utah.gov/business/other-taxes/tobacco/e-cigarette/",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USPACT",
+    "url": "https://uscode.house.gov/us/usc/119-118/t15/s376a/",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USCOURT",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca5-21-60778/pdf/USCOURTS-ca5-21-60778-1.pdf",
+    "kind": "judgment",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USFL",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/569.311",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USSC",
+    "url": "https://www.scstatehouse.gov/code/t44c095",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USHI",
+    "url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2175_CD1_.htm",
+    "kind": "statute",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USIMPORT",
+    "url": "https://www.accessdata.fda.gov/cms_Ia/importalert_1164.html",
+    "kind": "guidance",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  },
+  {
+    "id": "USWARN",
+    "url": "https://www.fda.gov/tobacco-products/labeling-and-warning-statements-tobacco-products/covered-tobacco-products-and-roll-your-own-cigarette-tobacco-labeling-and-warning-statement",
+    "kind": "guidance",
+    "bytes": 50990,
+    "chars": 16480,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "USAD",
+    "url": "https://www.fda.gov/tobacco-products/retail-sales-tobacco-products/selling-tobacco-products-retail-stores",
+    "kind": "guidance",
+    "bytes": 60112,
+    "chars": 21500,
+    "status": "ok",
+    "claims": 4
+  },
+  {
+    "id": "USCDC",
+    "url": "https://www.cdc.gov/pcd/issues/2024/22_0411.htm",
+    "kind": "survey",
+    "status": "ok",
+    "claims": 4,
+    "reused": true
+  }
+]

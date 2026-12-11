@@ -14,3 +14,7 @@ workspaces/
 # 密钥
 .env
 .env.*
+
+# ====== jwei ======
+.cursor/
+jwei/

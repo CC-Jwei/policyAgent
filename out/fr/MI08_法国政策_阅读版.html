@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法国雾化产品｜导向报告</title>
+<style>
+:root{color-scheme:light;--ink:#152e2b;--muted:#4d655e;--line:#d4dfd9;--green:#16624f;--paper:#f3f6f2;--card:#fff;--rust:#9a4e28;--amber:#8a5a22;--blue:#2b6182}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+a{color:#205f58;text-underline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(26px,3vw,40px);line-height:1.28;letter-spacing:-.03em;font-weight:760}
+h2{font-size:clamp(22px,2vw,30px);line-height:1.3;letter-spacing:-.02em}
+h3{font-size:18px;line-height:1.4;margin:0 0 8px}
+.mast{background:#123e36;color:#f5f7ef}
+.mast-in,.layout{max-width:1180px;margin:auto;padding-left:clamp(16px,3vw,40px);padding-right:clamp(16px,3vw,40px)}
+.mast-in{min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mast strong{letter-spacing:.02em}
+.mast span{font-size:13px;color:#d7e6d9}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 196px;gap:22px;padding-top:22px;padding-bottom:48px}
+main{min-width:0}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2vw,28px);margin-bottom:16px}
+.opening{background:transparent;border:0;padding:4px 0 0}
+.kicker{color:#426459;font-size:12px;font-weight:750;letter-spacing:.08em}
+.meta{color:var(--muted);font-size:13px;margin:8px 0 14px}
+.lead{max-width:68ch;margin:8px 0 4px}
+.rail{position:sticky;top:14px;background:#fff;border:1px solid #b8cfc2;border-top:4px solid var(--green);border-radius:12px;padding:12px;max-height:calc(100vh - 28px);overflow:auto}
+.rail a{display:block;text-decoration:none;color:#33534b;padding:5px 7px;border-radius:6px;font-size:13px;line-height:1.45}
+.rail a:hover{background:#e7f1eb;color:#104e3d}
+.rail b{display:block;padding:2px 7px 8px;font-size:13px}
+.tag{font-size:12px;font-weight:720;letter-spacing:.06em;color:#486c60;margin-bottom:6px}
+.signals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.signal{--accent:var(--green);position:relative;display:flex;flex-direction:column;gap:6px;min-width:0;padding:16px 16px 14px 18px;background:#fafcfb;border:1px solid #d3e0d9;border-radius:12px;color:inherit;text-decoration:none}
+.signal::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent);border-radius:12px 0 0 12px}
+.signal[data-tone="stop"]{--accent:var(--rust)}
+.signal[data-tone="watch"]{--accent:var(--amber)}
+.signal[data-tone="market"]{--accent:var(--blue)}
+.signal:hover{border-color:var(--accent)}
+.signal small{font-size:12px;font-weight:720;color:#34564e}
+.signal strong{font-size:clamp(22px,2.2vw,30px);line-height:1.15;letter-spacing:-.03em}
+.signal span{color:#3f514c;font-size:14px;line-height:1.5}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border:1px solid #d9e4de;border-top:3px solid var(--green);border-radius:12px;padding:14px 16px;background:#fff}
+.card.stop{border-top-color:var(--rust)}
+.card.watch{border-top-color:var(--amber)}
+.card.go{border-top-color:var(--green)}
+.card.market{border-top-color:var(--blue)}
+.card p{margin-top:6px;font-size:14.5px}
+.rows{display:grid;grid-template-columns:minmax(8em,15em) 1fr;gap:0;margin-top:10px;font-size:14px}
+.rows dt,.rows dd{margin:0;padding:7px 0;border-top:1px solid var(--line)}
+.rows dt{font-weight:720;color:#355e51}
+.badge{display:inline-block;font-size:12px;font-weight:720;padding:1px 7px;border-radius:999px;background:#e7f1eb;color:#145743}
+.badge.stop{background:#f8ebe4;color:#8a3e1c}
+.badge.watch{background:#f8f0e2;color:#7a4e16}
+.badge.market{background:#e4f0f6;color:#1d4e6a}
+.when{padding:0;margin:12px 0 0}
+.when li{display:grid;grid-template-columns:168px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);list-style:none}
+.when time{font-weight:740;color:#174f40}
+.when b{font-weight:720}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #d9e2dd}
+th{background:#eaf1eb;color:#2f5247;font-weight:700}
+.callout{background:#eff5f0;border-left:3px solid #3c7a65;padding:10px 12px;border-radius:4px;margin-top:12px;font-size:14.5px}
+.src{font-size:12px;color:var(--muted);margin-top:8px}
+.foot{color:var(--muted);font-size:13px}
+blockquote{margin:8px 0 0;padding:8px 12px;border-left:3px solid var(--green);background:#f7faf8;font-size:14px}
+@media(max-width:900px){
+ .layout{display:block}
+ .rail{position:static;margin-bottom:14px}
+ .signals,.grid2{grid-template-columns:1fr}
+}
+@media print{
+ .rail{display:none}
+ .layout{display:block;padding:0}
+ section{break-inside:avoid;border:0;border-top:1px solid #aaa;border-radius:0}
+}
+</style>
+</head>
+<body>
+<header class="mast"><div class="mast-in"><strong>雾化产品政策　／　法国</strong><span>产品方向</span></div></header>
+<div class="layout">
+<main data-report="decision-v1"><section class="opening" id="now"><p class="kicker">给产品决策　／　只写会改变产品的义务</p><h1>储液器或预填充烟弹的体积不得超过2毫升。</h1><p class="lead">页题是一条产品义务。下面只写会改变产品的义务，来源链到原文。</p><p class="meta">使用量、处罚数额和没有产品含义的定义不在这页。本页不对任何具体型号下结论。</p><div class="signals"><a class="signal" data-tone="stop" href="#D02"><small>已公布规则</small><strong>产品形态、容量与分类</strong><span>储液器或预填充烟弹的体积不得超过2毫升。</span></a><a class="signal" data-tone="stop" href="#D03"><small>已公布规则</small><strong>成分、风味与尼古丁</strong><span>储液器或预填充烟弹的容积不得超过2毫升，补充装瓶的容积不得超过10毫升。</span></a><a class="signal" data-tone="stop" href="#D04"><small>已公布规则</small><strong>安全、排放与上市后监督</strong><span>储液器或预填充烟弹容积不得超过2毫升，补充瓶容积不得超过10毫升。</span></a><a class="signal" data-tone="stop" href="#D05"><small>主管部门说明</small><strong>包装、外观与标签</strong><span>电子烟产品的直接或间接宣传或广告被禁止，仅允许经命令授权的专业期刊广告及店内不可从外部看到的张贴。</span></a><a class="signal" data-tone="go" href="#D07"><small>主管部门说明</small><strong>销售渠道与线上交易</strong><span>处理液体烟弹后应仔细洗手，并将其放在儿童接触不到的地方。</span></a><a class="signal" data-tone="stop" href="#D08"><small>主管部门说明</small><strong>广告、促销与赞助</strong><span>禁止直接或间接宣传或广告雾化产品。</span></a><a class="signal" data-tone="watch" href="#D10"><small>新闻或转述</small><strong>电池、回收与环保</strong><span>法律已禁止向未成年人销售，将尼古丁浓度限制在20 mg/ml，并禁止相关广告或推广。</span></a></div></section><section id="D02"><p class="tag">D02</p><h2>产品形态、容量与分类</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>储液器或预填充烟弹的体积不得超过2毫升。</p><p class="src"><a href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000032575627">来源 FR2016</a></p></article></section><section id="D03"><p class="tag">D03</p><h2>成分、风味与尼古丁</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>吸入产品的尼古丁含量不得超过每毫升20毫克。</p><p class="src"><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032547614">来源 FRNIC</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>储液器或预填充烟弹的容积不得超过2毫升，补充装瓶的容积不得超过10毫升。</p><p class="src"><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032547614">来源 FRNIC</a></p></article></section><section id="D04"><p class="tag">D04</p><h2>安全、排放与上市后监督</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>产品尼古丁含量须低于或等于20毫克/毫升。</p><p class="src"><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032547614">来源 FRTECH</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>法定安全装置旨在保护儿童且不可破坏，含尼古丁的电子烟设备和补充瓶须防破损和泄漏。</p><p class="src"><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032547614">来源 FRTECH</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>储液器或预填充烟弹容积不得超过2毫升，补充瓶容积不得超过10毫升。</p><p class="src"><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032547614">来源 FRTECH</a></p></article></section><section id="D05"><p class="tag">D05</p><h2>包装、外观与标签</h2><article class="card stop"><p class="badge stop">主管部门说明</p><p>含尼古丁的电子烟产品在所有包装单位和外包装上必须标注液体完整成分、平均尼古丁含量和每剂量释放量、批号，并重复加贴健康警告。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques">来源 FRPACK</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>电子烟产品的直接或间接宣传或广告被禁止，仅允许经命令授权的专业期刊广告及店内不可从外部看到的张贴。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques">来源 FRPACK</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>包装单位和所有外包装禁止使用会促进电子烟产品或诱使其消费、并对产品特性、健康影响、风险或排放造成错误印象的信息、符号、名称、品牌或图形标志；也禁止暗示产品比其它产品危害更小或旨在减少烟雾某些有害成分影响。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques">来源 FRPACK</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>在互联网上销售电子烟油时，必须附有化学危害相关信息或可读的标签照片。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques">来源 FRPACK</a></p></article></section><section id="D07"><p class="tag">D07</p><h2>销售渠道与线上交易</h2><article class="card go"><p class="badge go">主管部门说明</p><p>处理液体烟弹后应仔细洗手，并将其放在儿童接触不到的地方。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques">来源 FRFAQ</a></p></article></section><section id="D08"><p class="tag">D08</p><h2>广告、促销与赞助</h2><article class="card go"><p class="badge go">主管部门说明</p><p>雾化产品应特别根据其尼古丁含量进行标签标注。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques">来源 FRADS</a></p></article><article class="card go"><p class="badge go">主管部门说明</p><p>含尼古丁的雾化产品在所有包装单位及外包装上须标明完整成分、平均尼古丁含量、批号和健康警示。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques">来源 FRADS</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>禁止直接或间接宣传或广告雾化产品。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques">来源 FRADS</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>禁止在包装上使用促进雾化产品消费或造成误导的信息、符号、名称、商标或图形标志。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vos-questions-nos-reponses-sur-les-cigarettes-electroniques">来源 FRADS</a></p></article></section><section id="D10"><p class="tag">D10</p><h2>电池、回收与环保</h2><article class="card watch"><p class="badge watch">新闻或转述</p><p>法国将在未来几天内禁止一次性电子烟，并停止其销售、制造和分销，以保护青少年免受尼古丁依赖风险并减少环境影响。 这是新闻、转述或镜像，不是主管机关公报原文。</p><p class="src"><a href="https://presse.economie.gouv.fr/interdiction-des-puffs-un-tournant-pour-la-sante-et-lenvironnement/">来源 FRPUFF</a></p></article><article class="card watch"><p class="badge watch">新闻或转述</p><p>关于禁止一次性电子烟的法案由报告员提出，并在国民议会和参议院获得一致通过，该措施属于2023-2027年全国控烟计划。 这是新闻、转述或镜像，不是主管机关公报原文。</p><p class="src"><a href="https://presse.economie.gouv.fr/interdiction-des-puffs-un-tournant-pour-la-sante-et-lenvironnement/">来源 FRPUFF</a></p></article><article class="card watch"><p class="badge watch">新闻或转述</p><p>法律已禁止向未成年人销售，将尼古丁浓度限制在20 mg/ml，并禁止相关广告或推广。 这是新闻、转述或镜像，不是主管机关公报原文。</p><p class="src"><a href="https://presse.economie.gouv.fr/interdiction-des-puffs-un-tournant-pour-la-sante-et-lenvironnement/">来源 FRPUFF</a></p></article><article class="card watch"><p class="badge watch">新闻或转述</p><p>这些产品由塑料、重金属和锂电池制成，难以回收并常常进入自然环境；每年有大量一次性电子烟未经妥善处理被丢弃，造成土壤和水污染。 这是新闻、转述或镜像，不是主管机关公报原文。</p><p class="src"><a href="https://presse.economie.gouv.fr/interdiction-des-puffs-un-tournant-pour-la-sante-et-lenvironnement/">来源 FRPUFF</a></p></article></section><section id="do"><p class="tag">产品动作</p><h2>现在做已经生效的产品义务，其余先等。</h2><div class="grid2"><article class="card go"><h3>现在做</h3><dl class="rows"><dt>产品形态、容量与分类</dt><dd>储液器或预填充烟弹的体积不得超过2毫升。</dd><dt>成分、风味与尼古丁</dt><dd>吸入产品的尼古丁含量不得超过每毫升20毫克。</dd><dt>成分、风味与尼古丁</dt><dd>储液器或预填充烟弹的容积不得超过2毫升，补充装瓶的容积不得超过10毫升。</dd><dt>安全、排放与上市后监督</dt><dd>产品尼古丁含量须低于或等于20毫克/毫升。</dd><dt>安全、排放与上市后监督</dt><dd>法定安全装置旨在保护儿童且不可破坏，含尼古丁的电子烟设备和补充瓶须防破损和泄漏。</dd><dt>安全、排放与上市后监督</dt><dd>储液器或预填充烟弹容积不得超过2毫升，补充瓶容积不得超过10毫升。</dd><dt>包装、外观与标签</dt><dd>含尼古丁的电子烟产品在所有包装单位和外包装上必须标注液体完整成分、平均尼古丁含量和每剂量释放量、批号，并重复加贴健康警告。</dd><dt>包装、外观与标签</dt><dd>电子烟产品的直接或间接宣传或广告被禁止，仅允许经命令授权的专业期刊广告及店内不可从外部看到的张贴。</dd><dt>包装、外观与标签</dt><dd>包装单位和所有外包装禁止使用会促进电子烟产品或诱使其消费、并对产品特性、健康影响、风险或排放造成错误印象的信息、符号、名称、品牌或图形标志；也禁止暗示产品比其它产品危害更小或旨在减少烟雾某些有害成分影响。</dd><dt>包装、外观与标签</dt><dd>在互联网上销售电子烟油时，必须附有化学危害相关信息或可读的标签照片。</dd><dt>销售渠道与线上交易</dt><dd>处理液体烟弹后应仔细洗手，并将其放在儿童接触不到的地方。</dd><dt>广告、促销与赞助</dt><dd>雾化产品应特别根据其尼古丁含量进行标签标注。</dd><dt>广告、促销与赞助</dt><dd>含尼古丁的雾化产品在所有包装单位及外包装上须标明完整成分、平均尼古丁含量、批号和健康警示。</dd><dt>广告、促销与赞助</dt><dd>禁止直接或间接宣传或广告雾化产品。</dd><dt>广告、促销与赞助</dt><dd>禁止在包装上使用促进雾化产品消费或造成误导的信息、符号、名称、商标或图形标志。</dd></dl></article><article class="card watch"><h3>先等</h3><dl class="rows"><dt>市场准入与产品身份</dt><dd>没有会改变产品的义务</dd><dt>消费税与税标</dt><dd>没有会改变产品的义务</dd><dt>未成年人与使用场所</dt><dd>没有会改变产品的义务</dd><dt>电池、回收与环保</dt><dd>法国将在未来几天内禁止一次性电子烟，并停止其销售、制造和分销，以保护青少年免受尼古丁依赖风险并减少环境影响。 这是新闻、转述或镜像，不是主管机关公报原文。</dd><dt>电池、回收与环保</dt><dd>关于禁止一次性电子烟的法案由报告员提出，并在国民议会和参议院获得一致通过，该措施属于2023-2027年全国控烟计划。 这是新闻、转述或镜像，不是主管机关公报原文。</dd><dt>电池、回收与环保</dt><dd>法律已禁止向未成年人销售，将尼古丁浓度限制在20 mg/ml，并禁止相关广告或推广。 这是新闻、转述或镜像，不是主管机关公报原文。</dd><dt>电池、回收与环保</dt><dd>这些产品由塑料、重金属和锂电池制成，难以回收并常常进入自然环境；每年有大量一次性电子烟未经妥善处理被丢弃，造成土壤和水污染。 这是新闻、转述或镜像，不是主管机关公报原文。</dd><dt>执法与处罚</dt><dd>未能下载：FRPEN 未能下载或读取</dd><dt>使用、销量与公共卫生</dt><dd>没有会改变产品的义务</dd></dl></article></div></section><section id="bound"><p class="tag">这页没有说的</p><h2>使用量和处罚数额不在这页。</h2><p class="lead">这页只写会改变产品的义务，来源链到原文。没有逐件实物核验，因此不对具体型号下结论。</p></section></main>
+<aside class="rail"><b>专题</b><a href="#now">页题</a><a href="#D02">产品形态、容量与分类</a><a href="#D03">成分、风味与尼古丁</a><a href="#D04">安全、排放与上市后监督</a><a href="#D05">包装、外观与标签</a><a href="#D07">销售渠道与线上交易</a><a href="#D08">广告、促销与赞助</a><a href="#D10">电池、回收与环保</a><a href="#do">现在做 / 先等</a><a href="#bound">这页没有说的</a></aside>
+</div>
+</body>
+</html>

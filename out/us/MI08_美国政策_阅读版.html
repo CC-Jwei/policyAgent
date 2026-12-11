@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美国雾化产品｜导向报告</title>
+<style>
+:root{color-scheme:light;--ink:#152e2b;--muted:#4d655e;--line:#d4dfd9;--green:#16624f;--paper:#f3f6f2;--card:#fff;--rust:#9a4e28;--amber:#8a5a22;--blue:#2b6182}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+a{color:#205f58;text-underline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(26px,3vw,40px);line-height:1.28;letter-spacing:-.03em;font-weight:760}
+h2{font-size:clamp(22px,2vw,30px);line-height:1.3;letter-spacing:-.02em}
+h3{font-size:18px;line-height:1.4;margin:0 0 8px}
+.mast{background:#123e36;color:#f5f7ef}
+.mast-in,.layout{max-width:1180px;margin:auto;padding-left:clamp(16px,3vw,40px);padding-right:clamp(16px,3vw,40px)}
+.mast-in{min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mast strong{letter-spacing:.02em}
+.mast span{font-size:13px;color:#d7e6d9}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 196px;gap:22px;padding-top:22px;padding-bottom:48px}
+main{min-width:0}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2vw,28px);margin-bottom:16px}
+.opening{background:transparent;border:0;padding:4px 0 0}
+.kicker{color:#426459;font-size:12px;font-weight:750;letter-spacing:.08em}
+.meta{color:var(--muted);font-size:13px;margin:8px 0 14px}
+.lead{max-width:68ch;margin:8px 0 4px}
+.rail{position:sticky;top:14px;background:#fff;border:1px solid #b8cfc2;border-top:4px solid var(--green);border-radius:12px;padding:12px;max-height:calc(100vh - 28px);overflow:auto}
+.rail a{display:block;text-decoration:none;color:#33534b;padding:5px 7px;border-radius:6px;font-size:13px;line-height:1.45}
+.rail a:hover{background:#e7f1eb;color:#104e3d}
+.rail b{display:block;padding:2px 7px 8px;font-size:13px}
+.tag{font-size:12px;font-weight:720;letter-spacing:.06em;color:#486c60;margin-bottom:6px}
+.signals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.signal{--accent:var(--green);position:relative;display:flex;flex-direction:column;gap:6px;min-width:0;padding:16px 16px 14px 18px;background:#fafcfb;border:1px solid #d3e0d9;border-radius:12px;color:inherit;text-decoration:none}
+.signal::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent);border-radius:12px 0 0 12px}
+.signal[data-tone="stop"]{--accent:var(--rust)}
+.signal[data-tone="watch"]{--accent:var(--amber)}
+.signal[data-tone="market"]{--accent:var(--blue)}
+.signal:hover{border-color:var(--accent)}
+.signal small{font-size:12px;font-weight:720;color:#34564e}
+.signal strong{font-size:clamp(22px,2.2vw,30px);line-height:1.15;letter-spacing:-.03em}
+.signal span{color:#3f514c;font-size:14px;line-height:1.5}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border:1px solid #d9e4de;border-top:3px solid var(--green);border-radius:12px;padding:14px 16px;background:#fff}
+.card.stop{border-top-color:var(--rust)}
+.card.watch{border-top-color:var(--amber)}
+.card.go{border-top-color:var(--green)}
+.card.market{border-top-color:var(--blue)}
+.card p{margin-top:6px;font-size:14.5px}
+.rows{display:grid;grid-template-columns:minmax(8em,15em) 1fr;gap:0;margin-top:10px;font-size:14px}
+.rows dt,.rows dd{margin:0;padding:7px 0;border-top:1px solid var(--line)}
+.rows dt{font-weight:720;color:#355e51}
+.badge{display:inline-block;font-size:12px;font-weight:720;padding:1px 7px;border-radius:999px;background:#e7f1eb;color:#145743}
+.badge.stop{background:#f8ebe4;color:#8a3e1c}
+.badge.watch{background:#f8f0e2;color:#7a4e16}
+.badge.market{background:#e4f0f6;color:#1d4e6a}
+.when{padding:0;margin:12px 0 0}
+.when li{display:grid;grid-template-columns:168px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);list-style:none}
+.when time{font-weight:740;color:#174f40}
+.when b{font-weight:720}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #d9e2dd}
+th{background:#eaf1eb;color:#2f5247;font-weight:700}
+.callout{background:#eff5f0;border-left:3px solid #3c7a65;padding:10px 12px;border-radius:4px;margin-top:12px;font-size:14.5px}
+.src{font-size:12px;color:var(--muted);margin-top:8px}
+.foot{color:var(--muted);font-size:13px}
+blockquote{margin:8px 0 0;padding:8px 12px;border-left:3px solid var(--green);background:#f7faf8;font-size:14px}
+@media(max-width:900px){
+ .layout{display:block}
+ .rail{position:static;margin-bottom:14px}
+ .signals,.grid2{grid-template-columns:1fr}
+}
+@media print{
+ .rail{display:none}
+ .layout{display:block;padding:0}
+ section{break-inside:avoid;border:0;border-top:1px solid #aaa;border-radius:0}
+}
+</style>
+</head>
+<body>
+<header class="mast"><div class="mast-in"><strong>雾化产品政策　／　美国</strong><span>产品方向</span></div></header>
+<div class="layout">
+<main data-report="decision-v1"><section class="opening" id="now"><p class="kicker">给产品决策　／　只写会改变产品的义务</p><h1>该法案对所有在批发环节销售或进口到 Alabama 供使用、消费或零售的可消费电子烟产品，按每毫升 10 cents 征收州消费税。</h1><p class="lead">页题是一条产品义务。下面只写会改变产品的义务，来源链到原文。</p><p class="meta">使用量、处罚数额和没有产品含义的定义不在这页。本页不对任何具体型号下结论。</p><div class="signals"><a class="signal" data-tone="go" href="#D01"><small>主管部门说明</small><strong>市场准入与产品身份</strong><span>FDA 已授权 48 种电子烟；在美国只有这些电子烟可以合法销售。</span></a><a class="signal" data-tone="stop" href="#D03"><small>已公布规则</small><strong>成分、风味与尼古丁</strong><span>公共卫生法第1399-MM-1条规定，销售调味产品被禁止，并将“调味”定义为任何拟用于或合理预期用于尼古丁消费的蒸气产品。</span></a><a class="signal" data-tone="go" href="#D05"><small>主管部门说明</small><strong>包装、外观与标签</strong><span>要展示替代警告声明，烟草产品制造商须向FDA提交确认声明，证明产品不含尼古丁且有数据支持。</span></a><a class="signal" data-tone="go" href="#D06"><small>主管部门说明</small><strong>消费税与税标</strong><span>该法案对所有在批发环节销售或进口到 Alabama 供使用、消费或零售的可消费电子烟产品，按每毫升 10 cents 征收州消费税。</span></a><a class="signal" data-tone="go" href="#D08"><small>主管部门说明</small><strong>广告、促销与赞助</strong><span>对于电子烟、烟油或其他ENDS，查验年龄未满30岁购买者的照片ID，且仅向21岁及以上顾客销售。</span></a><a class="signal" data-tone="stop" href="#D09"><small>已公布规则</small><strong>未成年人与使用场所</strong><span>自2027年1月1日起，任何人或实体在州内销售、要约销售或分销销售一次性电子烟设备均属违法。</span></a></div></section><section id="D01"><p class="tag">D01</p><h2>市场准入与产品身份</h2><article class="card go"><p class="badge go">主管部门说明</p><p>FDA 已授权 48 种电子烟；在美国只有这些电子烟可以合法销售。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/e-cigarettes-vapes-and-other-electronic-nicotine-delivery-systems-ends-authorized-fda">来源 USLIST</a></p></article><article class="card go"><p class="badge go">主管部门说明</p><p>FDA 打算在电子烟授权当天用新产品更新 www.fda.gov/authorizedecigs；这是任何新授权电子烟首次列出的地方。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/e-cigarettes-vapes-and-other-electronic-nicotine-delivery-systems-ends-authorized-fda">来源 USLIST</a></p></article><article class="card go"><p class="badge go">主管部门说明</p><p>FDA 的可搜索烟草产品数据库是可合法销售的烟草产品的最全面列表；FDA 打算在授权后次日添加新授权的电子烟。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/e-cigarettes-vapes-and-other-electronic-nicotine-delivery-systems-ends-authorized-fda">来源 USLIST</a></p></article><article class="card watch"><p class="badge watch">新闻或转述</p><p>在 Commonwealth 内，个人、商号或公司不得在未先取得由该部门颁发的烟草、尼古丁或蒸气产品许可证的情况下，在任何场所作为零售商销售替代尼古丁产品、烟草产品或获批尼古丁蒸气产品。 这是新闻、转述或镜像，不是主管机关公报原文。</p><p class="src"><a href="https://law.justia.com/codes/kentucky/chapter-438/section-438-3061/">来源 USKY</a></p></article></section><section id="D03"><p class="tag">D03</p><h2>成分、风味与尼古丁</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>公共卫生法第1399-MM-1条规定，销售调味产品被禁止，并将“调味”定义为任何拟用于或合理预期用于尼古丁消费的蒸气产品。</p><p class="src"><a href="https://www.nysenate.gov/legislation/laws/PBH/1399-MM-1">来源 USNY</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>本条将“调味”定义为任何拟用于或合理预期用于尼古丁消费的蒸气产品，具有烟草以外可辨别的味道或香气。</p><p class="src"><a href="https://www.nysenate.gov/legislation/laws/PBH/1399-MM-1">来源 USNY</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>蒸气产品经销商及其代理人或雇员不得在本州零售销售或要约销售任何拟用于或合理预期用于尼古丁消费的调味蒸气产品。</p><p class="src"><a href="https://www.nysenate.gov/legislation/laws/PBH/1399-MM-1">来源 USNY</a></p></article></section><section id="D05"><p class="tag">D05</p><h2>包装、外观与标签</h2><article class="card go"><p class="badge go">主管部门说明</p><p>要展示替代警告声明，烟草产品制造商须向FDA提交确认声明，证明产品不含尼古丁且有数据支持。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.fda.gov/tobacco-products/labeling-and-warning-statements-tobacco-products/covered-tobacco-products-and-roll-your-own-cigarette-tobacco-labeling-and-warning-statement">来源 USWARN</a></p></article><article class="card go"><p class="badge go">主管部门说明</p><p>不含烟草或尼古丁且非源自烟草或尼古丁的烟草产品不属于受涵盖烟草产品，无需携带成瘾警告或提交替代声明的自认证。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.fda.gov/tobacco-products/labeling-and-warning-statements-tobacco-products/covered-tobacco-products-and-roll-your-own-cigarette-tobacco-labeling-and-warning-statement">来源 USWARN</a></p></article></section><section id="D06"><p class="tag">D06</p><h2>消费税与税标</h2><article class="card go"><p class="badge go">主管部门说明</p><p>根据 Act 2025-377，新的州消费税将于 Oct. 1, 2026 对可消费电子烟产品生效。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.revenue.alabama.gov/vapor-products-tax-goes-into-effect-oct-1/">来源 USAL</a></p></article><article class="card go"><p class="badge go">主管部门说明</p><p>该法案对所有在批发环节销售或进口到 Alabama 供使用、消费或零售的可消费电子烟产品，按每毫升 10 cents 征收州消费税。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.revenue.alabama.gov/vapor-products-tax-goes-into-effect-oct-1/">来源 USAL</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>销售可消费电子烟产品的批发商和注册零售商负责收取和缴纳该税，并且必须从 Alabama Department of Revenue 获得 Vapor Products Tax License。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.revenue.alabama.gov/vapor-products-tax-goes-into-effect-oct-1/">来源 USAL</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>Vapor Products Tax 必须在每月第 20 天报告并缴纳上一日历月的活动税款；按时提交并缴纳申报和税款可享受 4.75% 折扣。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.revenue.alabama.gov/vapor-products-tax-goes-into-effect-oct-1/">来源 USAL</a></p></article><article class="card go"><p class="badge go">主管部门说明</p><p>批发商、分销商和零售商经营电子烟及尼古丁产品，除必需的当地许可证外，还须获得犹他州税务委员会许可。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://tax.utah.gov/business/other-taxes/tobacco/e-cigarette/">来源 USUT</a></p></article><article class="card go"><p class="badge go">主管部门说明</p><p>进口电子烟产品者在犹他州首次收货时须缴税，税率为制造商销售价格的71%，并须以电子方式缴纳。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://tax.utah.gov/business/other-taxes/tobacco/e-cigarette/">来源 USUT</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>电子烟产品必须从持牌分销商处购买。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://tax.utah.gov/business/other-taxes/tobacco/e-cigarette/">来源 USUT</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>不得在本州销售或要约销售未列入电子烟产品注册表的电子烟产品。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://tax.utah.gov/business/other-taxes/tobacco/e-cigarette/">来源 USUT</a></p></article></section><section id="D08"><p class="tag">D08</p><h2>广告、促销与赞助</h2><article class="card go"><p class="badge go">主管部门说明</p><p>对于电子烟、烟油或其他ENDS，查验年龄未满30岁购买者的照片ID，且仅向21岁及以上顾客销售。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.fda.gov/tobacco-products/retail-sales-tobacco-products/selling-tobacco-products-retail-stores">来源 USAD</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>不得在21岁以下人员在场或允许进入的自动售货机中销售电子烟、烟油或其他ENDS。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.fda.gov/tobacco-products/retail-sales-tobacco-products/selling-tobacco-products-retail-stores">来源 USAD</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>不得向消费者赠送电子烟、烟油或其他ENDS的免费样品，包括其任何部件。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.fda.gov/tobacco-products/retail-sales-tobacco-products/selling-tobacco-products-retail-stores">来源 USAD</a></p></article><article class="card stop"><p class="badge stop">主管部门说明</p><p>不得销售或分销没有包装健康警告声明的电子烟、烟油或其他ENDS。 这是主管部门说明，不是法律条文本身。</p><p class="src"><a href="https://www.fda.gov/tobacco-products/retail-sales-tobacco-products/selling-tobacco-products-retail-stores">来源 USAD</a></p></article></section><section id="D09"><p class="tag">D09</p><h2>未成年人与使用场所</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>总检察长获授权制定规则，建立吸引未成年人的尼古丁吸入装置目录。</p><p class="src"><a href="https://www.flsenate.gov/Laws/Statutes/2026/569.311">来源 USFL</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>尼古丁吸入装置若具有对未成年人显著吸引且相较合法用户利益的特征，则视为吸引未成年人并应列入目录。</p><p class="src"><a href="https://www.flsenate.gov/Laws/Statutes/2026/569.311">来源 USFL</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>本州任何人无权要求他人接受任何形式的检测，以确定其体内是否含有尼古丁或其他烟草残留。</p><p class="src"><a href="https://www.scstatehouse.gov/code/t44c095">来源 USSC</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>自2027年1月1日起，任何人或实体在州内销售、要约销售或分销销售一次性电子烟设备均属违法。</p><p class="src"><a href="https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2175_CD1_.htm">来源 USHI</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>一次性电子烟设备不包括根据美国食品药品监督管理局依美国法典第21篇第387j条签发的营销授权令获准销售的产品。</p><p class="src"><a href="https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2175_CD1_.htm">来源 USHI</a></p></article></section><section id="do"><p class="tag">产品动作</p><h2>现在做已经生效的产品义务，其余先等。</h2><div class="grid2"><article class="card go"><h3>现在做</h3><dl class="rows"><dt>市场准入与产品身份</dt><dd>FDA 已授权 48 种电子烟；在美国只有这些电子烟可以合法销售。</dd><dt>市场准入与产品身份</dt><dd>FDA 打算在电子烟授权当天用新产品更新 www.fda.gov/authorizedecigs；这是任何新授权电子烟首次列出的地方。</dd><dt>市场准入与产品身份</dt><dd>FDA 的可搜索烟草产品数据库是可合法销售的烟草产品的最全面列表；FDA 打算在授权后次日添加新授权的电子烟。</dd><dt>成分、风味与尼古丁</dt><dd>公共卫生法第1399-MM-1条规定，销售调味产品被禁止，并将“调味”定义为任何拟用于或合理预期用于尼古丁消费的蒸气产品。</dd><dt>成分、风味与尼古丁</dt><dd>本条将“调味”定义为任何拟用于或合理预期用于尼古丁消费的蒸气产品，具有烟草以外可辨别的味道或香气。</dd><dt>成分、风味与尼古丁</dt><dd>蒸气产品经销商及其代理人或雇员不得在本州零售销售或要约销售任何拟用于或合理预期用于尼古丁消费的调味蒸气产品。</dd><dt>包装、外观与标签</dt><dd>要展示替代警告声明，烟草产品制造商须向FDA提交确认声明，证明产品不含尼古丁且有数据支持。</dd><dt>包装、外观与标签</dt><dd>不含烟草或尼古丁且非源自烟草或尼古丁的烟草产品不属于受涵盖烟草产品，无需携带成瘾警告或提交替代声明的自认证。</dd><dt>消费税与税标</dt><dd>根据 Act 2025-377，新的州消费税将于 Oct. 1, 2026 对可消费电子烟产品生效。</dd><dt>消费税与税标</dt><dd>该法案对所有在批发环节销售或进口到 Alabama 供使用、消费或零售的可消费电子烟产品，按每毫升 10 cents 征收州消费税。</dd><dt>消费税与税标</dt><dd>销售可消费电子烟产品的批发商和注册零售商负责收取和缴纳该税，并且必须从 Alabama Department of Revenue 获得 Vapor Products Tax License。</dd><dt>消费税与税标</dt><dd>Vapor Products Tax 必须在每月第 20 天报告并缴纳上一日历月的活动税款；按时提交并缴纳申报和税款可享受 4.75% 折扣。</dd><dt>消费税与税标</dt><dd>批发商、分销商和零售商经营电子烟及尼古丁产品，除必需的当地许可证外，还须获得犹他州税务委员会许可。</dd><dt>消费税与税标</dt><dd>进口电子烟产品者在犹他州首次收货时须缴税，税率为制造商销售价格的71%，并须以电子方式缴纳。</dd><dt>消费税与税标</dt><dd>电子烟产品必须从持牌分销商处购买。</dd><dt>消费税与税标</dt><dd>不得在本州销售或要约销售未列入电子烟产品注册表的电子烟产品。</dd><dt>广告、促销与赞助</dt><dd>对于电子烟、烟油或其他ENDS，查验年龄未满30岁购买者的照片ID，且仅向21岁及以上顾客销售。</dd><dt>广告、促销与赞助</dt><dd>不得在21岁以下人员在场或允许进入的自动售货机中销售电子烟、烟油或其他ENDS。</dd><dt>广告、促销与赞助</dt><dd>不得向消费者赠送电子烟、烟油或其他ENDS的免费样品，包括其任何部件。</dd><dt>广告、促销与赞助</dt><dd>不得销售或分销没有包装健康警告声明的电子烟、烟油或其他ENDS。</dd><dt>未成年人与使用场所</dt><dd>总检察长获授权制定规则，建立吸引未成年人的尼古丁吸入装置目录。</dd><dt>未成年人与使用场所</dt><dd>尼古丁吸入装置若具有对未成年人显著吸引且相较合法用户利益的特征，则视为吸引未成年人并应列入目录。</dd><dt>未成年人与使用场所</dt><dd>本州任何人无权要求他人接受任何形式的检测，以确定其体内是否含有尼古丁或其他烟草残留。</dd><dt>未成年人与使用场所</dt><dd>自2027年1月1日起，任何人或实体在州内销售、要约销售或分销销售一次性电子烟设备均属违法。</dd><dt>未成年人与使用场所</dt><dd>一次性电子烟设备不包括根据美国食品药品监督管理局依美国法典第21篇第387j条签发的营销授权令获准销售的产品。</dd></dl></article><article class="card watch"><h3>先等</h3><dl class="rows"><dt>市场准入与产品身份</dt><dd>在 Commonwealth 内，个人、商号或公司不得在未先取得由该部门颁发的烟草、尼古丁或蒸气产品许可证的情况下，在任何场所作为零售商销售替代尼古丁产品、烟草产品或获批尼古丁蒸气产品。 这是新闻、转述或镜像，不是主管机关公报原文。</dd><dt>产品形态、容量与分类</dt><dd>未能下载：USTN 未能下载或读取</dd><dt>安全、排放与上市后监督</dt><dd>没有会改变产品的义务</dd><dt>销售渠道与线上交易</dt><dd>没有会改变产品的义务</dd><dt>电池、回收与环保</dt><dd>没有会改变产品的义务</dd><dt>执法与处罚</dt><dd>没有会改变产品的义务</dd><dt>使用、销量与公共卫生</dt><dd>没有会改变产品的义务</dd></dl></article></div></section><section id="bound"><p class="tag">这页没有说的</p><h2>使用量和处罚数额不在这页。</h2><p class="lead">这页只写会改变产品的义务，来源链到原文。没有逐件实物核验，因此不对具体型号下结论。</p></section></main>
+<aside class="rail"><b>专题</b><a href="#now">页题</a><a href="#D01">市场准入与产品身份</a><a href="#D03">成分、风味与尼古丁</a><a href="#D05">包装、外观与标签</a><a href="#D06">消费税与税标</a><a href="#D08">广告、促销与赞助</a><a href="#D09">未成年人与使用场所</a><a href="#do">现在做 / 先等</a><a href="#bound">这页没有说的</a></aside>
+</div>
+</body>
+</html>

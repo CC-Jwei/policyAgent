@@ -1,0 +1,250 @@
+[
+  {
+    "source_id": "FR15",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "该摘录把第 L3513-15 条标识为《公共卫生法典》的条款。",
+    "quote": "Article L3513-15 - Code de la santé publique",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FR15",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "该条属于“产品介绍”小节，该小节涵盖第 L3513-15 条至第 L3513-18 条。",
+    "quote": "Sous-section 2 : Présentation du produit (Articles L3513-15 à L3513-18)",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FR15",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "该条在 2026 年 12 月 11 日处于现行有效状态。",
+    "quote": "En vigueur au 11/12/2026",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FR15",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "该条标注的最后修改日期为 29 juin 2018。",
+    "quote": "Dernière modification : 29 juin 2018",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FR2016",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "储液器或预填充烟弹的体积不得超过2毫升。",
+    "quote": "Le volume des réservoirs ou des cartouches pré-remplis mentionné à l' article L. 3513-15 du code de la santé publique ne peut excéder 2 millilitres.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FR2016",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "补充瓶的体积不得超过10毫升。",
+    "quote": "Le volume des flacons de recharge mentionnés au même article ne peut excéder 10 millilitres.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FRTECH",
+    "theme": "D04",
+    "role": "statute",
+    "statement": "产品尼古丁含量须低于或等于20毫克/毫升。",
+    "quote": "La teneur en nicotine des produits du vapotage mentionnée au deuxième alinéa de l'article L. 3513-8 du code de la santé publique est inférieure ou égale à 20 milligrammes par millilitre.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FRTECH",
+    "theme": "D04",
+    "role": "statute",
+    "statement": "法定安全装置旨在保护儿童且不可破坏，含尼古丁的电子烟设备和补充瓶须防破损和泄漏。",
+    "quote": "Le dispositif de sûreté mentionné à l'article L. 3513-9 du code de la santé publique est destiné à protéger les enfants. Ce dispositif est inviolable. Lorsqu'ils contiennent de la nicotine, les dispositifs électroniques de vapotage et les flacons de recharge sont protégés contre le bris et les fuites, quels que soient les matériaux utilisés.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FRTECH",
+    "theme": "D04",
+    "role": "statute",
+    "statement": "储液器或预填充烟弹容积不得超过2毫升，补充瓶容积不得超过10毫升。",
+    "quote": "Le volume des réservoirs ou des cartouches pré-remplis mentionné à l'article L. 3513-15 du code de la santé publique ne peut excéder 2 millilitres. Le volume des flacons de recharge mentionnés au même article ne peut excéder 10 millilitres.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FRTECH",
+    "theme": "D04",
+    "role": "statute",
+    "statement": "法定强制标示须以法语印刷，并使用便于消费者阅读且大小与包装单元或外包装相称的字体。",
+    "quote": "I. - Les mentions obligatoires prévues aux 1° à 4° de l'article L. 3513-16 du code de la santé publique sont imprimées : a) En français ; b) Dans une police qui leur permette d'être lisibles pour les consommateurs et dont la taille est proportionnée à celle de l'unité de conditionnement ou de l'emballage extérieur.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FRFAQ",
+    "theme": "D07",
+    "role": "guidance",
+    "statement": "使用产品时应遵守产品上标明的所有使用建议。",
+    "quote": "Respectez toutes les recommandations d’utilisation figurant sur le produit.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRFAQ",
+    "theme": "D07",
+    "role": "guidance",
+    "statement": "处理液体烟弹后应仔细洗手，并将其放在儿童接触不到的地方。",
+    "quote": "Lavez vous les mains soigneusement après toute manipulation des recharges liquides et conservez-les hors de portée des enfants.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRFAQ",
+    "theme": "D07",
+    "role": "guidance",
+    "statement": "注意充电电池的爆炸风险，不要将其放在衣物中运输，应保持清洁干燥并放在保护盒中。",
+    "quote": "Attention aux risques d’explosion des batteries de recharge : ne pas les transporter dans un vêtement ; les garder propres et sèches dans un étui de protection ; éviter tout contact avec des pièces métalliques (clés, pièces de monnaie, etc.) ou avec des liquides ;",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRFAQ",
+    "theme": "D07",
+    "role": "guidance",
+    "statement": "如果购买互联网产品，应检查网站是否标明混合物商业名称或名称、供应商名称和联系方式、产品危险性质、谨慎建议以及数量。",
+    "quote": "Si vous achetez vos produits sur internet, vérifiez que le site indique le nom commercial ou la désignation du mélange, le nom et les coordonnées du fournisseur, le caractère dangereux du produit et les conseils de prudence, la quantité.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRNIC",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "吸入产品的尼古丁含量不得超过每毫升20毫克。",
+    "quote": "La teneur en nicotine des produits du vapotage mentionnée au deuxième alinéa de l'article L. 3513-8 du code de la santé publique est inférieure ou égale à 20 milligrammes par millilitre.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FRNIC",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "安全装置旨在保护儿童，并且不可破坏。",
+    "quote": "Le dispositif de sûreté mentionné à l'article L. 3513-9 du code de la santé publique est destiné à protéger les enfants. Ce dispositif est inviolable.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FRNIC",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "储液器或预填充烟弹的容积不得超过2毫升，补充装瓶的容积不得超过10毫升。",
+    "quote": "Le volume des réservoirs ou des cartouches pré-remplis mentionné à l'article L. 3513-15 du code de la santé publique ne peut excéder 2 millilitres. Le volume des flacons de recharge mentionnés au même article ne peut excéder 10 millilitres.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FRNIC",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "《公共卫生法典》L.3513-16条第1至4项规定的强制性标识必须用法语印制。",
+    "quote": "I. - Les mentions obligatoires prévues aux 1° à 4° de l'article L. 3513-16 du code de la santé publique sont imprimées : a) En français ;",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FRADS",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "雾化产品应特别根据其尼古丁含量进行标签标注。",
+    "quote": "Les produits de vapotage doivent notamment être étiquetés en fonction de leur teneur en nicotine de la façon suivante",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRADS",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "含尼古丁的雾化产品在所有包装单位及外包装上须标明完整成分、平均尼古丁含量、批号和健康警示。",
+    "quote": "Mentions obligatoires sur toutes les unités de conditionnement et tous les emballages extérieurs de produits du vapotage contenant de la nicotine : - La composition intégrale du liquide contenant de la nicotine (tous les ingrédients par ordre décroissant de leur poids) ; - La teneur moyenne en nicotine et de la quantité diffusée par dose ; - Le numéro de lot ; - L'avertissement sanitaire suivant, apposé deux fois, y compris sur les étiquettes enroulantes.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRADS",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "禁止直接或间接宣传或广告雾化产品。",
+    "quote": "L’interdiction de la propagande ou la publicité, directe ou indirecte, en faveur des produits du vapotage est issue de l’article L. 3513-4 du code de la santé publique.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRADS",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "禁止在包装上使用促进雾化产品消费或造成误导的信息、符号、名称、商标或图形标志。",
+    "quote": "Sont interdits tous les messages, symboles, noms, marques de produits ou de services, signes figuratifs qui : contribuent à la promotion des produits du vapotage ou incitent à leur consommation en donnant une impression erronée quant aux caractéristiques, effets sur la santé, risques ou émissions du produit ;",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRPACK",
+    "theme": "D05",
+    "role": "guidance",
+    "statement": "含尼古丁的电子烟产品在所有包装单位和外包装上必须标注液体完整成分、平均尼古丁含量和每剂量释放量、批号，并重复加贴健康警告。",
+    "quote": "Mentions obligatoires sur toutes les unités de conditionnement et tous les emballages extérieurs de produits du vapotage contenant de la nicotine : - La composition intégrale du liquide contenant de la nicotine (tous les ingrédients par ordre décroissant de leur poids) ; - La teneur moyenne en nicotine et de la quantité diffusée par dose ; - Le numéro de lot ; - L'avertissement sanitaire suivant, apposé deux fois, y compris sur les étiquettes enroulantes.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRPACK",
+    "theme": "D05",
+    "role": "guidance",
+    "statement": "电子烟产品的直接或间接宣传或广告被禁止，仅允许经命令授权的专业期刊广告及店内不可从外部看到的张贴。",
+    "quote": "L’interdiction de la propagande ou la publicité, directe ou indirecte, en faveur des produits du vapotage est issue de l’article L. 3513-4 du code de la santé publique. Les seules publicités autorisées sont celles dans les revues professionnelles autorisées par arrêté et les affichettes (à l’exclusion de tout autre support) en magasin non visibles de l’extérieur.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRPACK",
+    "theme": "D05",
+    "role": "guidance",
+    "statement": "包装单位和所有外包装禁止使用会促进电子烟产品或诱使其消费、并对产品特性、健康影响、风险或排放造成错误印象的信息、符号、名称、品牌或图形标志；也禁止暗示产品比其它产品危害更小或旨在减少烟雾某些有害成分影响。",
+    "quote": "Mentions interdites sur les unités de conditionnement et tout emballage extérieur Sont interdits tous les messages, symboles, noms, marques de produits ou de services, signes figuratifs qui : contribuent à la promotion des produits du vapotage ou incitent à leur consommation en donnant une impression erronée quant aux caractéristiques, effets sur la santé, risques ou émissions du produit ; suggèrent que le produit est moins nocif que d'autres ou vise à réduire l'effet de certains composants nocifs de la fumée ou présente des propriétés vitalisantes, énergisantes, curatives, rajeunissantes, naturelles, biologiques ou a des effets bénéfiques sur la santé ou le mode de vie ;",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRPACK",
+    "theme": "D05",
+    "role": "guidance",
+    "statement": "在互联网上销售电子烟油时，必须附有化学危害相关信息或可读的标签照片。",
+    "quote": "Lorsqu’ils sont mis en vente sur internet les liquides de vapotage doivent être accompagnés des informations relatives aux dangers chimiques ou d’une photographie lisible de l’étiquette.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "FRMIN",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "该章节标题为 Chapitre III : Produits du vapotage，涵盖 Articles L3513-1 à L3513-19。",
+    "quote": "Chapitre III : Produits du vapotage (Articles L3513-1 à L3513-19)",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "FRPUFF",
+    "theme": "D10",
+    "role": "retelling",
+    "statement": "法国将在未来几天内禁止一次性电子烟，并停止其销售、制造和分销，以保护青少年免受尼古丁依赖风险并减少环境影响。",
+    "quote": "Les cigarettes électroniques jetables, ou « puffs », seront interdites en France dans les prochains jours. Leur vente, fabrication et distribution ne seront plus autorisées afin de protéger les jeunes des risques de dépendance à la nicotine et de réduire leur impact environnemental.",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  },
+  {
+    "source_id": "FRPUFF",
+    "theme": "D10",
+    "role": "retelling",
+    "statement": "关于禁止一次性电子烟的法案由报告员提出，并在国民议会和参议院获得一致通过，该措施属于2023-2027年全国控烟计划。",
+    "quote": "La proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique, portée par les députés rapporteurs Khalifé KHALIFE et Michel LAUZZANA, a été adoptée à l’unanimité par l’Assemblée nationale et le Sénat. Cette mesure s’inscrit dans le Programme National de Lutte contre le Tabac 2023-2027.",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  },
+  {
+    "source_id": "FRPUFF",
+    "theme": "D10",
+    "role": "retelling",
+    "statement": "法律已禁止向未成年人销售，将尼古丁浓度限制在20 mg/ml，并禁止相关广告或推广。",
+    "quote": "La loi interdit déjà la vente aux mineurs, limite le taux de nicotine à 20 mg/ml et proscrit toute publicité ou promotion en faveur de ces produits.",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  },
+  {
+    "source_id": "FRPUFF",
+    "theme": "D10",
+    "role": "retelling",
+    "statement": "这些产品由塑料、重金属和锂电池制成，难以回收并常常进入自然环境；每年有大量一次性电子烟未经妥善处理被丢弃，造成土壤和水污染。",
+    "quote": "Fabriquées à partir de plastique, de métaux lourds et de batteries au lithium, elles sont difficiles à recycler et finissent trop souvent dans la nature. Chaque année, des millions de puffs sont jetées sans être traitées correctement, contribuant à la pollution des sols et des eaux.",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  }
+]

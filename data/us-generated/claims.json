@@ -1,0 +1,546 @@
+[
+  {
+    "source_id": "USLIST",
+    "theme": "D01",
+    "role": "guidance",
+    "statement": "FDA 已授权 48 种电子烟；在美国只有这些电子烟可以合法销售。",
+    "quote": "There are 48 e-cigarettes authorized by the FDA. These are the only e-cigarettes that may be lawfully sold in the United States.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USLIST",
+    "theme": "D01",
+    "role": "guidance",
+    "statement": "这些产品虽获准在美国销售，但不意味着这些产品安全，也不是“FDA 批准”；所有烟草产品有害且可能成瘾，不使用烟草产品的人不应开始使用。",
+    "quote": "While these products are authorized to be sold in the United States, it does not mean these products are safe, nor are they “FDA approved.” All tobacco products are harmful and potentially addictive. Those who do not use tobacco products shouldn’t start.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USLIST",
+    "theme": "D01",
+    "role": "guidance",
+    "statement": "FDA 打算在电子烟授权当天用新产品更新 www.fda.gov/authorizedecigs；这是任何新授权电子烟首次列出的地方。",
+    "quote": "FDA intends to update www.fda.gov/authorizedecigs with new products the day of an e-cigarette authorization. This is the first place any new authorized e-cigarettes will be listed.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USLIST",
+    "theme": "D01",
+    "role": "guidance",
+    "statement": "FDA 的可搜索烟草产品数据库是可合法销售的烟草产品的最全面列表；FDA 打算在授权后次日添加新授权的电子烟。",
+    "quote": "FDA’s Searchable Tobacco Products Database is the most comprehensive listing of tobacco products that can be legally sold. FDA intends to add newly authorized e-cigarettes the day after an authorization.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USKY",
+    "theme": "D01",
+    "role": "retelling",
+    "statement": "在 Commonwealth 内，个人、商号或公司不得在未先取得由该部门颁发的烟草、尼古丁或蒸气产品许可证的情况下，在任何场所作为零售商销售替代尼古丁产品、烟草产品或获批尼古丁蒸气产品。",
+    "quote": "A person, firm, or corporation shall not operate as a retailer selling alternative nicotine products, tobacco products, or authorized nicotine vapor products in or on any premises in the Commonwealth without first obtaining a tobacco, nicotine, or vapor product license issued by the department.",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  },
+  {
+    "source_id": "USKY",
+    "theme": "D01",
+    "role": "retelling",
+    "statement": "任何人若本人或通过他人，直接或间接违反该节 (1) 款，将适用 KRS 243.990(2) 中的处罚。",
+    "quote": "Any person who, by himself or herself or through another, directly or indirectly, violates subsection (1) of this section shall be subject to the penalties in KRS 243.990(2).",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  },
+  {
+    "source_id": "USKY",
+    "theme": "D01",
+    "role": "retelling",
+    "statement": "该条文生效日期为 2026 年 1 月 1 日。",
+    "quote": "Effective: January 1, 2026",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  },
+  {
+    "source_id": "USKY",
+    "theme": "D01",
+    "role": "retelling",
+    "statement": "该条文由 2025 年 Ky. Acts 第 78 章第 4 节创设，自 2026 年 1 月 1 日生效。",
+    "quote": "Created 2025 Ky. Acts ch. 78, sec. 4, effective January 1, 2026.",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  },
+  {
+    "source_id": "USCA",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "本法案规定，自2027年1月1日起，禁止个人在本州进口或制造用于销售的新型或翻新的一次性电池嵌入式蒸气吸入装置。",
+    "quote": "This bill would prohibit, beginning January 1, 2027, a person from importing or manufacturing for sale in this state a new or refurbished disposable, battery-embedded vapor inhalation device",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USCA",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "本法案规定，自2028年1月1日起，禁止个人在本州销售、分销或要约销售新型或翻新的一次性电池嵌入式蒸气吸入装置。",
+    "quote": "and, beginning January 1, 2028, a person from selling, distributing, or offering for sale a new or refurbished disposable, battery-embedded vapor inhalation device in this state.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USCA",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "本法案授权市、县、市县或州执行上述禁止规定，并可对违反者处以包括首次违规500美元在内的民事罚款。",
+    "quote": "This bill would authorize a city, a county, a city and county, or the state, to enforce the above-described disposable, battery-embedded vapor inhalation device prohibition and to impose civil liability on a person or entity in violation of the prohibition in specified fine amounts, including $500 for the first violation.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USCA",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "本法案规定，违反上述一次性电池嵌入式蒸气吸入装置禁止规定的人构成违规，可处不超过500美元的罚款。",
+    "quote": "The bill would make any person who violates the above-described disposable battery-embedded vapor inhalation device prohibition guilty of an infraction punishable by a fine of not more than $500.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USNY",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "公共卫生法第1399-MM-1条规定，销售调味产品被禁止，并将“调味”定义为任何拟用于或合理预期用于尼古丁消费的蒸气产品。",
+    "quote": "Public Health (PBH) CHAPTER 45, ARTICLE 13-F § 1399-mm-1. Sale of flavored products prohibited. 1. For the purposes of this section \"flavored\" shall mean any vapor product intended or reasonably expected to be used with or for the consumption of nicotine",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USNY",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "本条将“调味”定义为任何拟用于或合理预期用于尼古丁消费的蒸气产品，具有烟草以外可辨别的味道或香气。",
+    "quote": "1. For the purposes of this section \"flavored\" shall mean any vapor product intended or reasonably expected to be used with or for the consumption of nicotine, with a distinguishable taste or aroma, other than the taste or aroma of tobacco",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USNY",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "蒸气产品经销商及其代理人或雇员不得在本州零售销售或要约销售任何拟用于或合理预期用于尼古丁消费的调味蒸气产品。",
+    "quote": "2. No vapor products dealer, or any agent or employee of a vapor products dealer, shall sell or offer for sale at retail in the state any flavored vapor product intended or reasonably expected to be used with or for the consumption of nicotine.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USNY",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "违反该条的蒸气产品经销商，可就每包调味蒸气产品被处以民事罚款。",
+    "quote": "3. Any vapor products dealer, or any agent or employee of a vapor products dealer, who violates the provisions of this section shall be subject to a civil penalty of not more than one hundred dollars for each individual package of flavored vapor product intended or reasonably expected to be used with or for the consumption of nicotine sold or offered for sale",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USDRAFT",
+    "theme": "D03",
+    "role": "guidance",
+    "statement": "该文件题为 Flavored Electronic Nicotine Delivery Systems (ENDS) Premarket Applications – Considerations Related to Youth Risk，是面向行业的 March 2026 草案指南。",
+    "quote": "Flavored Electronic Nicotine Delivery Systems (ENDS) Premarket Applications – Considerations Related to Youth Risk Draft Guidance for Industry March 2026",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USDRAFT",
+    "theme": "D03",
+    "role": "guidance",
+    "statement": "该指南旨在协助根据《联邦食品、药品和化妆品法》第 910 节提交电子尼古丁传送系统（ENDS）上市前烟草产品申请（PMTA）的人员。",
+    "quote": "This guidance is intended to assist persons submitting premarket tobacco product applications (PMTAs) for electronic nicotine delivery systems (ENDS) under section 910 of the Federal Food, Drug, and Cosmetic Act (the FD&C Act) (21 U.S.C. 387j).",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USDRAFT",
+    "theme": "D03",
+    "role": "guidance",
+    "statement": "该指南传达 FDA 对这些申请的当前思考，以提高申请提交和审查效率，但指南中的建议不具约束力。",
+    "quote": "This guidance communicates FDA’s current thinking on these applications to improve the efficiency of application submission and review; however, the recommendations in this guidance are non-binding.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USDRAFT",
+    "theme": "D03",
+    "role": "guidance",
+    "statement": "该文件标注为 Draft、Not for implementation，并包含非约束性建议。",
+    "quote": "Draft Not for implementation. Contains non-binding recommendations.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USPRI",
+    "theme": "D04",
+    "role": "guidance",
+    "statement": "该指南文件描述了针对某些电子尼古丁传送系统和口服尼古丁袋产品在未获上市前授权情况下营销的执法政策。",
+    "quote": "This guidance document describes certain enforcement policies with regard to the marketing of certain electronic nicotine delivery systems and oral nicotine pouch products that do not have premarket authorization.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USPRI",
+    "theme": "D04",
+    "role": "guidance",
+    "statement": "FDA指南文件，包括本指南，不确立法律上可强制执行的义务。",
+    "quote": "FDA’s guidance documents, including this guidance, do not establish legally enforceable responsibilities.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USPRI",
+    "theme": "D04",
+    "role": "guidance",
+    "statement": "指南描述机构对某主题的当前思路，并且除引用特定监管或法定要求外，仅应视为建议。",
+    "quote": "Instead, guidances describe the Agency’s current thinking on a topic and should be viewed only as recommendations, unless specific regulatory or statutory requirements are cited.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USPRI",
+    "theme": "D04",
+    "role": "guidance",
+    "statement": "在FDA指南中，should一词意味着某事被建议或推荐，而非必需。",
+    "quote": "The use of the word should in Agency guidances means that something is suggested or recommended, but not required.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USAL",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "根据 Act 2025-377，新的州消费税将于 Oct. 1, 2026 对可消费电子烟产品生效。",
+    "quote": "A new state excise tax on consumable vapor products will take effect Oct. 1, 2026, under Act 2025-377.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USAL",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "该法案对所有在批发环节销售或进口到 Alabama 供使用、消费或零售的可消费电子烟产品，按每毫升 10 cents 征收州消费税。",
+    "quote": "The act levies a state excise tax of 10 cents per milliliter on all consumable vapor products sold at wholesale or imported into Alabama for use, consumption or retail sale.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USAL",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "销售可消费电子烟产品的批发商和注册零售商负责收取和缴纳该税，并且必须从 Alabama Department of Revenue 获得 Vapor Products Tax License。",
+    "quote": "Wholesalers and registered retailers that sell consumable vapor products are responsible for collecting and remitting the tax and must obtain a Vapor Products Tax License from the Alabama Department of Revenue.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USAL",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "Vapor Products Tax 必须在每月第 20 天报告并缴纳上一日历月的活动税款；按时提交并缴纳申报和税款可享受 4.75% 折扣。",
+    "quote": "The Vapor Products Tax must be reported and paid by the 20th day of each month for the preceding calendar month’s activity. A 4.75% discount is available for returns and payments filed and paid on time.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USUT",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "批发商、分销商和零售商经营电子烟及尼古丁产品，除必需的当地许可证外，还须获得犹他州税务委员会许可。",
+    "quote": "Wholesalers, distributors and retailers of electronic cigarette and nicotine products must be licensed by the Utah State Tax Commission in addition to required local licenses.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USUT",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "进口电子烟产品者在犹他州首次收货时须缴税，税率为制造商销售价格的71%，并须以电子方式缴纳。",
+    "quote": "Anyone importing e-cigarette products must pay tax on those products upon first receipt in Utah. The tax rate is 71 percent of the manufacturer’s sales price and must be paid electronically.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USUT",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "电子烟产品必须从持牌分销商处购买。",
+    "quote": "Effective July 1, 2024, e-cigarette products must be purchased from a licensed distributor.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USUT",
+    "theme": "D06",
+    "role": "guidance",
+    "statement": "不得在本州销售或要约销售未列入电子烟产品注册表的电子烟产品。",
+    "quote": "Beginning January 1, 2025, a person may not sell or offer for sale an electronic cigarette product in this state that is not included on the Electronic Cigarette Product Registry.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USPACT",
+    "theme": "D07",
+    "role": "statute",
+    "statement": "递送销售者须遵守 subsection (b) 的运输要求以及 subsection (c) 的记录保存要求。",
+    "quote": "the shipping requirements set forth in subsection (b); (2) the recordkeeping requirements set forth in subsection (c);",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USPACT",
+    "theme": "D07",
+    "role": "statute",
+    "statement": "对于任何装有卷烟或无烟烟草的运输包裹，递送销售者须在提单（如有）和运输包裹外部与收件地址同一表面载明明确而显著的声明。",
+    "quote": "For any shipping package containing cigarettes or smokeless tobacco, the delivery seller shall include on the bill of lading, if any, and on the outside of the shipping package, on the same surface as the delivery address, a clear and conspicuous statement providing as follows:",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USPACT",
+    "theme": "D07",
+    "role": "statute",
+    "statement": "递送销售者不得在一次销售或一次交付中出售、要约出售、交付或促成交付超过 10 磅的卷烟或无烟烟草。",
+    "quote": "A delivery seller shall not sell, offer for sale, deliver, or cause to be delivered in any single sale or single delivery any cigarettes or smokeless tobacco weighing more than 10 pounds.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USPACT",
+    "theme": "D07",
+    "role": "statute",
+    "statement": "递送销售记录应保留至该交付销售日期之后开始的第 4 个完整日历年年底。",
+    "quote": "Records of a delivery sale shall be kept as described in paragraph (1) until the end of the 4th full calendar year that begins after the date of the delivery sale.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USCOURT",
+    "theme": "D08",
+    "role": "judgment",
+    "statement": "本院批准复审申请，撤销营销拒绝令，并将案件发回FDA进行适当程序。",
+    "quote": "these petitions for review are GRANTED, the MDOs are VACATED, and these matters are REMANDED to FDA for appropriate proceedings.",
+    "limit": "这是个案判决，不是全国禁令。"
+  },
+  {
+    "source_id": "USCOURT",
+    "theme": "D08",
+    "role": "judgment",
+    "statement": "本院认定FDA的比较效力标准构成实体规则，因此必须经过通知评论程序。",
+    "quote": "As we explained, the FDA’s comparative-efficacy standard “constitutes a substantive rule.” Id. at 803. The APA thus required the agency to undertake notice-and-comment rulemaking before adopting the comparative-efficacy standard.",
+    "limit": "这是个案判决，不是全国禁令。"
+  },
+  {
+    "source_id": "USCOURT",
+    "theme": "D08",
+    "role": "judgment",
+    "statement": "由于FDA未进行通知评论，本院撤销该机构拒绝营销申请的命令。",
+    "quote": "Because FDA failed to do so, we vacated the agency’s order denying the marketing application at issue. Id. at 809.",
+    "limit": "这是个案判决，不是全国禁令。"
+  },
+  {
+    "source_id": "USCOURT",
+    "theme": "D08",
+    "role": "judgment",
+    "statement": "FDA承认NicQuid案控制本案结果。",
+    "quote": "As FDA concedes, NicQuid “control[s] the outcome here.”",
+    "limit": "这是个案判决，不是全国禁令。"
+  },
+  {
+    "source_id": "USFL",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "总检察长获授权制定规则，建立吸引未成年人的尼古丁吸入装置目录。",
+    "quote": "The Attorney General is hereby authorized to adopt rules creating a directory listing nicotine dispensing devices that are attractive to minors.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USFL",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "尼古丁吸入装置若具有对未成年人显著吸引且相较合法用户利益的特征，则视为吸引未成年人并应列入目录。",
+    "quote": "A nicotine dispensing device is deemed attractive to minors, and the Attorney General shall include it in the directory, if the nicotine dispensing device has features that are significantly appealing to minors as compared to the legitimate benefits those features offer to lawful users of the product.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USFL",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "认定时应考虑显示该装置被未成年人使用高于其他装置的调查或其他数据来源。",
+    "quote": "Surveys or other data sources indicating that a nicotine dispensing device is being used by minors at a higher rate than other nicotine dispensing devices.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USFL",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "若装置被加入目录，零售商和批发商自加入之日起有 60 天销售或移除库存；逾期该产品为违禁品并适用第 569.345 条。",
+    "quote": "If a nicotine dispensing device is added to the directory, each retailer and each wholesaler holding nicotine dispensing devices for eventual sale to a consumer in this state has 60 days from the day such product is added to the directory to sell the product or remove the product from its inventory. After 60 days following the date a product is added to the directory, the product identified in the directory is contraband and subject to s. 569.345 .",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USSC",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "在指定吸烟区之外，禁止人在列出的公共室内区域吸烟或持有任何形式的点燃吸烟材料。",
+    "quote": "It is unlawful for a person to smoke or possess lighted smoking material in any form in the following public indoor areas except where a smoking area is designated as provided for in this chapter:",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USSC",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "本州政治分区不得就下列产品的销售制定关于成分、口味或许可（超出一般营业执照）的法律、条例或规则。",
+    "quote": "Political subdivisions of this State may not enact any laws, ordinances, or rules pertaining to ingredients, flavors, or licensing, beyond a general business license, related to the sale of the following products:",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USSC",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "违反第 44-95-20、44-95-30 或 44-95-40 条者犯轻罪，定罪后须罚款不少于 ten 美元且不超过 twenty-five 美元。",
+    "quote": "A person who violates Section 44-95-20, 44-95-30 or 44-95-40 of this chapter is guilty of a misdemeanor and, upon conviction, must be fined not less than ten dollars nor more than twenty-five dollars.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USSC",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "本州任何人无权要求他人接受任何形式的检测，以确定其体内是否含有尼古丁或其他烟草残留。",
+    "quote": "No person in this State is authorized to require any other person to submit to any form of testing to determine whether or not the person has nicotine or other tobacco residue in his body.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USHI",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "自2027年1月1日起，任何人或实体在州内销售、要约销售或分销销售一次性电子烟设备均属违法。",
+    "quote": "Beginning on January 1, 2027, it shall be unlawful for any person or entity to sell, offer for sale, or distribute for sale any disposable electronic smoking device in the State.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USHI",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "违反 (a) 款者，每项违规每天最高可罚100美元。",
+    "quote": "Violations of subsection (a) shall be subject to a fine of up to $100 per day for each violation.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USHI",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "该定义指依第245-1节定义的电子烟设备，不可再填充、电池不可充电，并在内容物用完后拟丢弃。",
+    "quote": "means an electronic smoking device, as defined in section 245-1, that is non-refillable, has a non‑rechargeable battery, and is intended to be disposed of after the contents inside the electronic smoking device have been used.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USHI",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "一次性电子烟设备不包括根据美国食品药品监督管理局依美国法典第21篇第387j条签发的营销授权令获准销售的产品。",
+    "quote": "does not include a device authorized for sale by a marketing granted order issued by the United States Food and Drug Administration pursuant to title 21 United States Code section 387j.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "USIMPORT",
+    "theme": "D11",
+    "role": "guidance",
+    "statement": "FDA 部门可依据 FDA 的执法优先框架，对没有所需上市授权的 ENDS 进行无需物理检查的扣留。",
+    "quote": "Divisions may detain without physical examination ENDS that do not have the required marketing authorization in accordance with the FDA's enforcement prioritization framework.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USIMPORT",
+    "theme": "D11",
+    "role": "guidance",
+    "statement": "如有必要，在根据本进口警示发布扣留或拒绝前需要中心同意，以判断此类 ENDS 是否受 FDA May 2026 指南约束，或是否因法院命令等其他原因不应被扣留和拒绝。",
+    "quote": "As necessary, Center concurrence is required prior to issuing a detention or refusal under this Import Alert to determine whether such ENDS are subject to the FDA's May 2026 guidance or if the product should not be detained and refused for another reason such as due to a court order.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USIMPORT",
+    "theme": "D11",
+    "role": "guidance",
+    "statement": "FDA 的 May 2026 指南《Enforcement Priorities for Certain New Tobacco Products Marketed Without Premarket Authorization》反映了该机构对包括 ENDS 在内的某些未经授权烟草产品采取基于风险的方法。",
+    "quote": "FDA's May 2026 guidance, Enforcement Priorities for Certain New Tobacco Products Marketed Without Premarket Authorization, reflects the Agency's risk-based approach to certain unauthorized tobacco products, including ENDS.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USIMPORT",
+    "theme": "D11",
+    "role": "guidance",
+    "statement": "合规官员应创建一个 CMS 案件，并将其分配给 CTP Division of Enforcement and Manufacturing。",
+    "quote": "Compliance Officers should create a CMS case and assign it to \"CTP Division of Enforcement and Manufacturing.\"",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USWARN",
+    "theme": "D05",
+    "role": "guidance",
+    "statement": "要展示替代警告声明，烟草产品制造商须向FDA提交确认声明，证明产品不含尼古丁且有数据支持。",
+    "quote": "To display the alternative statement on packages and/or advertisements for a tobacco product, the tobacco product manufacturer must submit to FDA a confirmation statement certifying to be true and accurate that the product does not contain nicotine and that the tobacco product manufacturer has data to support that assertion.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USWARN",
+    "theme": "D05",
+    "role": "guidance",
+    "statement": "不含烟草或尼古丁且非源自烟草或尼古丁的烟草产品不属于受涵盖烟草产品，无需携带成瘾警告或提交替代声明的自认证。",
+    "quote": "Tobacco products that do not contain tobacco or nicotine and are not made or derived from tobacco or nicotine do not meet the definition of covered tobacco product , and will not be required to carry an addiction warning or to submit a self-certification for use of the alternative statement.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USWARN",
+    "theme": "D05",
+    "role": "guidance",
+    "statement": "依最终认定规则受FDA管辖的烟草产品若为包装形式，标签须载明制造商、包装商或分销商名称与营业地点、内容物数量准确说明、国内与国外种植烟草百分比，以及920(a)和903(a)(2)要求的声明。",
+    "quote": "For example, tobacco products deemed under the deeming final rule to be subject to FDA’s authority, if in package form, must bear a label containing — the name and place of business of the tobacco product manufacturer, packer, or distributor; an accurate statement of the quantity of the contents in terms of weight, measure, or numerical count; an accurate statement of the percentage of the tobacco used in the product that is domestically grown tobacco and the percentage that is foreign grown tobacco; and the statement required under section 920(a)…(section 903(a)(2) of the Federal Food, Drug, and Cosmetic Act (FD&C Act)).",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USWARN",
+    "theme": "D05",
+    "role": "guidance",
+    "statement": "FDA在标题为“Interpretation of and Compliance Policy for Certain Label Requirement; Applicability of Certain Federal Food, Drug, and Cosmetic Act Requirements to Vape Shops”的指南中表示，不打算对由烟草制成或衍生的产品执行FD&C Act第903(a)(2)(C)节。",
+    "quote": "In the guidance entitled “ Interpretation of and Compliance Policy for Certain Label Requirement; Applicability of Certain Federal Food, Drug, and Cosmetic Act Requirements to Vape Shops ”, FDA indicated that it does not intend to enforce section 903(a)(2)(C) of the FD&C Act for those products that are made or derived from tobacco.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USAD",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "对于电子烟、烟油或其他ENDS，查验年龄未满30岁购买者的照片ID，且仅向21岁及以上顾客销售。",
+    "quote": "Check photo ID of everyone under age 30 who attempts to purchase e-cigarettes, e-liquids, or other ENDS. Only sell e-cigarettes, e-liquids, and other ENDS to customers 21 and older.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USAD",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "不得在21岁以下人员在场或允许进入的自动售货机中销售电子烟、烟油或其他ENDS。",
+    "quote": "Do NOT sell e-cigarettes, e-liquids, or other ENDS in a vending machine where individuals under 21 are present or permitted to enter at any time.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USAD",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "不得向消费者赠送电子烟、烟油或其他ENDS的免费样品，包括其任何部件。",
+    "quote": "Do NOT give away free samples of e-cigarettes, e-liquids, or other ENDS to consumers, including any of their components or parts.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USAD",
+    "theme": "D08",
+    "role": "guidance",
+    "statement": "不得销售或分销没有包装健康警告声明的电子烟、烟油或其他ENDS。",
+    "quote": "Do NOT sell or distribute e-cigarettes, e-liquids, or other ENDS without a health warning statement on the package.",
+    "limit": "这是主管部门说明，不是法律条文本身。"
+  },
+  {
+    "source_id": "USCDC",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "2019年，学生报告过去30天任何暴露于电子烟警告标签的比例为68.0%，而2018年为67.7%；高暴露比例为35.0%，而2018年为28.7%。",
+    "quote": "In 2019, 68.0% (vs 67.7% in 2018) of students reported any past 30-day exposure to e-cigarette warning labels and 35.0% (vs 28.7% in 2018) reported high exposure; we observed differences in the proportion of students reporting any and high exposure to warning labels across demographic characteristics and tobacco use behaviors.",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "USCDC",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "从2018年到2019年，当前使用任何烟草产品和电子烟的学生中，报告任何暴露和高暴露于电子烟警告标签的比例增加。",
+    "quote": "From 2018 to 2019, report of any and high exposure to e-cigarette warning labels increased among students who currently used any tobacco product and e-cigarettes.",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "USCDC",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "总体上以及男性学生、女性学生、非西班牙裔白人学生和初中与高中学生中，高暴露于电子烟警告标签的比例有所增加。",
+    "quote": "We observed increases in high exposure to e-cigarette warning labels overall, and among male students, female students, non-Hispanic White students, and middle and high school students.",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "USCDC",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "研究分析了参与2018年和2019年全国青少年烟草调查的初中和高中学生数据。",
+    "quote": "We analyzed data from middle and high school students participating in the 2018 and 2019 National Youth Tobacco Survey.",
+    "limit": "这是调查口径，不能换成零售销量。"
+  }
+]

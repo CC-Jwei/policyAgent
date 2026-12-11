@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>德国雾化产品｜导向报告</title>
+<style>
+:root{color-scheme:light;--ink:#152e2b;--muted:#4d655e;--line:#d4dfd9;--green:#16624f;--paper:#f3f6f2;--card:#fff;--rust:#9a4e28;--amber:#8a5a22;--blue:#2b6182}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+a{color:#205f58;text-underline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(26px,3vw,40px);line-height:1.28;letter-spacing:-.03em;font-weight:760}
+h2{font-size:clamp(22px,2vw,30px);line-height:1.3;letter-spacing:-.02em}
+h3{font-size:18px;line-height:1.4;margin:0 0 8px}
+.mast{background:#123e36;color:#f5f7ef}
+.mast-in,.layout{max-width:1180px;margin:auto;padding-left:clamp(16px,3vw,40px);padding-right:clamp(16px,3vw,40px)}
+.mast-in{min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mast strong{letter-spacing:.02em}
+.mast span{font-size:13px;color:#d7e6d9}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 196px;gap:22px;padding-top:22px;padding-bottom:48px}
+main{min-width:0}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2vw,28px);margin-bottom:16px}
+.opening{background:transparent;border:0;padding:4px 0 0}
+.kicker{color:#426459;font-size:12px;font-weight:750;letter-spacing:.08em}
+.meta{color:var(--muted);font-size:13px;margin:8px 0 14px}
+.lead{max-width:68ch;margin:8px 0 4px}
+.rail{position:sticky;top:14px;background:#fff;border:1px solid #b8cfc2;border-top:4px solid var(--green);border-radius:12px;padding:12px;max-height:calc(100vh - 28px);overflow:auto}
+.rail a{display:block;text-decoration:none;color:#33534b;padding:5px 7px;border-radius:6px;font-size:13px;line-height:1.45}
+.rail a:hover{background:#e7f1eb;color:#104e3d}
+.rail b{display:block;padding:2px 7px 8px;font-size:13px}
+.tag{font-size:12px;font-weight:720;letter-spacing:.06em;color:#486c60;margin-bottom:6px}
+.signals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.signal{--accent:var(--green);position:relative;display:flex;flex-direction:column;gap:6px;min-width:0;padding:16px 16px 14px 18px;background:#fafcfb;border:1px solid #d3e0d9;border-radius:12px;color:inherit;text-decoration:none}
+.signal::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent);border-radius:12px 0 0 12px}
+.signal[data-tone="stop"]{--accent:var(--rust)}
+.signal[data-tone="watch"]{--accent:var(--amber)}
+.signal[data-tone="market"]{--accent:var(--blue)}
+.signal:hover{border-color:var(--accent)}
+.signal small{font-size:12px;font-weight:720;color:#34564e}
+.signal strong{font-size:clamp(22px,2.2vw,30px);line-height:1.15;letter-spacing:-.03em}
+.signal span{color:#3f514c;font-size:14px;line-height:1.5}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border:1px solid #d9e4de;border-top:3px solid var(--green);border-radius:12px;padding:14px 16px;background:#fff}
+.card.stop{border-top-color:var(--rust)}
+.card.watch{border-top-color:var(--amber)}
+.card.go{border-top-color:var(--green)}
+.card.market{border-top-color:var(--blue)}
+.card p{margin-top:6px;font-size:14.5px}
+.rows{display:grid;grid-template-columns:minmax(8em,15em) 1fr;gap:0;margin-top:10px;font-size:14px}
+.rows dt,.rows dd{margin:0;padding:7px 0;border-top:1px solid var(--line)}
+.rows dt{font-weight:720;color:#355e51}
+.badge{display:inline-block;font-size:12px;font-weight:720;padding:1px 7px;border-radius:999px;background:#e7f1eb;color:#145743}
+.badge.stop{background:#f8ebe4;color:#8a3e1c}
+.badge.watch{background:#f8f0e2;color:#7a4e16}
+.badge.market{background:#e4f0f6;color:#1d4e6a}
+.when{padding:0;margin:12px 0 0}
+.when li{display:grid;grid-template-columns:168px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);list-style:none}
+.when time{font-weight:740;color:#174f40}
+.when b{font-weight:720}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #d9e2dd}
+th{background:#eaf1eb;color:#2f5247;font-weight:700}
+.callout{background:#eff5f0;border-left:3px solid #3c7a65;padding:10px 12px;border-radius:4px;margin-top:12px;font-size:14.5px}
+.src{font-size:12px;color:var(--muted);margin-top:8px}
+.foot{color:var(--muted);font-size:13px}
+blockquote{margin:8px 0 0;padding:8px 12px;border-left:3px solid var(--green);background:#f7faf8;font-size:14px}
+@media(max-width:900px){
+ .layout{display:block}
+ .rail{position:static;margin-bottom:14px}
+ .signals,.grid2{grid-template-columns:1fr}
+}
+@media print{
+ .rail{display:none}
+ .layout{display:block;padding:0}
+ section{break-inside:avoid;border:0;border-top:1px solid #aaa;border-radius:0}
+}
+</style>
+</head>
+<body>
+<header class="mast"><div class="mast-in"><strong>雾化产品政策　／　德国</strong><span>产品方向</span></div></header>
+<div class="layout">
+<main data-report="decision-v1"><section class="opening" id="now"><p class="kicker">给产品决策　／　只写会改变产品的义务</p><h1>含尼古丁的补充容器体积不得超过10毫升，一次性电子烟或一次性烟弹体积不得超过2毫升。</h1><p class="lead">页题是一条产品义务。下面只写会改变产品的义务，来源链到原文。</p><p class="meta">使用量、处罚数额和没有产品含义的定义不在这页。本页不对任何具体型号下结论。</p><div class="signals"><a class="signal" data-tone="stop" href="#D01"><small>已公布规则</small><strong>市场准入与产品身份</strong><span>电子烟和补充容器的制造商与进口商须按品牌名称和产品类型列出信息并向主管机关通报。</span></a><a class="signal" data-tone="stop" href="#D02"><small>已公布规则</small><strong>产品形态、容量与分类</strong><span>含尼古丁的补充容器体积不得超过10毫升，一次性电子烟或一次性烟弹体积不得超过2毫升。</span></a><a class="signal" data-tone="stop" href="#D03"><small>已公布规则</small><strong>成分、风味与尼古丁</strong><span>联邦食品与农业部被授权经联邦参议院同意，在保护消费者免受健康损害必要时，通过法令禁止或限制电子烟和补充容器中某些成分的使用等。</span></a><a class="signal" data-tone="stop" href="#D04"><small>已公布规则</small><strong>安全、排放与上市后监督</strong><span>制造商、进口商和经销商须在各自业务范围内采取预防措施，以避免其投放市场的电子烟或补充容器可能带来的风险。</span></a><a class="signal" data-tone="stop" href="#D05"><small>已公布规则</small><strong>包装、外观与标签</strong><span>清单必须包含：1. 所有成分按重量占比降序排列；2. 每剂量的尼古丁含量和尼古丁释放量；3. 可看出电子烟或补充容器所属批次的提示；4. 产品不得落入儿童和青少年手中的提示。</span></a><a class="signal" data-tone="stop" href="#D07"><small>已公布规则</small><strong>销售渠道与线上交易</strong><span>跨境向欧盟消费者远程销售烟草制品、电子烟或补充容器，经营者必须使用在销售时核验法定最低年龄的年龄验证系统并在主管机关注册。</span></a><a class="signal" data-tone="stop" href="#D08"><small>已公布规则</small><strong>广告、促销与赞助</strong><span>禁止在广播中为烟草制品、电子烟或补充容器做广告。</span></a><a class="signal" data-tone="stop" href="#D09"><small>已公布规则</small><strong>未成年人与使用场所</strong><span>第4款规定，第1款至第3款也适用于无尼古丁产品，如电子香烟或电子水烟，以及其容器。</span></a></div></section><section id="D01"><p class="tag">D01</p><h2>市场准入与产品身份</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>电子烟和补充容器的制造商与进口商须按品牌名称和产品类型列出信息并向主管机关通报。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzv/__24.html">来源 DE24</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>电子烟或补充容器的组成或成分发生变更并影响通报信息时，须再次通报。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzv/__24.html">来源 DE24</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>不含尼古丁的电子烟和补充容器如已在2021年1月1日投放市场，须在该日期起一定期限内通报。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzv/__24.html">来源 DE24</a></p></article></section><section id="D02"><p class="tag">D02</p><h2>产品形态、容量与分类</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>含尼古丁的补充容器体积不得超过10毫升，一次性电子烟或一次性烟弹体积不得超过2毫升。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__14.html">来源 DE14</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>含尼古丁的待蒸发液体尼古丁含量不得超过20毫克/毫升。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__14.html">来源 DE14</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>含尼古丁的电子烟只有在正常使用条件下尼古丁剂量均匀释放时才能上市。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__14.html">来源 DE14</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>电子烟和补充容器必须儿童安全、防篡改安全、防碎防漏，并具有无泄漏补充机制。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__14.html">来源 DE14</a></p></article></section><section id="D03"><p class="tag">D03</p><h2>成分、风味与尼古丁</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>制造待蒸发液体时，除尼古丁外只能使用在加热和非加热形态下不构成人类健康风险的成分。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__13.html">来源 DE13</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>联邦食品与农业部被授权经联邦参议院同意，在保护消费者免受健康损害必要时，通过法令禁止或限制电子烟和补充容器中某些成分的使用等。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__13.html">来源 DE13</a></p></article></section><section id="D04"><p class="tag">D04</p><h2>安全、排放与上市后监督</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>制造商、进口商和经销商须在各自业务范围内采取预防措施，以避免其投放市场的电子烟或补充容器可能带来的风险。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__16.html">来源 DE16</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>制造商、进口商和经销商须在各自业务范围内对已投放市场的电子烟和补充容器进行抽样，审查相关投诉并在必要时设立投诉簿，并通知其他经济经营者和首批销售点持有人关于进一步措施。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__16.html">来源 DE16</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>制造商、进口商和经销商若知道或根据现有信息或经验应当知道其投放市场的电子烟或补充容器对人身安全与健康构成风险，须立即通知其营业地主管的市场监督机构。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__16.html">来源 DE16</a></p></article><p class="src">还有来源没进来：DEHE 未能下载或读取。</p></section><section id="D05"><p class="tag">D05</p><h2>包装、外观与标签</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>电子烟和补充容器的制造商和进口商在投放市场前有义务在包装和外包装上附上清单。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzv/__27.html">来源 DE27</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>清单必须包含：1. 所有成分按重量占比降序排列；2. 每剂量的尼古丁含量和尼古丁释放量；3. 可看出电子烟或补充容器所属批次的提示；4. 产品不得落入儿童和青少年手中的提示。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzv/__27.html">来源 DE27</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>包装和外包装除满足第1款要求外，还必须带有以下健康警示语：“本产品含有尼古丁：一种极易致依赖的物质。”</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzv/__27.html">来源 DE27</a></p></article></section><section id="D07"><p class="tag">D07</p><h2>销售渠道与线上交易</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>跨境向欧盟消费者远程销售烟草制品、电子烟或补充容器，经营者必须使用在销售时核验法定最低年龄的年龄验证系统并在主管机关注册。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__22.html">来源 DE22</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>跨境远程销售烟草制品、电子烟和补充容器时，只能依数据保护规定处理消费者个人数据，不得将该数据传送给制造商、同集团企业或其他第三方。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__22.html">来源 DE22</a></p></article></section><section id="D08"><p class="tag">D08</p><h2>广告、促销与赞助</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>第3款禁止投放其包装、外包装或广告信息含有尼古丁、焦油或一氧化碳含量说明的烟草制品，或包装、外包装造成消费者可获得经济利益的印象。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__18.html">来源 DE18</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>第4款规定，第2款和第3款的禁令相应适用于电子烟和补充容器，但关于香料和尼古丁含量的信息除外。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__18.html">来源 DE18</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>禁止在广播中为烟草制品、电子烟或补充容器做广告。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__19.html">来源 DE19</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>禁止在报刊或其他印刷出版物中为烟草制品、电子烟或补充容器做广告。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__19.html">来源 DE19</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>禁止赞助广播节目以促进烟草制品、电子烟或补充容器的销售。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__19.html">来源 DE19</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>禁止对烟草制品、电子烟或补充容器进行户外广告。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__20a.html">来源 DE20A</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>电子烟或补充容器若在20. November 2016前生产或投入自由流通并加贴标识，且符合此前有效规定，可继续投放市场或留在市场直至20. Mai 2017。</p><p class="src"><a href="https://www.gesetze-im-internet.de/tabakerzg/__47.html">来源 DE47</a></p></article></section><section id="D09"><p class="tag">D09</p><h2>未成年人与使用场所</h2><article class="card stop"><p class="badge stop">已公布规则</p><p>第1款规定，在餐饮场所、销售场所或其他公共场所，不得向儿童或青少年交付烟草制品及其他含尼古丁产品及其容器，也不得允许其吸烟或消费含尼古丁产品。</p><p class="src"><a href="https://www.gesetze-im-internet.de/juschg/__10.html">来源 DE10</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>第2款规定，公共场所不得通过自动售货机提供烟草制品及其他含尼古丁产品及其容器；但自动售货机位于儿童和青少年无法进入的地点，或通过技术装置或持续监督确保其无法取出时，不在此限。</p><p class="src"><a href="https://www.gesetze-im-internet.de/juschg/__10.html">来源 DE10</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>第3款规定，不得通过邮购向儿童和青少年提供烟草制品及其他含尼古丁产品及其容器，也不得通过邮购向儿童和青少年交付这些产品。</p><p class="src"><a href="https://www.gesetze-im-internet.de/juschg/__10.html">来源 DE10</a></p></article><article class="card stop"><p class="badge stop">已公布规则</p><p>第4款规定，第1款至第3款也适用于无尼古丁产品，如电子香烟或电子水烟，以及其容器。</p><p class="src"><a href="https://www.gesetze-im-internet.de/juschg/__10.html">来源 DE10</a></p></article></section><section id="D10"><p class="tag">D10</p><h2>电池、回收与环保</h2><article class="card watch"><p class="badge watch">新闻或转述</p><p>最后一阶段烟草税现代化法于2026年1月1日生效，烟草制品替代品税由此升至每毫升0,32欧元，相当于每10毫升瓶3,20欧元。 这是新闻、转述或镜像，不是主管机关公报原文。</p><p class="src"><a href="https://vd-eh.de/2026-finale-steuerstufe-und-ruecknahmepflicht-fuer-einweg-vapes/">来源 DEELEC</a></p></article></section><section id="do"><p class="tag">产品动作</p><h2>现在做已经生效的产品义务，其余先等。</h2><div class="grid2"><article class="card go"><h3>现在做</h3><dl class="rows"><dt>市场准入与产品身份</dt><dd>电子烟和补充容器的制造商与进口商须按品牌名称和产品类型列出信息并向主管机关通报。</dd><dt>市场准入与产品身份</dt><dd>电子烟或补充容器的组成或成分发生变更并影响通报信息时，须再次通报。</dd><dt>市场准入与产品身份</dt><dd>不含尼古丁的电子烟和补充容器如已在2021年1月1日投放市场，须在该日期起一定期限内通报。</dd><dt>产品形态、容量与分类</dt><dd>含尼古丁的补充容器体积不得超过10毫升，一次性电子烟或一次性烟弹体积不得超过2毫升。</dd><dt>产品形态、容量与分类</dt><dd>含尼古丁的待蒸发液体尼古丁含量不得超过20毫克/毫升。</dd><dt>产品形态、容量与分类</dt><dd>含尼古丁的电子烟只有在正常使用条件下尼古丁剂量均匀释放时才能上市。</dd><dt>产品形态、容量与分类</dt><dd>电子烟和补充容器必须儿童安全、防篡改安全、防碎防漏，并具有无泄漏补充机制。</dd><dt>成分、风味与尼古丁</dt><dd>制造待蒸发液体时，除尼古丁外只能使用在加热和非加热形态下不构成人类健康风险的成分。</dd><dt>成分、风味与尼古丁</dt><dd>联邦食品与农业部被授权经联邦参议院同意，在保护消费者免受健康损害必要时，通过法令禁止或限制电子烟和补充容器中某些成分的使用等。</dd><dt>安全、排放与上市后监督</dt><dd>制造商、进口商和经销商须在各自业务范围内采取预防措施，以避免其投放市场的电子烟或补充容器可能带来的风险。</dd><dt>安全、排放与上市后监督</dt><dd>制造商、进口商和经销商须在各自业务范围内对已投放市场的电子烟和补充容器进行抽样，审查相关投诉并在必要时设立投诉簿，并通知其他经济经营者和首批销售点持有人关于进一步措施。</dd><dt>安全、排放与上市后监督</dt><dd>制造商、进口商和经销商若知道或根据现有信息或经验应当知道其投放市场的电子烟或补充容器对人身安全与健康构成风险，须立即通知其营业地主管的市场监督机构。</dd><dt>包装、外观与标签</dt><dd>电子烟和补充容器的制造商和进口商在投放市场前有义务在包装和外包装上附上清单。</dd><dt>包装、外观与标签</dt><dd>清单必须包含：1. 所有成分按重量占比降序排列；2. 每剂量的尼古丁含量和尼古丁释放量；3. 可看出电子烟或补充容器所属批次的提示；4. 产品不得落入儿童和青少年手中的提示。</dd><dt>包装、外观与标签</dt><dd>包装和外包装除满足第1款要求外，还必须带有以下健康警示语：“本产品含有尼古丁：一种极易致依赖的物质。”</dd><dt>销售渠道与线上交易</dt><dd>跨境向欧盟消费者远程销售烟草制品、电子烟或补充容器，经营者必须使用在销售时核验法定最低年龄的年龄验证系统并在主管机关注册。</dd><dt>销售渠道与线上交易</dt><dd>跨境远程销售烟草制品、电子烟和补充容器时，只能依数据保护规定处理消费者个人数据，不得将该数据传送给制造商、同集团企业或其他第三方。</dd><dt>广告、促销与赞助</dt><dd>第3款禁止投放其包装、外包装或广告信息含有尼古丁、焦油或一氧化碳含量说明的烟草制品，或包装、外包装造成消费者可获得经济利益的印象。</dd><dt>广告、促销与赞助</dt><dd>第4款规定，第2款和第3款的禁令相应适用于电子烟和补充容器，但关于香料和尼古丁含量的信息除外。</dd><dt>广告、促销与赞助</dt><dd>禁止在广播中为烟草制品、电子烟或补充容器做广告。</dd><dt>广告、促销与赞助</dt><dd>禁止在报刊或其他印刷出版物中为烟草制品、电子烟或补充容器做广告。</dd><dt>广告、促销与赞助</dt><dd>禁止赞助广播节目以促进烟草制品、电子烟或补充容器的销售。</dd><dt>广告、促销与赞助</dt><dd>禁止对烟草制品、电子烟或补充容器进行户外广告。</dd><dt>广告、促销与赞助</dt><dd>电子烟或补充容器若在20. November 2016前生产或投入自由流通并加贴标识，且符合此前有效规定，可继续投放市场或留在市场直至20. Mai 2017。</dd><dt>未成年人与使用场所</dt><dd>第1款规定，在餐饮场所、销售场所或其他公共场所，不得向儿童或青少年交付烟草制品及其他含尼古丁产品及其容器，也不得允许其吸烟或消费含尼古丁产品。</dd><dt>未成年人与使用场所</dt><dd>第2款规定，公共场所不得通过自动售货机提供烟草制品及其他含尼古丁产品及其容器；但自动售货机位于儿童和青少年无法进入的地点，或通过技术装置或持续监督确保其无法取出时，不在此限。</dd><dt>未成年人与使用场所</dt><dd>第3款规定，不得通过邮购向儿童和青少年提供烟草制品及其他含尼古丁产品及其容器，也不得通过邮购向儿童和青少年交付这些产品。</dd><dt>未成年人与使用场所</dt><dd>第4款规定，第1款至第3款也适用于无尼古丁产品，如电子香烟或电子水烟，以及其容器。</dd></dl></article><article class="card watch"><h3>先等</h3><dl class="rows"><dt>消费税与税标</dt><dd>未能下载：DESTAT 未能下载或读取</dd><dt>电池、回收与环保</dt><dd>最后一阶段烟草税现代化法于2026年1月1日生效，烟草制品替代品税由此升至每毫升0,32欧元，相当于每10毫升瓶3,20欧元。 这是新闻、转述或镜像，不是主管机关公报原文。</dd><dt>执法与处罚</dt><dd>没有会改变产品的义务</dd><dt>使用、销量与公共卫生</dt><dd>没有会改变产品的义务</dd></dl></article></div></section><section id="bound"><p class="tag">这页没有说的</p><h2>使用量和处罚数额不在这页。</h2><p class="lead">这页只写会改变产品的义务，来源链到原文。没有逐件实物核验，因此不对具体型号下结论。</p></section></main>
+<aside class="rail"><b>专题</b><a href="#now">页题</a><a href="#D01">市场准入与产品身份</a><a href="#D02">产品形态、容量与分类</a><a href="#D03">成分、风味与尼古丁</a><a href="#D04">安全、排放与上市后监督</a><a href="#D05">包装、外观与标签</a><a href="#D07">销售渠道与线上交易</a><a href="#D08">广告、促销与赞助</a><a href="#D09">未成年人与使用场所</a><a href="#D10">电池、回收与环保</a><a href="#do">现在做 / 先等</a><a href="#bound">这页没有说的</a></aside>
+</div>
+</body>
+</html>

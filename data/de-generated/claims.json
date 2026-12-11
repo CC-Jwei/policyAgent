@@ -1,0 +1,562 @@
+[
+  {
+    "source_id": "DE14",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "含尼古丁的补充容器体积不得超过10毫升，一次性电子烟或一次性烟弹体积不得超过2毫升。",
+    "quote": "Nachfüllbehälter ein Volumen von höchstens 10 Millilitern haben, 2. elektronische Einwegzigaretten oder Einwegkartuschen ein Volumen von höchstens 2 Millilitern haben.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE14",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "含尼古丁的待蒸发液体尼古丁含量不得超过20毫克/毫升。",
+    "quote": "Die nikotinhaltige zu verdampfende Flüssigkeit darf einen Nikotingehalt von höchstens 20 Milligramm pro Milliliter haben.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE14",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "含尼古丁的电子烟只有在正常使用条件下尼古丁剂量均匀释放时才能上市。",
+    "quote": "Elektronische Zigaretten, die Nikotin enthalten, dürfen nur in den Verkehr gebracht werden, wenn die Nikotindosis unter normalen Gebrauchsbedingungen auf einem gleichmäßigen Niveau abgegeben wird.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE14",
+    "theme": "D02",
+    "role": "statute",
+    "statement": "电子烟和补充容器必须儿童安全、防篡改安全、防碎防漏，并具有无泄漏补充机制。",
+    "quote": "Elektronische Zigaretten und Nachfüllbehälter dürfen nur in den Verkehr gebracht werden, wenn sie kinder- und manipulationssicher sowie bruch- und auslaufsicher sind und über einen Mechanismus für eine auslauffreie Nachfüllung verfügen.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE16",
+    "theme": "D04",
+    "role": "statute",
+    "statement": "制造商、进口商和经销商须在各自业务范围内采取预防措施，以避免其投放市场的电子烟或补充容器可能带来的风险。",
+    "quote": "(1) Der Hersteller, der Importeur und der Händler haben jeweils im Rahmen ihrer Geschäftstätigkeit Vorkehrungen für geeignete Maßnahmen zur Vermeidung von Risiken zu treffen, die mit der elektronischen Zigarette oder dem Nachfüllbehälter verbunden sein können, die oder den sie in den Verkehr gebracht haben.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE16",
+    "theme": "D04",
+    "role": "statute",
+    "statement": "这些措施须与产品特性相称，并包括撤回、适当有效的警告和召回。",
+    "quote": "Diese Maßnahmen müssen den Produkteigenschaften angemessen sein und reichen bis zur Rücknahme, zu angemessenen und wirksamen Warnungen und zum Rückruf.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE16",
+    "theme": "D04",
+    "role": "statute",
+    "statement": "制造商、进口商和经销商须在各自业务范围内对已投放市场的电子烟和补充容器进行抽样，审查相关投诉并在必要时设立投诉簿，并通知其他经济经营者和首批销售点持有人关于进一步措施。",
+    "quote": "(2) Der Hersteller, der Importeur und der Händler haben jeweils im Rahmen ihrer Geschäftstätigkeit 1. bei den in den Verkehr gebrachten elektronischen Zigaretten und Nachfüllbehältern Stichproben durchzuführen, 2. Beschwerden über in den Verkehr gebrachte elektronische Zigaretten oder Nachfüllbehälter zu prüfen und, falls erforderlich, ein Beschwerdebuch zu führen sowie 3. die anderen Wirtschaftsteilnehmer und Inhaber erster Verkaufsstellen über weitere Maßnahmen zu unterrichten.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE16",
+    "theme": "D04",
+    "role": "statute",
+    "statement": "制造商、进口商和经销商若知道或根据现有信息或经验应当知道其投放市场的电子烟或补充容器对人身安全与健康构成风险，须立即通知其营业地主管的市场监督机构。",
+    "quote": "(3) Der Hersteller, der Importeur und der Händler haben jeweils unverzüglich die an ihrem Geschäftssitz zuständige Marktüberwachungsbehörde zu unterrichten, wenn sie wissen oder wenn sie aufgrund der ihnen vorliegenden Informationen oder ihrer Erfahrung wissen müssen, dass eine elektronische Zigarette oder ein Nachfüllbehälter, die oder den sie in den Verkehr gebracht haben, ein Risiko für die Sicherheit und Gesundheit von Personen darstellt.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE18",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "《烟草制品法》第18条第1款第1项禁止将不适合消费的产品或违反第25条规定生产或处理的产品投放市场。",
+    "quote": "§ 18 Verbote zum Schutz vor Täuschung (1) Es ist verboten, 1. nicht zum Konsum geeignete Erzeugnisse oder Erzeugnisse, die entgegen den Vorschriften des § 25 hergestellt oder behandelt worden sind, in den Verkehr zu bringen,",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE18",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "第2款禁止使用误导性广告信息在包装、外包装或烟草制品本身投放烟草制品。",
+    "quote": "(2) Es ist verboten, Tabakerzeugnisse unter Verwendung irreführender werblicher Informationen auf Packungen, Außenverpackungen oder auf dem Tabakerzeugnis selbst in den Verkehr zu bringen.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE18",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "第3款禁止投放其包装、外包装或广告信息含有尼古丁、焦油或一氧化碳含量说明的烟草制品，或包装、外包装造成消费者可获得经济利益的印象。",
+    "quote": "(3) Es ist verboten, Tabakerzeugnisse in den Verkehr zu bringen, 1. wenn die Packung, die Außenverpackung oder werbliche Informationen Angaben über den Gehalt des Tabakerzeugnisses an Nikotin, Teer oder Kohlenmonoxid enthalten oder 2. wenn die Packung oder die Außenverpackung den Eindruck erweckt, Verbraucherinnen oder Verbraucher könnten einen wirtschaftlichen Vorteil erlangen.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE18",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "第4款规定，第2款和第3款的禁令相应适用于电子烟和补充容器，但关于香料和尼古丁含量的信息除外。",
+    "quote": "(4) Für elektronische Zigaretten und Nachfüllbehälter gelten die Verbote der Absätze 2 und 3 mit Ausnahme der Informationen über die Aromastoffe und den Nikotingehalt entsprechend.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE19",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "禁止在广播中为烟草制品、电子烟或补充容器做广告。",
+    "quote": "(1) Es ist verboten, für Tabakerzeugnisse, elektronische Zigaretten oder Nachfüllbehälter im Hörfunk zu werben.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE19",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "禁止在报刊或其他印刷出版物中为烟草制品、电子烟或补充容器做广告。",
+    "quote": "(2) Es ist verboten, für Tabakerzeugnisse, elektronische Zigaretten oder Nachfüllbehälter in der Presse oder in einer anderen gedruckten Veröffentlichung zu werben.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE19",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "第2款相应适用于信息社会服务中的广告。",
+    "quote": "(3) Absatz 2 gilt für die Werbung in Diensten der Informationsgesellschaft entsprechend.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE19",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "禁止赞助广播节目以促进烟草制品、电子烟或补充容器的销售。",
+    "quote": "(4) Es ist verboten, Hörfunkprogramme zur Förderung des Verkaufs von Tabakerzeugnissen, elektronischen Zigaretten oder Nachfüllbehältern zu sponsern.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE20A",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "禁止对烟草制品、电子烟或补充容器进行户外广告。",
+    "quote": "Es ist verboten, Außenwerbung für Tabakerzeugnisse, elektronische Zigaretten oder Nachfüllbehälter zu betreiben.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE20A",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "该禁令不适用于专业商店营业场所的外表面及相关窗面的广告。",
+    "quote": "Satz 1 gilt nicht für Werbung an Außenflächen einschließlich dazugehöriger Fensterflächen von Geschäftsräumen des Fachhandels.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE22",
+    "theme": "D07",
+    "role": "statute",
+    "statement": "跨境向欧盟消费者远程销售烟草制品、电子烟或补充容器，经营者必须使用在销售时核验法定最低年龄的年龄验证系统并在主管机关注册。",
+    "quote": "(1) Wer grenzüberschreitenden Fernabsatz von Tabakerzeugnissen, elektronischen Zigaretten oder Nachfüllbehältern an Verbraucherinnen und Verbraucher in der Europäischen Union betreiben will, muss 1. ein Altersüberprüfungssystem verwenden, das beim Verkauf kontrolliert, ob der bestellende Verbraucher das für den Erwerb von Erzeugnissen vorgeschriebene Mindestalter hat, das in dem jeweiligen Mitgliedstaat der Europäischen Union gilt, in dem die Erzeugnisse in den Verkehr gebracht werden sollen, und 2. bei der zuständigen Behörde registriert sein.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE22",
+    "theme": "D07",
+    "role": "statute",
+    "statement": "仅跨境向欧盟消费者远程销售非尼古丁电子烟和非尼古丁补充容器，只需在境内主管机关注册，不适用第2款第1项和第2项的注册要求。",
+    "quote": "(3) Wer grenzüberschreitenden Fernabsatz ausschließlich von nicht nikotinhaltigen elektronischen Zigaretten und nicht nikotinhaltigen Nachfüllbehältern an Verbraucherinnen und Verbraucher in der Europäischen Union betreiben will, muss abweichend von Absatz 2 Nummer 1 und 2 nur bei der zuständigen Behörde im Inland registriert sein.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE22",
+    "theme": "D07",
+    "role": "statute",
+    "statement": "负责注册的主管机关或机构应出具注册确认，并审核第1款第1项的年龄验证系统及第2款第1项b和第2款第2项b的有效注册。",
+    "quote": "(5) Die für die Registrierung zuständige Behörde oder Stelle stellt eine Bestätigung über die Registrierung aus. Sie überprüft auch das Vorliegen des Altersüberprüfungssystems nach Absatz 1 Nummer 1 sowie das Vorliegen gültiger Registrierungen der zuständigen Behörden nach Absatz 2 Nummer 1 Buchstabe b und Absatz 2 Nummer 2 Buchstabe b.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE22",
+    "theme": "D07",
+    "role": "statute",
+    "statement": "跨境远程销售烟草制品、电子烟和补充容器时，只能依数据保护规定处理消费者个人数据，不得将该数据传送给制造商、同集团企业或其他第三方。",
+    "quote": "(6) Wer grenzüberschreitenden Fernabsatz von Tabakerzeugnissen, elektronischen Zigaretten und Nachfüllbehältern an Verbraucherinnen und Verbraucher betreibt, darf deren personenbezogene Daten nur im Einklang mit den einschlägigen Vorschriften zum Schutz personenbezogener Daten verarbeiten. Herstellern von Tabakerzeugnissen, elektronischen Zigaretten und Nachfüllbehältern, den zur selben Unternehmensgruppe gehörenden Unternehmen oder sonstigen Dritten dürfen diese Daten nicht übermittelt werden.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE47",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "烟草制品和植物吸烟制品若在20. Mai 2016前生产或投入自由流通并加贴标识，且符合此前有效规定，可继续投放市场或留在市场直至20. Mai 2017。",
+    "quote": "Tabakerzeugnisse und pflanzliche Raucherzeugnisse, die 1. vor dem 20. Mai 2016 a) hergestellt oder b) in den freien Verkehr gebracht und gekennzeichnet wurden und 2. den bis dahin geltenden Vorschriften entsprechen, dürfen noch bis zum 20. Mai 2017 in den Verkehr gebracht werden oder im Verkehr verbleiben.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE47",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "电子烟或补充容器若在20. November 2016前生产或投入自由流通并加贴标识，且符合此前有效规定，可继续投放市场或留在市场直至20. Mai 2017。",
+    "quote": "Elektronische Zigaretten oder Nachfüllbehälter, die 1. vor dem 20. November 2016 a) hergestellt oder b) in den freien Verkehr gebracht und gekennzeichnet wurden und 2. den bis dahin geltenden Vorschriften entsprechen, dürfen noch bis zum 20. Mai 2017 in den Verkehr gebracht werden oder im Verkehr verbleiben.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE47",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "香烟和自卷烟若在20. Mai 2019前生产或进口，或投入自由流通，且符合此前有效规定，可继续投放市场或留在市场直至20. Mai 2020。",
+    "quote": "Zigaretten und Tabak zum Selbstdrehen, die 1. vor dem 20. Mai 2019 a) hergestellt oder importiert wurden oder b) in den freien Verkehr gebracht wurden und 2. den bis dahin geltenden Vorschriften entsprechen, dürfen noch bis zum 20. Mai 2020 in den Verkehr gebracht werden oder im Verkehr verbleiben.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE47",
+    "theme": "D08",
+    "role": "statute",
+    "statement": "除香烟和自卷烟外的其他烟草制品若在20. Mai 2024前生产或进口，或投入自由流通，且符合此前有效规定，可继续投放市场或留在市场直至20. Mai 2026。",
+    "quote": "Andere Tabakerzeugnisse als Zigaretten und Tabak zum Selbstdrehen, die 1. vor dem 20. Mai 2024 a) hergestellt oder importiert wurden oder b) in den freien Verkehr gebracht wurden und 2. den bis dahin geltenden Vorschriften entsprechen, dürfen noch bis zum 20. Mai 2026 in den Verkehr gebracht werden oder im Verkehr verbleiben.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE10",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "第1款规定，在餐饮场所、销售场所或其他公共场所，不得向儿童或青少年交付烟草制品及其他含尼古丁产品及其容器，也不得允许其吸烟或消费含尼古丁产品。",
+    "quote": "(1) In Gaststätten, Verkaufsstellen oder sonst in der Öffentlichkeit dürfen Tabakwaren und andere nikotinhaltige Erzeugnisse und deren Behältnisse an Kinder oder Jugendliche weder abgegeben noch darf ihnen das Rauchen oder der Konsum nikotinhaltiger Produkte gestattet werden.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE10",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "第2款规定，公共场所不得通过自动售货机提供烟草制品及其他含尼古丁产品及其容器；但自动售货机位于儿童和青少年无法进入的地点，或通过技术装置或持续监督确保其无法取出时，不在此限。",
+    "quote": "(2) In der Öffentlichkeit dürfen Tabakwaren und andere nikotinhaltige Erzeugnisse und deren Behältnisse nicht in Automaten angeboten werden. Dies gilt nicht, wenn ein Automat 1. an einem Kindern und Jugendlichen unzugänglichen Ort aufgestellt ist oder 2. durch technische Vorrichtungen oder durch ständige Aufsicht sichergestellt ist, dass Kinder und Jugendliche Tabakwaren und andere nikotinhaltige Erzeugnisse und deren Behältnisse nicht entnehmen können.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE10",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "第3款规定，不得通过邮购向儿童和青少年提供烟草制品及其他含尼古丁产品及其容器，也不得通过邮购向儿童和青少年交付这些产品。",
+    "quote": "(3) Tabakwaren und andere nikotinhaltige Erzeugnisse und deren Behältnisse dürfen Kindern und Jugendlichen weder im Versandhandel angeboten noch an Kinder und Jugendliche im Wege des Versandhandels abgegeben werden.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE10",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "第4款规定，第1款至第3款也适用于无尼古丁产品，如电子香烟或电子水烟，以及其容器。",
+    "quote": "(4) Die Absätze 1 bis 3 gelten auch für nikotinfreie Erzeugnisse, wie elektronische Zigaretten oder elektronische Shishas, in denen Flüssigkeit durch ein elektronisches Heizelement verdampft und die entstehenden Aerosole mit dem Mund eingeatmet werden, sowie für deren Behältnisse.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DETAX",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "特定期间内，香烟税为每支12,28欧分和零售价的19,84%，最低每支25,106欧分。",
+    "quote": "für den Zeitraum vom 21. Oktober 2026 bis zum 31. Dezember 2026 12,28 Cent je Stück und 19,84 Prozent des Kleinverkaufspreises, mindestens jedoch 25,106 Cent je Stück abzüglich der Umsatzsteuer des Kleinverkaufspreises der zu versteuernden Zigarette",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DETAX",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "特定期间内，雪茄和小雪茄税为每支1,4欧分和零售价的1,47%，最低每支7,504欧分。",
+    "quote": "für den Zeitraum vom 21. Oktober 2026 bis zum 31. Dezember 2026 1,4 Cent je Stück und 1,47 Prozent des Kleinverkaufspreises, mindestens jedoch 7,504 Cent je Stück abzüglich der Umsatzsteuer des Kleinverkaufspreises der zu versteuernden Zigarre oder des zu versteuernden Zigarillos",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DETAX",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "特定期间内，细切烟草税为每公斤88,76欧元和零售价的17,97%，最低每公斤181,90欧元。",
+    "quote": "für den Zeitraum vom 1. Januar 2028 bis zum 31. Dezember 2028 88,76 Euro je Kilogramm und 17,97 Prozent des Kleinverkaufspreises, mindestens jedoch 181,90 Euro je Kilogramm abzüglich der Umsatzsteuer des Kleinverkaufspreises des zu versteuernden Feinschnitts",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DETAX",
+    "theme": "D06",
+    "role": "statute",
+    "statement": "特定期间内，烟斗烟草税为每公斤21,11欧元和零售价的14,83%，最低每公斤37欧元。",
+    "quote": "für den Zeitraum vom 1. März 2027 bis zum 31. Dezember 2027 21,11 Euro je Kilogramm und 14,83 Prozent des Kleinverkaufspreises, mindestens jedoch 37 Euro je Kilogramm",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DECOURT",
+    "theme": "D08",
+    "role": "judgment",
+    "statement": "法院禁止被告在商业信息社会服务中描述烟草制品、电子烟和/或补充容器时使用某些表述，若违反可处最高250.000欧元罚款。",
+    "quote": "Der Verfügungsbeklagten wird es bei Meidung eines vom Gericht für jeden Fall der Zuwiderhandlung festzusetzenden Ordnungsgeldes bis zu 250.000 Euro, ersatzweise Ordnungshaft, oder Ordnungshaft bis zu sechs Monaten, diese zu vollstrecken an dem jeweiligen Geschäftsführer, untersagt, im geschäftlichen Verkehr in Diensten der Informationsgesellschaft Tabakerzeugnisse, elektronische Zigaretten und / oder Nachfüllbehälter mit folgenden Aussagen zu beschreiben:",
+    "limit": "这是个案判决，不是全国禁令。"
+  },
+  {
+    "source_id": "DECOURT",
+    "theme": "D08",
+    "role": "judgment",
+    "statement": "法院认为，在互联网页面中使用图片，若旨在让访客接近产品并展示为有吸引力，即可产生对烟草制品的间接广告效果。",
+    "quote": "Eine indirekte Werbewirkung für Tabakerzeugnisse kann bereits durch die Verwendung von Abbildungen im Rahmen des Internetauftritts erfolgen, sofern dadurch die Produkte dem Besucher näher gebracht und als attraktiv dargestellt werden sollen.",
+    "limit": "这是个案判决，不是全国禁令。"
+  },
+  {
+    "source_id": "DECOURT",
+    "theme": "D08",
+    "role": "judgment",
+    "statement": "法院认为，可通过烟草制品的价格设定向目标受众提供购买烟草制品的激励。",
+    "quote": "Über die Preisgestaltung für Tabakerzeugnisse kann dem angesprochenen Verkehr ein Anreiz zum Kauf von Tabakerzeugnissen gegeben werden.",
+    "limit": "这是个案判决，不是全国禁令。"
+  },
+  {
+    "source_id": "DECOURT",
+    "theme": "D08",
+    "role": "judgment",
+    "statement": "法院给予被告至11.02.2026的清库期限，以履行 Tenor Ziffer I. 的停止侵害请求权。",
+    "quote": "Der Verfügungsbeklagten wird zur Erfüllung der Unterlassungsansprüche aus Ziffer I. des Tenors eine Aufbrauchsfrist bis 11.02.2026 gewährt.",
+    "limit": "这是个案判决，不是全国禁令。"
+  },
+  {
+    "source_id": "DEBAY",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "根据 § 4 Abs. 1 Satz 2，16 岁以上青少年在无监护人或受托教育人陪同的情况下，不得被允许于 24.00 至 5.00 在餐饮场所逗留。",
+    "quote": "Gemäß § 4 Abs. 1 Satz 2 darf Jugendlichen ab 16 Jahren der Aufenthalt in Gaststätten ohne Begleitung einer personensorgeberechtigen oder erziehungsbeauftragten Person in der Zeit von 24.00 Uhr bis 5.00 Uhr morgens nicht gestattet werden.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DEBAY",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "根据 § 4 Abs. 2 的例外构成要件，活动必须由青少年福利机构举办，且青少年必须是该活动的目标群体。",
+    "quote": "Gemäß dem Ausnahmetatbestand des § 4 Abs. 2 muss es sich um eine Veranstaltung eines Trägers der Jugendhilfe handeln und Jugendliche müssen die Zielgruppe der Veranstaltung sein.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DEBAY",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "根据《餐饮法》，向明显醉酒者售酒被禁止（§ 20 Nr. 2 GastG）。",
+    "quote": "Nach dem GastG ist der Ausschank an erkennbar Betrunkene verboten (§ 20 Nr. 2 GastG).",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DEBAY",
+    "theme": "D09",
+    "role": "statute",
+    "statement": "此外，还必须以最优惠价格提供一种无酒精饮料（§ 6 GastG）。",
+    "quote": "Zudem muss zum günstigsten Preis auch ein alkoholfreies Getränk angeboten werden (§ 6 GastG).",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DEBW",
+    "theme": "D11",
+    "role": "inspection",
+    "statement": "44个城市和县机构负责官方检查：企业检查和抽样。",
+    "quote": "44 Behörden der Stadt- und Landkreise amtliche Kontrollen: - Inspektion von Betrieben - Probenentnahme",
+    "limit": "这是抽检样本，不是全国合规率。"
+  },
+  {
+    "source_id": "DEBW",
+    "theme": "D11",
+    "role": "inspection",
+    "statement": "4个化学和兽医调查局负责样品计划、检测和评估。",
+    "quote": "4 Chemische und Veterinär- untersuchungsämter (CVUAs) Freiburg, Karlsruhe, Sigmaringen, Stuttgart Probenplanung, -untersuchung und -begutachtung",
+    "limit": "这是抽检样本，不是全国合规率。"
+  },
+  {
+    "source_id": "DEBW",
+    "theme": "D11",
+    "role": "inspection",
+    "statement": "受检样品中尼古丁最高含量未超标，这是积极结果。",
+    "quote": "Positiv ist, dass der Nikotinhöchstgehalt in den untersuchten Proben nicht überschritten wurde.",
+    "limit": "这是抽检样本，不是全国合规率。"
+  },
+  {
+    "source_id": "DEBW",
+    "theme": "D11",
+    "role": "inspection",
+    "statement": "检查显示，不断有产品使用过于笼统或误导性宣传。",
+    "quote": "Die Untersuchungen zeigen, dass immer wieder Produkte mit zu allgemeinen oder täuschenden Aussagen beworben werden.",
+    "limit": "这是抽检样本，不是全国合规率。"
+  },
+  {
+    "source_id": "DEBIO",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "该调查自1973年起，对12至25岁人群进行全德代表性调查。",
+    "quote": "Seit 1973 in zwei- bis vierjährigem Abstand wiederholte deutschlandweite Repräsentativbefragung der 12- bis einschließlich 25-jährigen Bevölkerung",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "DEBIO",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "样本共7.001名受访者，其中4.192人通过固定电话采访，2.809人通过移动电话采访。",
+    "quote": "Insgesamt 7.001 Befragte (100 %) davon 4.192 per Festnetztelefon (60 %) und 2.809 per Mobiltelefon (40 %)",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "DEBIO",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "该调查采用计算机辅助电话访谈（CATI）进行数据收集。",
+    "quote": "Verfahren der Datenerhebung Computergestützte Telefoninterviews (CATI)",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "DEBIO",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "样本采用固定电话和移动电话号码的双框架组合抽取方法。",
+    "quote": "Kombinierte Auswahl aus den Auswahlrahmen der Festnetztelefon- und Mobiltelefonnummern (Dual-Frame-Ansatz)",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "DEBIOP",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "该调查访问了7.001名12至25岁年轻人，时间为2025年。",
+    "quote": "Befragt wurden 7.001 junge Menschen im Alter von 12 bis 25 Jahren im Zeitraum April bis Juli 2025",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "DEBIOP",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "2025年，83,6%的12至17岁男性青少年表示从未吸烟，明显高于2001年的41,6%。",
+    "quote": "Im Jahr 2025 gaben 83,6 Prozent der 12- bis 17-jährigen männlichen Jugendlichen an, noch nie geraucht zu haben, deutlich mehr als 2001 mit 41,6 Prozent.",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "DEBIOP",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "2025年，12至17岁女性从未吸烟者比例为82,6%，2001年为39,5%。",
+    "quote": "Der Anteil der 12- bis 17- jährigen Nieraucherinnen lag 2025 mit 82,6 Prozent mehr als doppelt so hoch wie 2001 (39,5 %).",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "DEBIOP",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "总体来看，2025年青少年吸烟比例再次高于2021年，2025年为9,6%，2021年为6,1%。",
+    "quote": "Insgesamt betrachtet rauchte 2025 wieder ein größerer Anteil der Jugendlichen als noch 2021 (Gesamtgruppe in der Abb. nicht dargestellt, 2025: 9,6 %; 2021: 6,1 %).",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "DEBMG",
+    "theme": "D12",
+    "role": "survey",
+    "statement": "该调查标题涉及德国经典与新型尼古丁和烟草产品以及大麻的同期消费（双重和多用途）与戒烟。",
+    "quote": "Klassische und neuartige Nikotin‐ und Tabakprodukte sowie Cannabis in Deutschland: gleichzeitiger Konsum (dual‐und poly‐use) und Entwöhnung in der Deutschen Befragung zum Rauchverhalten (DEBRA-IV)",
+    "limit": "这是调查口径，不能换成零售销量。"
+  },
+  {
+    "source_id": "DE24",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "电子烟和补充容器的制造商与进口商须按品牌名称和产品类型列出信息并向主管机关通报。",
+    "quote": "Hersteller und Importeure von elektronischen Zigaretten und Nachfüllbehältern sind verpflichtet, der zuständigen Behörde in einer nach Markennamen und Art der Erzeugnisse gegliederten Liste Folgendes mitzuteilen:",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE24",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "根据相关条款的通报须以电子形式在投放市场前作出。",
+    "quote": "Die Mitteilung nach den Absätzen 1 und 2 muss in elektronischer Form sechs Monate vor dem Inverkehrbringen erfolgen.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE24",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "电子烟或补充容器的组成或成分发生变更并影响通报信息时，须再次通报。",
+    "quote": "Bei Änderungen der Zusammensetzung oder der Bestandteile einer elektronischen Zigarette oder eines Nachfüllbehälters, von denen die Angaben nach Absatz 1 berührt sind, ist bis zu dem in Absatz 3 Satz 1 genannten Zeitpunkt eine erneute Mitteilung zu machen.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE24",
+    "theme": "D01",
+    "role": "statute",
+    "statement": "不含尼古丁的电子烟和补充容器如已在2021年1月1日投放市场，须在该日期起一定期限内通报。",
+    "quote": "Bei nicht nikotinhaltigen elektronischen Zigaretten und Nachfüllbehältern, die am 1. Januar 2021 bereits in den Verkehr gebracht worden sind, muss die Mitteilung innerhalb von sechs Monaten ab diesem Datum erfolgen.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE13",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "电子烟和补充容器仅在满足依第2款第1至3项所颁布法规要求时方可投放市场。",
+    "quote": "Elektronische Zigaretten und Nachfüllbehälter dürfen nur in den Verkehr gebracht werden, wenn 1. sie den Anforderungen einer nach Absatz 2 Nummer 1 bis 3 erlassenen Rechtsverordnung genügen,",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE13",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "制造待蒸发液体时只能使用高纯度成分，除技术上不可避免的痕量外不得含有其他物质。",
+    "quote": "bei der Herstellung der zu verdampfenden Flüssigkeit nur Inhaltsstoffe von hoher Reinheit verwendet werden, wobei bis auf technisch unvermeidbare Spuren keine anderen Stoffe als diese reinen Inhaltsstoffe enthalten sein dürfen,",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE13",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "制造待蒸发液体时，除尼古丁外只能使用在加热和非加热形态下不构成人类健康风险的成分。",
+    "quote": "bei der Herstellung der zu verdampfenden Flüssigkeit außer Nikotin nur Inhaltsstoffe verwendet werden, die in erhitzter und nicht erhitzter Form kein Risiko für die menschliche Gesundheit darstellen.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE13",
+    "theme": "D03",
+    "role": "statute",
+    "statement": "联邦食品与农业部被授权经联邦参议院同意，在保护消费者免受健康损害必要时，通过法令禁止或限制电子烟和补充容器中某些成分的使用等。",
+    "quote": "Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden erforderlich ist, für elektronische Zigaretten und Nachfüllbehälter 1. die Verwendung bestimmter Inhaltsstoffe allgemein oder für bestimmte Zwecke sowie die Anwendung bestimmter Verfahren beim Herstellen oder Behandeln zu verbieten oder zu beschränken,",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE27",
+    "theme": "D05",
+    "role": "statute",
+    "statement": "电子烟和补充容器的制造商和进口商在投放市场前有义务在包装和外包装上附上清单。",
+    "quote": "Hersteller und Importeure von elektronischen Zigaretten und Nachfüllbehältern sind vor dem Inverkehrbringen zur Aufbringung einer Liste auf Packungen und Außenverpackungen von elektronischen Zigaretten und Nachfüllbehältern verpflichtet.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE27",
+    "theme": "D05",
+    "role": "statute",
+    "statement": "清单必须包含：1. 所有成分按重量占比降序排列；2. 每剂量的尼古丁含量和尼古丁释放量；3. 可看出电子烟或补充容器所属批次的提示；4. 产品不得落入儿童和青少年手中的提示。",
+    "quote": "Die Liste muss folgende Angaben enthalten: 1. alle Inhaltsstoffe in absteigender Reihenfolge ihres Gewichtsanteils, 2. den Nikotingehalt und die Nikotinabgabe pro Dosis, 3. einen Hinweis, aus dem das Los zu ersehen ist, zu dem die elektronische Zigarette oder der Nachfüllbehälter gehört, und 4. den Hinweis, dass das Erzeugnis nicht in die Hände von Kindern und Jugendlichen gelangen darf.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE27",
+    "theme": "D05",
+    "role": "statute",
+    "statement": "包装和外包装除满足第1款要求外，还必须带有以下健康警示语：“本产品含有尼古丁：一种极易致依赖的物质。”",
+    "quote": "Die Packungen und Außenverpackungen müssen zusätzlich zu den Anforderungen nach Absatz 1 den folgenden gesundheitsbezogenen Warnhinweis tragen: „Dieses Produkt enthält Nikotin: einen Stoff, der sehr stark abhängig macht. “",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DE27",
+    "theme": "D05",
+    "role": "statute",
+    "statement": "该警示语必须放置在包装和外包装的最大面上，并分别占据这些面积的30%。",
+    "quote": "Der Warnhinweis muss auf den zwei größten Flächen der Packung und der Außenverpackung angebracht werden und jeweils 30 Prozent dieser Flächen einnehmen.",
+    "limit": "这是已公布的法律文本。"
+  },
+  {
+    "source_id": "DEELEC",
+    "theme": "D10",
+    "role": "retelling",
+    "statement": "最后一阶段烟草税现代化法于2026年1月1日生效，烟草制品替代品税由此升至每毫升0,32欧元，相当于每10毫升瓶3,20欧元。",
+    "quote": "Die letzte Stufe des Tabaksteuermodernisierungsgesetzes (TabStMoG) ist zum 1. Januar 2026 in Kraft getreten. Die Steuer auf Substitute für Tabakwaren steigt dadurch auf 0,32 Euro pro Milliliter, was einer Steuerbelastung von 3,20 Euro pro 10-ml-Flasche entspricht.",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  },
+  {
+    "source_id": "DEELEC",
+    "theme": "D10",
+    "role": "retelling",
+    "statement": "考虑到增值税，液体瓶的零售价格在短短几年内几乎翻倍。",
+    "quote": "Unter Berücksichtigung der Mehrwertsteuer hat sich der Einzelhandelspreis einer Flasche Liquid damit innerhalb von nur vier Jahren nahezu verdoppelt.",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  },
+  {
+    "source_id": "DEELEC",
+    "theme": "D10",
+    "role": "retelling",
+    "statement": "自2022年引入该税以来，许多中小企业不得不放弃经营，生计受到威胁，工作岗位被摧毁。",
+    "quote": "Seit der Einführung der Steuer im Jahr 2022 hat diese Entwicklung dazu geführt, dass zahlreiche kleine und mittelständische Betriebe aufgeben mussten, wodurch Existenzen gefährdet und Arbeitsplätze vernichtet wurden.",
+    "limit": "这是新闻、转述或镜像，不是主管机关公报原文。"
+  }
+]
