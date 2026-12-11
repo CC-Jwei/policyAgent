@@ -1,0 +1,38 @@
+{
+  "schema": "expert-context-packet/1.1",
+  "expert": "A1",
+  "scope": {
+    "industry_id": "e-cigarette",
+    "region": "US",
+    "purpose": "雾化产品政策研究"
+  },
+  "core_sha256": "d8de595ea019748bdba0e91befd4bd789c8159cbd713aeadde90c29fdecb701c",
+  "core_path": "core_brief.json",
+  "prior_focus": [],
+  "selected_modules": [],
+  "sources": {},
+  "routes": [],
+  "status": "input_prepared_not_expert_run",
+  "publication_review": {
+    "version": 1,
+    "expert": "A1",
+    "owner_source": "skills/a1/build-product-structure-library/SKILL.md",
+    "owner_source_sha256": "5932c937d6f51e9bc20fe80edd85eb4b1e4f8fc3efdc94cd5980f3f106dbe186",
+    "common": {
+      "decision": "读者据此能对哪个业务问题作出更准确的判断？若重申稳定格局，说明它仍然重要的原因。",
+      "evidence": "原始证据支持哪一部分？对象、范围、比较、竞争解释和反证是否与结论强度相称？",
+      "coverage": "对照研究问题、原始结果、首页、正文及图表，是否遗漏可改变结论的维度或反例？",
+      "placement": "精选内容回答行业问题，完整报告保留有效基线和分维分析，方法、数据口径与未解问题有可追溯的位置。"
+    },
+    "domain": {
+      "identity": "整机、子系统、部件以及接口的归类能否回溯到具体型号、配置和原始图证？",
+      "adoption": "是否分别给出专利披露、产品实现和商业采用的依据？"
+    },
+    "protocol": "core/shared/专家洞察与业务输出通用协议.md",
+    "protocol_sha256": "75c4f854840162b981cc7face0b042011f33f087809e7d3d19aaf9010028e5d7"
+  },
+  "library": {
+    "state": "unavailable_for_this_scope",
+    "note": "为新行业登记独立数据及适用标签字典；禁止复用其他行业库作为事实"
+  }
+}

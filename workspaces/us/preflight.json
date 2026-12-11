@@ -1,0 +1,14 @@
+{
+  "status": "reuse",
+  "scope": {
+    "industry_id": "e-cigarette",
+    "region": "US",
+    "purpose": "雾化产品政策研究"
+  },
+  "base_sha256": "aedd892863cccbf195d03bc15559c10d1dd7398814ca6c7a89d94991191ec094",
+  "core_sha256": "d8de595ea019748bdba0e91befd4bd789c8159cbd713aeadde90c29fdecb701c",
+  "as_of": "2026-12-10",
+  "age_days": 19,
+  "refresh_required": false,
+  "source_status": "historical_context"
+}

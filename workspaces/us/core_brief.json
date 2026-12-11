@@ -1,0 +1,348 @@
+{
+  "schema": "industry-core-brief/1.1",
+  "scope": {
+    "industry_id": "e-cigarette",
+    "region": "US",
+    "purpose": "雾化产品政策研究"
+  },
+  "as_of": "2026-11-21",
+  "base_sha256": "aedd892863cccbf195d03bc15559c10d1dd7398814ca6c7a89d94991191ec094",
+  "state": "historical_context",
+  "themes": [
+    {
+      "id": "IND:cross:01",
+      "statement": "分体在长，一体式在缩",
+      "prior_evidence": "MI05、MI11 金额代理分体 7.9% → 14.8%（+79%）；MI06 分体衍生 +53%（旧面板）；MI04 门店分体结构 23% → 32%；MI05 P1 预测 ≥18%；MI08 一次性限制推向“主机＋烟弹”；MI02 分体系统完整为高价值需求",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:cross:02",
+      "statement": "“不坏”比“更多口数”值钱",
+      "prior_evidence": "MI03 故障触发否决；MI10 信任由不坏决定；MI02 到手不坏为底线；MI04 口数还在加但注油量停在 20 mL",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:cross:03",
+      "statement": "寿命不可预期是没人填的空",
+      "prior_evidence": "MI02 寿命判断最高价值；MI01 寿命 15.5%；MI03 口味不持久 80 条；MI05 P4 头部无一给出按天寿命",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:cross:04",
+      "statement": "便利店与电子烟店是两个市场",
+      "prior_evidence": "MI07 两渠道用户分布；MI04 批发与门店领先品牌不同；MI05 Breeze/NJOY 靠便利店老用户；MI01 便利店用户不发声",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:cross:05",
+      "statement": "可得性由执法与名录决定",
+      "prior_evidence": "MI08 名录成法 15 州、在执行 11 州，威斯康星执行后非授权份额净降约 39 个百分点；MI07 路易斯安那 −38%；MI05 ITC 337 与 NJOY ACE；MI04 2025-06 供给冲击为扣押扣留",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:cross:06",
+      "statement": "一次性在跟踪渠道明显收缩",
+      "prior_evidence": "MI06 一次性同款 −23.4%、占比 37.7%→33.4%；MI04 I-05 同向；MI08 名录执行与 AB 762；MI01 社媒自述“一次性 → 可补液烟弹”",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:cross:07",
+      "statement": "价格往上走",
+      "prior_evidence": "MI06 同款涨价约 +6%（占均价涨幅六成）；MI09 价格上移趋势卡 4.31；MI08 对华关税 35–40%",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:cross:08",
+      "statement": "名录法推动换品牌，不推动换形态",
+      "prior_evidence": "MI11 名录州一次性与分体占比差中差≈0；MI07 授权品牌只接住流失的 14%—15%；MI05 Breeze 名录暴露 1%、Loon 61%；MI08 执行强度差别大",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:cross:09",
+      "statement": "低口数老款用户靠熟悉留下，不靠背书",
+      "prior_evidence": "MI10 NJOY 验证评论容忍故障、无人提 FDA；MI01 NJOY 被选因“像卷烟”；MI03 低口数原声覆盖比 0.12；MI05 Breeze 在松动",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:cross:10",
+      "statement": "“可靠”是离开与留下的分水岭",
+      "prior_evidence": "MI03 换用原因首位是故障与寿命；MI11 坏件帖每千帖 23、各季度持平；MI02 到手不坏为底线；MI10 硬失败记在品牌上",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:01",
+      "statement": "跟踪渠道电子烟零售额约 62 亿美元，52 周 −5.7%＝件数 −13.7% × 每件均价 +9.3%；同款涨价约 +6%，占均价涨幅六成（2026-11-20 修订）",
+      "owner": "MI06",
+      "scope": "便利店跟踪（Circana 52 周至 2026-07-12）；FMCG 新导出 1—9 月折年约 66 亿",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:02",
+      "statement": "合法完税渠道在下降（L2：跟踪 −6%～−7%，专门店与线上同向）；未完税部分在上升；全渠道合计不下结论（2026-11-20 递归）",
+      "owner": "MI06",
+      "scope": "全美，按口径拆",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:03",
+      "statement": "跟踪门店同款同比：一次性 −23.4%（件数 −20.1%），换弹 +0.6%（件数 −9.9%）；一次性占电子烟金额 37.7%→33.4%，7 月起加速下降",
+      "owner": "MI06",
+      "scope": "FMCG 新导出 45 州，2026-01—09",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:04",
+      "statement": "封闭烟弹占 78%；一体式一次性 15.1%（同款 −4.8%）；分体衍生 2.5%（+53%，同款 +13.7%）",
+      "owner": "MI06",
+      "scope": "FMCG 面板，至 2026-07",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:05",
+      "statement": "集中度高：品牌 HHI 3,097，母公司层约 3,106（Geek Bar、RAZ 归入 Geekvape）；前二（BAT、Juul）合计 77%",
+      "owner": "MI06",
+      "scope": "FMCG 面板全电子烟",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:06",
+      "statement": "一次性领先集团（金额）：Geekvape（Geek Bar＋RAZ）33.3%（半年 +5.8pp），Breeze 13.6%，Foger 10.0%，NJOY 4.3%；交易量口径曾把 NJOY 放大到 14.8%（2026-11-21 修订，待确认）",
+      "owner": "MI05",
+      "scope": "FMCG 跟踪一次性＋分体衍生代理，2026-07—09",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:07",
+      "statement": "用户在电子烟店买的占 65.5%，便利店 43.4%，线上 18.6%；未跟踪渠道约占全渠道 51–70%（专门店是其中最大的已知块）",
+      "owner": "MI07",
+      "scope": "多选，比例相加 >100%；未跟踪占比 2026-11-21 修订",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:08",
+      "statement": "2024 年成年人当前使用率 7.0%；25–44 岁占使用者 53.5%，18–24 岁使用率最高",
+      "owner": "MI01",
+      "scope": "全国调查",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:09",
+      "statement": "一年新上 893 款；标称口数 35K→50K，≥50K 占 67.6%，注油量停在约 20 mL；批发“大跌”主要是站点退出，同站点 7—9 月已持平到上升",
+      "owner": "MI04",
+      "scope": "批发网站目录；ST 新导出（同站点）",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:10",
+      "statement": "必须保住的是口味与“到手能用、中途不坏”；可以让步的是寿命和部分价格",
+      "owner": "MI03",
+      "scope": "原声权衡＋机制",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:11",
+      "statement": "准入正从联邦一道门变成逐州名录：成法 15 州、今天在执行 11 州；执行强度差别大（威斯康星生效后非授权品牌份额净降约 39 个百分点，北卡约 0）；加州 AB 762 分 2027/2028 两步限制一次性",
+      "owner": "MI08",
+      "scope": "政策目录截点 2026-10-26；执行强度为跟踪渠道差中差（2026-11-20）",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:12",
+      "statement": "全流程里“买得到、用得住”是两大痛点阶段：Reddit 在用者帖子购买与获取 35%、故障 21%；想戒的人的触发点依次是社交饮酒、上班、夜间、压力",
+      "owner": "MI01",
+      "scope": "共享社媒语料 2026Q4（498 帖）＋评论表",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:13",
+      "statement": "价格上移、尼古丁袋抢便利店货架、口味授权“开门但门槛高”是三张最强趋势卡",
+      "owner": "MI09",
+      "scope": "趋势卡评分 4.3–4.4",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:14",
+      "statement": "Geek Bar 是品类原型；份额约三分之一来自铺货、三分之二来自在售州内拉力；老款烟草味用户的信任来自熟悉而不是背书",
+      "owner": "MI10",
+      "scope": "原声联想＋品牌 × 州铺货＋验证评论（2026-11-21）",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:15",
+      "statement": "最高价值的未满足需求：寿命判断（约 640 万人、年支出约 63–79 亿美元）、分体系统完整（金额代理半年 +79%）、末段口感；Reddit 第二来源排序一致（ρ=0.83）",
+      "owner": "MI02",
+      "scope": "需求基线＋深度评估＋社媒",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:16",
+      "statement": "一次性四段按金额：口味日常型（中口数）44.3% 最大，熟悉可得型 21.3%，长效省心型 19.6%，系统复用型 14.8% 且唯一在长（+79%）；名录州的迁移以换品牌为主",
+      "owner": "MI11",
+      "scope": "FMCG 金额 × 标称口数，2026-07—09（待确认）",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    },
+    {
+      "id": "IND:snapshot:17",
+      "statement": "外部旁证：Altria 估计 2026-09 末约 2,000 万成年使用者、同比少 100 万；CDC Foundation（Circana）一次性占件数 57.7%（2026-03）；中国 2024 年对美出口电子烟约 36—37 亿美元，美方入境记录约 3.3 亿",
+      "owner": "EXT",
+      "scope": "企业估计（C）；零售扫描（A）；海关两侧对照（B）",
+      "kind": "inherited_context",
+      "state": "owner_recheck_required"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "非法份额无直接测量",
+      "owner": "MI06",
+      "impact": "全口径区间宽 70 亿美元",
+      "request": "供应商报告或海关清单拆分"
+    },
+    {
+      "gap": "MI06 测量层未用 2026-09 新导出重建",
+      "owner": "MI06",
+      "impact": "MI05、MI10、MI11 读的份额仍至 2026-07；与新导出口径不同",
+      "request": "重写测量层生成器（待你决定）"
+    },
+    {
+      "gap": "FMCG 退出条码的去年值",
+      "owner": "MI06",
+      "impact": "全品类同比只能用同款口径",
+      "request": "向数据团队要 2025 年全条码"
+    },
+    {
+      "gap": "专营烟店州级数据",
+      "owner": "MI06/MI08",
+      "impact": "执行强度与州级暴露只代表跟踪渠道",
+      "request": "与 MI06 合并评估"
+    },
+    {
+      "gap": "全渠道零售额增减方向（合法完税渠道已到 L2 下降）",
+      "owner": "MI06/MI07",
+      "impact": "合法完税渠道方向已到 L2（下降），缺的是幅度与未完税部分；专门店方向已有两条来源（在缩），缺的是专门店与线上的金额",
+      "request": "专门店零售数据；线上合规零售商成人验证销售或 PACT 申报汇总；3–5 个按量计税州"
+    },
+    {
+      "gap": "便利店低口数老款用户原声",
+      "owner": "MI01/MI05",
+      "impact": "Breeze、NJOY 用户画像靠推断",
+      "request": "每品牌补采 ≥150 条"
+    },
+    {
+      "gap": "带评分的评论全集",
+      "owner": "MI03/MI02",
+      "impact": "否决 vs 补偿机制无法检验",
+      "request": "REQ-RAW"
+    },
+    {
+      "gap": "FMCG 样本中独立店占比",
+      "owner": "MI07",
+      "impact": "一次性按件数 37.6% 而 CDC Foundation（Circana）为 57.7%：覆盖与“件”的定义仍待对齐（17.6% 是交易量口径造成的）",
+      "request": "REQ-FMCG 供应商说明"
+    },
+    {
+      "gap": "一次性四段的正式金额口径",
+      "owner": "MI06",
+      "impact": "MI03、MI05、MI10、MI11 各自按金额重算，口径未由单写者发布",
+      "request": "修订单 RO-005／006／007"
+    },
+    {
+      "gap": "定位概念测试与台架",
+      "owner": "MI11",
+      "impact": "差异可感知只到桌面判断",
+      "request": "V1 概念测试；V2 台架；V6 故障率与包换成本"
+    },
+    {
+      "gap": "需求情境调查",
+      "owner": "MI10",
+      "impact": "心智渗透无法量化",
+      "request": "14 情境品牌追踪"
+    },
+    {
+      "gap": "价值权衡量化",
+      "owner": "MI03",
+      "impact": "取舍只有方向没有权重",
+      "request": "MaxDiff＋选择实验＋14 天日记"
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "换弹品类方向",
+      "a": "MI04 I-04（换弹在缩：门店 2025-12→2026-07 −4.4%）",
+      "b": "MI06 F-FM2（换弹同款同比 +0.6%，件数 −9.9%，至 2026-09）",
+      "resolution": "规模口径归 MI06；MI04 用 2026-09 FMCG 重跑换弹后，把 I-04 改为“金额持平、件数下降”",
+      "owner": "MI04"
+    },
+    {
+      "topic": "一次性在门店的份额水平",
+      "a": "MI06 测量层（一体式 15.1%、分体衍生 2.5%，至 2026-07）",
+      "b": "MI06 F-FM2（一次性占电子烟金额 37.7%→33.4%，新导出口径）",
+      "resolution": "两者口径不同（旧面板原指标 vs 新导出金额）；MI06 测量层用新导出重建后统一",
+      "owner": "MI06"
+    },
+    {
+      "topic": "全渠道用户方向",
+      "a": "MI06 I-X3：未完税部分在上升",
+      "b": "Altria 2026Q3：约 2,000 万成年使用者，同比少 100 万，主要是非法产品用户减少（企业估计）",
+      "resolution": "方向相反：MI06 用 Altria 与对华出口两条旁证复核 I-X3",
+      "owner": "MI06"
+    },
+    {
+      "topic": "一次性件数份额",
+      "a": "FMCG 新导出：一次性按件数 37.6%、按金额 33.4%（2026-09）",
+      "b": "CDC Foundation（Circana）：一次性占件数 57.7%（2026-03）",
+      "resolution": "覆盖的零售商与“件”的定义不同；MI06 用同月对齐后裁决",
+      "owner": "MI06"
+    },
+    {
+      "topic": "一次性细分份额口径",
+      "a": "MI06 测量层：四段按交易量（低口数 37.7%）",
+      "b": "MI03、MI05、MI10、MI11 按金额（低口数 21%—25%）",
+      "resolution": "金额口径定结论；修订单 RO-005／006／007 请 MI06 发布",
+      "owner": "MI06"
+    }
+  ],
+  "freshness": {
+    "MI06": "2026-09（新导出）；测量层仍至 2026-07",
+    "MI04": "2026-09",
+    "MI01": "原声至 2026-07；社媒至 2026-11",
+    "MI08": "截点 2026-10-26；增量至 2026-11-20",
+    "MI05": "2026-09（FMCG 金额）",
+    "MI07": "2026-09（FMCG）；用户调查 2024",
+    "MI02": "2026-11-19 运行＋R1（社媒至 2026-11）",
+    "MI03": "2026-09（FMCG 金额）；原声至 2026-07",
+    "MI09": "2026-09（三渠道）",
+    "MI10": "2026-09（FMCG 金额）；搜索与社媒至 2026-11",
+    "MI11": "2026-09（FMCG 金额）；社媒与搜索至 2026-11"
+  },
+  "rules": [
+    "仅作共同研究起点；不自动视为事实或独立证据。",
+    "数字、法规、当前竞争格局回到主责原始证据核验。",
+    "新证据可以修正/撤回先验；同源证据不重复计数。"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "needs_host_ai",
+  "scope": {
+    "industry_id": "e-cigarette",
+    "region": "DE",
+    "purpose": "雾化产品政策研究"
+  },
+  "request_id": "f8a093cffbf40e09c6c9c68e834064768bc2cb3a715e8c2c67273fb676f21831",
+  "as_of": "2026-12-10",
+  "sources_retrieved": 0,
+  "retrieval_log": []
+}

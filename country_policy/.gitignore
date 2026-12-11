@@ -1,0 +1,8 @@
+.env
+data/
+out/
+dist/
+logs/
+state.json
+__pycache__/
+*.pyc

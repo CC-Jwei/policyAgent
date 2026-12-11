@@ -1,0 +1,13 @@
+default_as_of: 2026-12-05
+country: US
+product: 雾化产品
+source_map:
+  - legislature
+  - code
+  - regulator
+  - court
+families:
+  - federal
+  - directory
+  - flavor
+  - tax
