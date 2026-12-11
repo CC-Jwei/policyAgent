@@ -28,6 +28,7 @@ DATA = None
 ORIGINALS = None
 LONG_NAME = ""
 READING_NAME = ""
+SOURCE_URL = {}
 HOSTS = set()
 SOURCES = []
 SOURCE_THEME = {}
@@ -64,7 +65,7 @@ ROLE_LIMIT = {
 
 
 def bind(country):
-    global COUNTRY, OUT, DATA, ORIGINALS, LONG_NAME, READING_NAME, HOSTS, SOURCES, SOURCE_THEME
+    global COUNTRY, OUT, DATA, ORIGINALS, LONG_NAME, READING_NAME, HOSTS, SOURCES, SOURCE_THEME, SOURCE_URL
     COUNTRY = country
     OUT = ROOT / "out" / country["folder"]
     DATA = ROOT / "data" / country["data"]
@@ -74,6 +75,7 @@ def bind(country):
     HOSTS = set(country["hosts"])
     SOURCES = list(country["sources"])
     SOURCE_THEME = {item[0]: item[2] for item in SOURCES}
+    SOURCE_URL = {item[0]: item[3].split("#", 1)[0] for item in SOURCES}
 
 
 def load_env(path):
@@ -468,6 +470,42 @@ def is_obligation(item):
     return any(word.lower() in lowered for word in VAPOR_WORDS)
 
 
+def is_direction(item):
+    statement = item["statement"]
+    if item["role"] in {"statistics", "survey", "inspection"}:
+        return False
+    if is_citation(statement):
+        return False
+    liquid_tax = "税" in statement and ("毫升" in statement or "ml" in statement.lower())
+    if not is_obligation(item) and not liquid_tax:
+        return False
+    if any(bit in statement for bit in ("罚款", "罚金", "定额罚款", "FPN")):
+        return False
+    if any(bit in statement for bit in ("目录列出", "可引称为", "该文书名为", "该咨询已关闭", "该咨询由", "该文件由", "所赋予的含义", "启动单独咨询")):
+        return False
+    if any(bit in statement for bit in ("调查发现", "万人", "死亡")) and not any(
+        bit in statement for bit in ("不得", "禁止", "必须", "不得超过")
+    ):
+        return False
+    if re.search(r"依第\s*\d+|依照第\s*\d+|按照第\s*\d+|第\s*\d+\s*款第", statement):
+        concrete = ("毫升", "毫克", "ml", "mg", "岁", "税", "禁止", "不得", "必须", "警示", "警告", "一次性", "回收", "通知", "通报")
+        if not any(bit in statement.lower() for bit in concrete):
+            return False
+    if "指" in statement and not any(
+        bit in statement for bit in ("不得", "必须", "禁止", "不得超过", "毫升", "毫克", "税", "岁", "警示", "一次性", "回收", "通知", "通报")
+    ):
+        return False
+    return True
+
+
+def source_link(source_id):
+    url = SOURCE_URL.get(source_id, "")
+    label = f"来源 {source_id}"
+    if url.startswith("http"):
+        return f'<p class="src"><a href="{esc(url)}">{esc(label)}</a></p>'
+    return f'<p class="src">{esc(label)}</p>'
+
+
 def obligation_score(item):
     statement = item["statement"].lower()
     score = 0
@@ -588,11 +626,9 @@ def render_long(claims, gaps, dropped):
 
 
 def render_reading(claims, long_name, gaps, dropped):
-    name = COUNTRY["name"]
-    title = page_title(claims)
-    dropped_themes = sources_by_theme(dropped)
-    shown = [item for item in claims if not is_citation(item["statement"])]
-    by_theme = {theme: [item for item in shown if item["theme"] == theme] for theme in THEMES}
+    directed = [item for item in claims if is_direction(item)]
+    title = page_title(directed)
+    by_theme = {theme: [item for item in directed if item["theme"] == theme] for theme in THEMES}
     present = [theme for theme in THEMES if by_theme[theme]]
     signals = []
     for theme in present:
@@ -605,16 +641,16 @@ def render_reading(claims, long_name, gaps, dropped):
         ))
     signal_html = f'<div class="signals">{"".join(signals)}</div>' if signals else ""
     if title == EMPTY_TITLE:
-        lead = "这次没有可以写成页题的产品义务。缺摘录的专题写在先等。"
+        lead = "这次没有可以写成页题的产品义务。缺义务的专题写在先等。"
     else:
-        lead = "页题是一条产品义务。下面按专题列出已留下的摘录。法源著录只在长报告里。"
+        lead = "页题是一条产品义务。下面只写会改变产品的义务，来源链到原文。"
     parts = [
         '<main data-report="decision-v1">',
         '<section class="opening" id="now">',
-        '<p class="kicker">给产品决策　／　只写已核对摘录</p>',
+        '<p class="kicker">给产品决策　／　只写会改变产品的义务</p>',
         f"<h1>{esc(title)}</h1>",
         f'<p class="lead">{esc(lead)}</p>',
-        f'<p class="meta">摘录见 <a href="{esc(long_name)}">长报告</a>。本页不新增取证，也不对任何具体型号下结论。</p>',
+        '<p class="meta">使用量、处罚数额和没有产品含义的定义不在这页。本页不对任何具体型号下结论。</p>',
         signal_html,
         "</section>",
     ]
@@ -623,17 +659,15 @@ def render_reading(claims, long_name, gaps, dropped):
         for item in by_theme[theme]:
             tone = card_tone(item)
             badge = ROLE_BADGE.get(item["role"], "摘录")
+            limit = "" if item["role"] == "statute" else f" {esc(item['limit'])}"
             parts.append(
                 f'<article class="card {tone}"><p class="badge {tone}">{esc(badge)}</p>'
-                f"<p>{esc(item['statement'])} {esc(item['limit'])}</p>"
-                f'<p class="src">来源 {esc(item["source_id"])}</p></article>'
+                f"<p>{esc(item['statement'])}{limit}</p>"
+                f"{source_link(item['source_id'])}</article>"
             )
-        extra = []
-        extra.extend(gap_lines(gaps, theme))
-        if dropped_themes[theme]:
-            extra.append("、".join(dropped_themes[theme]) + " 的原文没有雾化产品用语")
-        if extra:
-            parts.append(f'<p class="src">同一专题还有来源没进来：{esc("；".join(extra))}。</p>')
+        failed = gap_lines(gaps, theme)
+        if failed:
+            parts.append(f'<p class="src">还有来源没进来：{esc("；".join(failed))}。</p>')
         parts.append("</section>")
     now_rows = []
     wait_rows = []
@@ -648,13 +682,13 @@ def render_reading(claims, long_name, gaps, dropped):
                     f"<dt>{esc(THEME_TITLE[theme])}</dt><dd>{esc(item['statement'])} {esc(item['limit'])}</dd>"
                 )
         if not by_theme[theme]:
-            wait_rows.append(
-                f"<dt>{esc(THEME_TITLE[theme])}</dt><dd>{esc(theme_gap_text(theme, gaps, dropped_themes))}</dd>"
-            )
+            failed = gap_lines(gaps, theme)
+            note = "未能下载：" + "；".join(failed) if failed else "没有会改变产品的义务"
+            wait_rows.append(f"<dt>{esc(THEME_TITLE[theme])}</dt><dd>{esc(note)}</dd>")
     if not now_rows:
         now_rows.append(f"<dt>产品义务</dt><dd>无法判断。{esc(EMPTY_TITLE)}</dd>")
     if not wait_rows:
-        wait_rows.append("<dt>先等</dt><dd>已留下的摘录里，没有还没生效的征询或判决。</dd>")
+        wait_rows.append("<dt>先等</dt><dd>已留下的义务里，没有还没生效的征询或判决。</dd>")
     parts.append(
         '<section id="do">'
         '<p class="tag">产品动作</p>'
@@ -667,18 +701,17 @@ def render_reading(claims, long_name, gaps, dropped):
     parts.append(
         '<section id="bound">'
         '<p class="tag">这页没有说的</p>'
-        "<h2>法源著录留在长报告里。</h2>"
-        "<p class=\"lead\">这页按专题复述已经留下的摘录。没有逐件实物核验，因此不对具体型号下结论。</p>"
-        f'<p class="foot">完整摘录见 <a href="{esc(long_name)}">长报告</a>。</p>'
+        "<h2>使用量和处罚数额不在这页。</h2>"
+        "<p class=\"lead\">这页只写会改变产品的义务，来源链到原文。没有逐件实物核验，因此不对具体型号下结论。</p>"
         "</section></main>"
     )
     rail_links = ['<a href="#now">页题</a>']
     for theme in present:
         rail_links.append(f'<a href="#{esc(theme)}">{esc(THEME_TITLE[theme])}</a>')
     rail_links.append('<a href="#do">现在做 / 先等</a>')
-    rail_links.append('<a href="#bound">边界与长报告</a>')
+    rail_links.append('<a href="#bound">这页没有说的</a>')
     rail = '<aside class="rail"><b>专题</b>' + "".join(rail_links) + "</aside>"
-    return shell(f"{name}雾化产品｜阅读版", "摘录核对", "".join(parts), rail)
+    return shell(f"{COUNTRY['name']}雾化产品｜导向报告", "产品方向", "".join(parts), rail)
 
 
 def discard_pages():
@@ -693,14 +726,14 @@ def write_pages(claims, gaps):
     long_path = OUT / LONG_NAME
     reading_path = OUT / READING_NAME
     OUT.mkdir(parents=True, exist_ok=True)
-    long_path.write_text(render_long(kept, gaps, dropped), encoding="utf-8")
+    if long_path.exists():
+        long_path.unlink()
     reading_path.write_text(render_reading(kept, LONG_NAME, gaps, dropped), encoding="utf-8")
     checked = subprocess.run([sys.executable, str(CHECK), str(reading_path)], cwd=ROOT)
     if checked.returncode != 0:
         discard_pages()
-        print(f"阅读版未通过版式检查，两份网页已删除。下载原文和已核对摘录仍在 {DATA}。", flush=True)
+        print(f"导向报告未通过版式检查，网页已删除。下载原文和已核对摘录仍在 {DATA}。", flush=True)
         return 1
-    print(f"已核对报告：{long_path}")
     print(f"已核对报告：{reading_path}")
     return 0
 

@@ -83,8 +83,7 @@ def main(path):
 
     doing = text_of(body.get("do", ""))
     check("产品动作分两栏", "现在做" in doing and "先等" in doing, "要同时写出现在做和先等")
-    bound = body.get("bound", "")
-    check("链回长报告", "<a " in bound and ("长报告" in text_of(bound) or "完整" in text_of(bound)), "阅读版不代替长报告")
+    check("来源链到原文", 'class="src"' in html and 'href="http' in html, "每条义务的来源要链到原文")
 
     rail = "".join(re.findall(r"<aside\b[^>]*class=\"rail\"[\s\S]*?</aside>", html, flags=re.I))
     missing = [key for key in ids if f'href="#{key}"' not in rail]
