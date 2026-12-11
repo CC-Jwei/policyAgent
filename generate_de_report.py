@@ -12,8 +12,10 @@ import html
 import json
 import os
 import re
+import ssl
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -57,6 +59,7 @@ ROLE_LIMIT = {
     "survey": "这是调查口径，不能换成零售销量。",
     "statistics": "这是官方统计口径，不能换成零售额。",
     "statute": "这是已公布的法律文本。",
+    "retelling": "这是新闻、转述或镜像，不是主管机关公报原文。",
 }
 
 
@@ -92,16 +95,97 @@ def host_of(url):
     return urllib.request.urlparse(url).hostname or ""
 
 
+def http_opener():
+    handlers = [urllib.request.ProxyHandler({})]
+    try:
+        import truststore
+        context = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+        handlers.append(urllib.request.HTTPSHandler(context=context))
+    except ImportError:
+        pass
+    return urllib.request.build_opener(*handlers)
+
+
+def browser_fetch(url):
+    from playwright.sync_api import sync_playwright
+
+    print(f"用本机 Chrome 打开 {url}", flush=True)
+    pdf = url.lower().split("?", 1)[0].endswith(".pdf")
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch(
+            channel="chrome",
+            headless=False,
+            args=["--disable-blink-features=AutomationControlled"],
+        )
+        try:
+            page = browser.new_page()
+            page.goto(url, wait_until="commit", timeout=60000)
+            deadline = time.time() + 90
+            content = ""
+            while time.time() < deadline:
+                try:
+                    title = page.title()
+                except Exception:
+                    page.wait_for_timeout(1000)
+                    continue
+                if not title or "Just a moment" in title or "请稍候" in title:
+                    page.wait_for_timeout(2000)
+                    continue
+                if pdf:
+                    response = page.context.request.get(url, timeout=60000)
+                    if response.ok and response.body()[:4] == b"%PDF":
+                        return response.body(), "utf-8"
+                    page.wait_for_timeout(2000)
+                    continue
+                try:
+                    page.wait_for_load_state("domcontentloaded", timeout=10000)
+                    content = page.content()
+                except Exception:
+                    page.wait_for_timeout(1500)
+                    continue
+                if "Just a moment" not in content[:800] and "请稍候" not in content[:800]:
+                    break
+                page.wait_for_timeout(2000)
+            else:
+                raise RuntimeError("浏览器没有通过人机验证")
+        finally:
+            browser.close()
+    return content.encode("utf-8"), "utf-8"
+
+
 def download(url):
     host = host_of(url)
     if host not in HOSTS:
         raise ValueError(f"地址不在官方来源名单：{url}")
-    request = urllib.request.Request(url, headers={"User-Agent": "policyAgent-report/1.0"})
-    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
-    with opener.open(request, timeout=60) as response:
-        data = response.read()
-        charset = response.headers.get_content_charset() or "utf-8"
-    return data, charset
+    opener = http_opener()
+    last_error = None
+    for attempt in range(5):
+        request = urllib.request.Request(url, headers={"User-Agent": "policyAgent-report/1.0"})
+        try:
+            with opener.open(request, timeout=25) as response:
+                data = response.read()
+                status = getattr(response, "status", 200)
+                charset = response.headers.get_content_charset() or "utf-8"
+            if status == 202 or len(data) < 24:
+                last_error = RuntimeError(f"HTTP {status} 正文为空")
+                time.sleep(3 * (attempt + 1))
+                continue
+            return data, charset
+        except urllib.error.HTTPError as exc:
+            if exc.code in (403, 404) and attempt == 0:
+                return browser_fetch(url)
+            if exc.code in (502, 503, 504) and attempt < 4:
+                time.sleep(3 * (attempt + 1))
+                continue
+            raise
+        except urllib.error.URLError as exc:
+            last_error = exc
+            reason = str(exc.reason)
+            if attempt < 2 and ("timed out" in reason.lower() or "10060" in reason):
+                time.sleep(3 * (attempt + 1))
+                continue
+            raise
+    raise last_error or RuntimeError("下载没有得到正文")
 
 
 def text_of_bytes(data, charset, suffix):
@@ -168,13 +252,37 @@ def parse_claims(content):
     return claims if isinstance(claims, list) else []
 
 
+def model_excerpt(text):
+    collapsed = collapse(text)
+    if len(collapsed) <= 8000:
+        return collapsed
+    lowered = collapsed.lower()
+    hits = []
+    for marker in PRODUCT_MARKERS:
+        start = 0
+        while True:
+            found = lowered.find(marker, start)
+            if found < 0:
+                break
+            hits.append(found)
+            start = found + len(marker)
+    opening = [hit for hit in hits if hit < 8000]
+    later = [hit for hit in hits if hit >= 8000]
+    early = [hit for hit in opening if hit < 7500]
+    if later and early and min(later) - max(early) < 5000:
+        start = max(0, min(later) - 300)
+        return collapsed[start:start + 8000]
+    return collapsed[:8000]
+
+
 def ask_source(source_id, kind, theme, excerpt):
-    prompt = f"""你只根据下面这份官方原文摘录做记录。不要使用摘录以外的知识。
+    prompt = f"""你只根据下面这份下载文本做记录。不要使用摘录以外的知识。
 只输出 JSON：{{"claims":[{{"theme":"{theme}","role":"{kind}","statement":"一句中文","quote":"从原文逐字复制的连续文字"}}]}}
 规则：
 - quote 必须是原文里能逐字找到的连续文字，至少 24 个字符。
+- 如果原文里有含 e-cigarette、vaping、nicotine、tobacco、zigarette、tabac、vapotage 的句子，至少引用一条这样的句子。
 - statement 里的每一个数字都必须出现在 quote 里。
-- role 只能是 {kind}。判决不要写成全国禁令。风险评估不要写成法定限值。抽检不要写成全国合规率。调查和统计不要写成零售销量。
+- role 只能是 {kind}。判决不要写成全国禁令。风险评估不要写成法定限值。抽检不要写成全国合规率。调查和统计不要写成零售销量。新闻、转述或镜像不要写成主管机关公报原文。
 - 摘录里没有的专题不要编。最多 4 条。没有可引用的句子就返回 {{"claims":[]}}。
 
 来源 {source_id}：
@@ -213,8 +321,8 @@ def esc(value):
 
 PRODUCT_MARKERS = (
     "zigarette", "tabak", "nikotin", "nachfüll", "kartusche",
-    "vape", "vapor", "nicotine", "tobacco", "cigarette",
-    "tabac", "vapot", "cigarette",
+    "vape", "vaping", "vapor", "vapour", "nicotine", "tobacco", "cigarette",
+    "e-cigarette", "e-cig", "tabac", "vapot", "cartouche", "recharge",
 )
 READING_CSS = """
 :root{color-scheme:light;--ink:#152e2b;--muted:#4d655e;--line:#d4dfd9;--green:#16624f;--paper:#f3f6f2;--card:#fff;--rust:#9a4e28;--amber:#8a5a22;--blue:#2b6182}
@@ -343,9 +451,10 @@ ROLE_BADGE = {
     "survey": "调查",
     "statistics": "官方统计",
     "statute": "已公布规则",
+    "retelling": "新闻或转述",
 }
 EFFECTIVE_ROLES = {"statute", "guidance"}
-PENDING_ROLES = {"judgment", "opinion", "consultation"}
+PENDING_ROLES = {"judgment", "opinion", "consultation", "retelling"}
 
 
 def is_citation(statement):
@@ -617,6 +726,33 @@ def render_saved():
     return write_pages(claims, gaps_from_manifest(DATA / "manifest.json"))
 
 
+def previous_rows():
+    path = DATA / "manifest.json"
+    if not path.is_file():
+        return {}
+    return {row["id"]: row for row in json.loads(path.read_text(encoding="utf-8"))}
+
+
+def previous_claims():
+    path = DATA / "claims.json"
+    grouped = {}
+    if not path.is_file():
+        return grouped
+    for item in json.loads(path.read_text(encoding="utf-8")):
+        grouped.setdefault(item["source_id"], []).append(item)
+    return grouped
+
+
+def reusable(source_id, url, rows, grouped):
+    row = rows.get(source_id)
+    text_path = ORIGINALS / f"{source_id}.txt"
+    if not row or row.get("status") != "ok" or row.get("url") != url or not text_path.is_file():
+        return None
+    if len(collapse(text_path.read_text(encoding="utf-8"))) < 24:
+        return None
+    return grouped.get(source_id, [])
+
+
 def main():
     if "--render-only" in sys.argv:
         return render_saved()
@@ -627,8 +763,19 @@ def main():
     claims = []
     gaps = {theme: [] for theme in THEMES}
     manifest = []
+    done_rows = previous_rows()
+    done_claims = previous_claims()
     for source_id, kind, theme, url in SOURCES:
         record = {"id": source_id, "url": url, "kind": kind}
+        kept = reusable(source_id, url, done_rows, done_claims)
+        if kept is not None:
+            claims.extend(kept)
+            record["status"] = "ok"
+            record["claims"] = len(kept)
+            record["reused"] = True
+            manifest.append(record)
+            print(f"{source_id} ok 沿用已核对摘录", flush=True)
+            continue
         try:
             data, charset = download(url.split("#", 1)[0])
             suffix = ".pdf" if ".pdf" in url.lower() else ".html"
@@ -643,7 +790,7 @@ def main():
                 gaps[theme].append(f"{source_id} 下载内容不足以摘录")
             else:
                 accepted = []
-                for claim in ask_source(source_id, kind, theme, collapse(text)):
+                for claim in ask_source(source_id, kind, theme, model_excerpt(text)):
                     item = accept(claim, source_id, kind, text)
                     if item:
                         accepted.append(item)
@@ -655,7 +802,8 @@ def main():
             record["error"] = str(exc)[:200]
             gaps[theme].append(f"{source_id} 未能下载或读取")
         manifest.append(record)
-        print(f"{source_id} {record['status']}", flush=True)
+        detail = record.get("error", "")
+        print(f"{source_id} {record['status']} {detail}".rstrip(), flush=True)
     (DATA / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     (DATA / "claims.json").write_text(json.dumps(claims, ensure_ascii=False, indent=2), encoding="utf-8")
     return write_pages(claims, gaps)
